@@ -3,12 +3,17 @@ name: 메일 알림 테스트
 # 메일 발송 설정(Gmail Secrets)이 제대로 됐는지 확인용. Actions 탭에서 수동 실행하고
 # 받을 주소를 넣으면 현재 유효 공고 5건으로 테스트 메일 1통을 보낸다.
 # 구독자 목록이나 발송 기록(notified)은 건드리지 않는다.
+# forget_source에 소스명(예: EXPORTVOUCHER)을 넣으면 테스트 메일 대신 그 소스 공고들의
+# 발송 기록을 지운다 - 발송 실패로 누락된 공고를 다음 정기 실행 때 다시 보내고 싶을 때.
 on:
   workflow_dispatch:
     inputs:
       to:
         description: "테스트 메일 받을 주소"
-        required: true
+        required: false
+      forget_source:
+        description: "(선택) 발송 기록을 지울 소스명 - 넣으면 테스트 메일은 안 보냄"
+        required: false
 
 jobs:
   notify-test:
@@ -30,4 +35,10 @@ jobs:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           TO: ${{ inputs.to }}
-        run: python scripts/notify.py --test "$TO"
+          FORGET_SOURCE: ${{ inputs.forget_source }}
+        run: |
+          if [ -n "$FORGET_SOURCE" ]; then
+            python scripts/notify.py --forget-source "$FORGET_SOURCE"
+          else
+            python scripts/notify.py --test "$TO"
+          fi

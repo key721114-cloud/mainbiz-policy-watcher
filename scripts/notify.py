@@ -8,6 +8,9 @@ GitHub Actions에서 최종 결과(data/announcements.json) 커밋 직후 실행
 SADD가 원자적이라 API/크롤링 두 트랙이 거의 동시에 돌아도 같은 공고를 두 번 보내지 않는다.
 맨 처음 실행 때는 이미 쌓여 있는 공고 전체를 "본 것"으로 등록만 하고 메일은 보내지 않는다
 (안 그러면 첫 메일에 수백 건이 몰림).
+Gmail 접속/로그인 자체가 실패하면 이번에 SADD한 것들을 SREM으로 되돌려서, 다음 실행 때
+다시 발송 대상이 되게 한다 (2026-12-07 앱 비밀번호 문제로 수출바우처 공고 25건이 발송 없이
+"보낸 것"으로만 기록된 적 있음).
 
 필요한 환경변수 (GitHub Secrets) - 하나라도 없으면 아무것도 안 하고 정상 종료:
     KV_REST_API_URL / KV_REST_API_TOKEN   Upstash Redis REST (Vercel 연동 시 발급)
@@ -17,6 +20,8 @@ SADD가 원자적이라 API/크롤링 두 트랙이 거의 동시에 돌아도 �
     python scripts/notify.py
     python scripts/notify.py --test someone@example.com   # 발송 확인용: 유효 공고 5건을 테스트 메일로
                                                            # 1통 보냄 (발송 기록/구독자 목록은 안 건드림)
+    python scripts/notify.py --forget-source EXPORTVOUCHER # 해당 소스 공고들의 발송 기록을 지워서
+                                                           # 다음 정기 실행 때 다시 보내게 함
 """
 from __future__ import annotations
 
@@ -165,6 +170,12 @@ def main() -> int:
 
     db = Redis(redis_url, redis_token)
 
+    if len(sys.argv) == 3 and sys.argv[1] == "--forget-source":
+        keys = [item_key(it) for it in items if it.get("source") == sys.argv[2]]
+        removed = db.call("SREM", NOTIFIED_KEY, *keys) if keys else 0
+        print(f"{sys.argv[2]} 공고 {len(keys)}건 중 {removed}건의 발송 기록 삭제 - 다음 실행 때 다시 발송됨")
+        return 0
+
     if not db.call("EXISTS", SEEDED_KEY):
         db.pipeline([["SADD", NOTIFIED_KEY, item_key(it)] for it in items])
         db.call("SET", SEEDED_KEY, datetime.now(KST).isoformat(timespec="seconds"))
@@ -172,6 +183,7 @@ def main() -> int:
         return 0
 
     added = db.pipeline([["SADD", NOTIFIED_KEY, item_key(it)] for it in items])
+    added_keys = [item_key(it) for it, r in zip(items, added) if r == 1]
     new_items = [it for it, r in zip(items, added) if r == 1 and is_open(it, today)]
     print(f"새 공고 {sum(1 for r in added if r == 1)}건 (그중 유효 공고 {len(new_items)}건)")
     if not new_items:
@@ -182,8 +194,15 @@ def main() -> int:
     new_items.sort(key=lambda it: (it.get("period_end") or "9999-99-99"))
 
     failures = 0
-    with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30) as smtp:
+    try:
+        smtp = smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30)
         smtp.login(gmail_user, gmail_pw)
+    except (OSError, smtplib.SMTPException) as e:
+        db.call("SREM", NOTIFIED_KEY, *added_keys)
+        print(f"Gmail 접속/로그인 실패 - 새 공고 {len(added_keys)}건을 미발송으로 되돌림 "
+              f"(앱 비밀번호 만료 여부 확인 필요): {e!r}")
+        return 1
+    with smtp:
         for sub in subscribers:
             wanted = set(sub.get("keywords") or [])
             mine = [it for it in new_items if not wanted or wanted & set(it.get("matched_keywords") or [])]
