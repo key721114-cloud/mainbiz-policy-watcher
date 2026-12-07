@@ -30,6 +30,8 @@ class Announcement:
     stage: str  # "모집공고" | "집행단계" (나라장터는 집행단계)
     external_id: str  # 소스 내 원본 ID (중복 판별용 1차 키)
     content: str = ""  # 본문 요약 (목록 조회 시 같이 오는 경우만 채움 - 키워드 매칭에 함께 사용)
+    posted_at: str | None = None  # 등록일 YYYY-MM-DD - 접수기간 없는 공고의 마감 추정용(등록 90일 경과 시)
+    site_closed: bool = False  # 사이트 목록에 "완료" 등 마감 상태가 직접 표시된 경우(KETEP)
     matched_keywords: list[str] = field(default_factory=list)  # 4단계에서 채움
     is_duplicate: bool = False  # 4단계에서 채움
     collected_at: str = field(default_factory=now_kst_iso)

@@ -49,6 +49,10 @@
         selector: "td:nth-child(3)"
         attr: text
       # 이 게시판 목록에는 접수기간이 없고 등록일만 있어 period는 비워둔다.
+      # 등록일은 받아둔다 - 등록 90일이 지나면 대시보드에서 "마감(추정)" 처리.
+      posted_at:
+        selector: "td:nth-child(4)"
+        attr: text
 
 - id: kiat
   name: 한국산업기술진흥원(KIAT)
@@ -174,7 +178,10 @@
         selector: "td.left a"
         attr: onclick
         regex: "goDetail\\((\\d+)\\)"
-      # 목록에 접수기간이 없고 등록일만 있어 period는 비워둔다.
+      # 목록에 접수기간이 없고 등록일만 있어 period는 비워둔다(등록일로 마감 추정).
+      posted_at:
+        selector: "td:nth-child(3)"
+        attr: text
 
 - id: keit
   name: 한국산업기술기획평가원(KEIT)
@@ -243,7 +250,15 @@
         selector: "td.txt_left a"
         attr: href
         base_url: "https://www.ketep.re.kr"
-      # 목록에 접수기간이 없고 등록일만 있어 period는 비워둔다.
+      # 목록에 접수기간이 없고 등록일만 있어 period는 비워둔다(등록일로 마감 추정).
+      posted_at:
+        selector: "td:nth-child(4)"
+        attr: text
+      # 목록에 진행/완료 상태 칸이 있음 - "완료"면 등록일과 무관하게 마감 처리.
+      status:
+        selector: "td:nth-child(3)"
+        attr: text
+        closed_values: [완료]
 
 - id: semas
   name: 소상공인시장진흥공단(소진공)
@@ -316,6 +331,8 @@
         key: CATG_CD
       period:
         key: VALI_DT   # 유효일(마감기한). 등록일은 REG_DTM.
+      posted_at:
+        key: REG_DTM
       external_id:
         key: SLNO
       detail_url:

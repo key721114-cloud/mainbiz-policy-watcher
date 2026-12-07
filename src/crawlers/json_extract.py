@@ -13,7 +13,7 @@ list.fields 필드 스펙:
 from __future__ import annotations
 
 from common.schema import Announcement
-from common.utils import extract_period
+from common.utils import extract_date, extract_period
 
 
 def _get_path(obj: dict, path: str):
@@ -76,6 +76,7 @@ def items_to_announcements(items: list[dict], cfg: dict, source: str, source_nam
         row_org = row_org or org
 
         external_id = _extract(item, fields["external_id"]) if "external_id" in fields else title
+        posted_at = extract_date(_extract(item, fields["posted_at"])) if "posted_at" in fields else None
 
         results.append(
             Announcement(
@@ -90,6 +91,7 @@ def items_to_announcements(items: list[dict], cfg: dict, source: str, source_nam
                 collect_method="CRAWL",
                 stage=stage,
                 external_id=f"{source}-{external_id}",
+                posted_at=posted_at,
             )
         )
     return results

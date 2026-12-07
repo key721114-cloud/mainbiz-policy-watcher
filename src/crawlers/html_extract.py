@@ -20,6 +20,9 @@ list 설정 예시 (crawl_targets.yaml):
         period:      {selector: "td.period",  attr: text}   # "2026-01-01 ~ 2026-01-31" 형태 텍스트
         org:         {selector: "td.dept",    attr: text}   # 생략 가능 (생략 시 target.org 사용)
         external_id: {selector: "td.no",      attr: text}   # 생략 가능 (생략 시 title 사용)
+        posted_at:   {selector: "td.date",    attr: text}   # 등록일 (접수기간 없는 공고의 마감 추정용)
+        status:      {selector: "td.state",   attr: text, closed_values: [완료]}  # 값이 closed_values 중
+                                                            # 하나면 마감 공고로 표시 (site_closed)
 """
 from __future__ import annotations
 
@@ -29,7 +32,7 @@ from urllib.parse import urljoin
 from bs4 import BeautifulSoup, Tag
 
 from common.schema import Announcement
-from common.utils import extract_period
+from common.utils import extract_date, extract_period
 
 
 def _select(row: Tag, selector: str | None) -> Tag | None:
@@ -93,6 +96,15 @@ def rows_to_announcements(html: str, cfg: dict, source: str, source_name: str, o
         if "external_id" in fields:
             external_id = _extract(_select(row, fields["external_id"].get("selector")), fields["external_id"]) or title
 
+        posted_at = None
+        if "posted_at" in fields:
+            posted_at = extract_date(_extract(_select(row, fields["posted_at"].get("selector")), fields["posted_at"]))
+
+        site_closed = False
+        if "status" in fields:
+            status = _extract(_select(row, fields["status"].get("selector")), fields["status"])
+            site_closed = status in fields["status"].get("closed_values", [])
+
         results.append(
             Announcement(
                 source=source,
@@ -106,6 +118,8 @@ def rows_to_announcements(html: str, cfg: dict, source: str, source_name: str, o
                 collect_method="CRAWL",
                 stage=stage,
                 external_id=f"{source}-{external_id}",
+                posted_at=posted_at,
+                site_closed=site_closed,
             )
         )
     return results

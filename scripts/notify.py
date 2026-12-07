@@ -48,6 +48,8 @@ SENDER_NAME = "정책사업팀 공고 모니터링"
 SUBSCRIBERS_KEY = "subscribers"
 NOTIFIED_KEY = "notified"
 SEEDED_KEY = "notified:seeded"
+# 접수기간 없는 공고는 등록 후 이 일수가 지나면 마감으로 추정 (index.html의 STALE_DAYS와 같게)
+STALE_DAYS = 90
 
 
 class Redis:
@@ -90,7 +92,15 @@ def is_open(item: dict, today: str) -> bool:
     if end:
         return end >= today
     year = title_year(item.get("title") or "")
-    return not (year and year < int(today[:4]))
+    if year and year < int(today[:4]):
+        return False
+    if item.get("site_closed"):
+        return False
+    posted = (item.get("posted_at") or "")[:10]
+    if posted:
+        age = (datetime.fromisoformat(today) - datetime.fromisoformat(posted)).days
+        return age <= STALE_DAYS
+    return True
 
 
 def deadline_label(item: dict, today: str) -> str:

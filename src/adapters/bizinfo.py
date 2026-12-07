@@ -14,7 +14,7 @@ import requests
 from adapters.base import Adapter
 from common.schema import Announcement
 from common.text import strip_html
-from common.utils import extract_period
+from common.utils import extract_date, extract_period
 
 BASE_URL = "https://www.bizinfo.go.kr/uss/rss/bizinfoApi.do"
 
@@ -76,6 +76,7 @@ class BizinfoAdapter(Adapter):
                         stage="모집공고",
                         external_id=f"BIZINFO-{pblanc_id}",
                         content=content,
+                        posted_at=extract_date(row.get("creatPnttm")),
                     )
                 )
 

@@ -19,6 +19,17 @@ def yyyymmdd_to_dashed(raw: str | None) -> str | None:
     return f"{m.group(1)}-{m.group(2)}-{m.group(3)}"
 
 
+_ANY_DATE = re.compile(r"(\d{4})[-./](\d{1,2})[-./](\d{1,2})")
+
+
+def extract_date(text: str | None) -> str | None:
+    """"2019-03-28", "2026.10.23 13:00" 같은 텍스트에서 첫 날짜를 YYYY-MM-DD로 뽑는다."""
+    m = _ANY_DATE.search(text or "")
+    if not m:
+        return None
+    return f"{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
+
+
 def extract_period(period_text: str | None) -> tuple[str | None, str | None]:
     """"2026-09-16 ~ 2026-12-31" 같은 자유 텍스트에서 시작/종료일을 뽑는다.
     매칭 실패 시 (None, None)."""
