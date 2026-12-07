@@ -17,6 +17,8 @@ keyword_search 설정이 있으면 "최신 N건"을 훑는 대신 keywords.env�
       keyword_param: searchKeyword   # 키워드를 넣을 파라미터명
       extra: {searchCondition: 1}     # 검색모드를 켜기 위한 추가 고정 파라미터(선택)
       max_pages: 3                    # 키워드 1개당 최대 페이지 수(선택, 기본은 pagination.max_pages)
+      keywords: [총괄수행기관]          # 이 사이트만 keywords.env 대신 쓸 검색어(선택). 지정하면 제목에
+                                      # 이 검색어가 없는 행(검색과 무관하게 붙는 상단 고정 공지 등)은 버린다.
 """
 from __future__ import annotations
 
@@ -43,8 +45,9 @@ class StaticHtmlCrawler(Adapter):
         results: list[Announcement] = []
 
         keyword_search = self.cfg.get("keyword_search")
-        if keyword_search and self.keywords:
-            for keyword in self.keywords:
+        site_keywords = (keyword_search or {}).get("keywords")
+        if keyword_search and (site_keywords or self.keywords):
+            for keyword in site_keywords or self.keywords:
                 extra = dict(keyword_search.get("extra", {}))
                 extra[keyword_search["keyword_param"]] = keyword
                 max_pages = keyword_search.get("max_pages", (self.cfg.get("pagination") or {}).get("max_pages", 1))
@@ -53,6 +56,8 @@ class StaticHtmlCrawler(Adapter):
             max_pages = (self.cfg.get("pagination") or {}).get("max_pages", 1)
             self._fetch_pages({}, max_pages, seen_titles, results)
 
+        if site_keywords:
+            results = [r for r in results if any(k in r.title for k in site_keywords)]
         return results
 
     def _fetch_pages(

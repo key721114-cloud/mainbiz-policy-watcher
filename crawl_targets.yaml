@@ -153,9 +153,12 @@
       max_pages: 2
     # 2026-12-07 확인: search_type=SJ(제목) + search_text로 실제 필터링됨(전체 914건 중
     # "수행기관" 357건, 없는 단어는 0건). 상단 고정 공지 2건은 검색과 무관하게 항상 붙어 나옴.
+    # 2026-12-07: "수행기관"으로 찾으면 수출바우처 서비스 수행기관(컨설팅 업체 등) 선정·정산
+    # 공지가 대부분이라 쓸모가 없음 - 이 사이트만 "총괄수행기관"(위탁사업자 모집)으로 좁힌다.
     keyword_search:
       keyword_param: search_text
       extra: {search_type: SJ}
+      keywords: [총괄수행기관]
       max_pages: 2
     row_selector: "table tbody tr"
     fields:
