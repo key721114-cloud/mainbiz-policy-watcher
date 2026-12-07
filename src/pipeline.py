@@ -47,6 +47,15 @@ def load_raw(path: Path) -> list[Announcement]:
     return [Announcement(**row) for row in rows]
 
 
+def carry_over_failed(path: Path, failed_sources: set[str]) -> list[Announcement]:
+    """이번 실행에서 실패한 소스의 항목을 직전 raw 파일에서 그대로 가져온다.
+    raw 파일은 매번 통째로 덮어쓰므로, 이걸 안 하면 일시적 타임아웃 한 번에
+    그 소스 공고가 대시보드에서 전부 사라진다(실제로 MSS 타임아웃으로 621건 -> 306건)."""
+    if not failed_sources:
+        return []
+    return [item for item in load_raw(path) if item.source in failed_sources]
+
+
 def save_run_summary(path: Path, summary: Summary) -> None:
     """이번 실행의 소스별 결과를 자기 트랙 전용 파일에 통째로 덮어쓴다.
     이 파일은 이 트랙만 쓰므로 git rebase 충돌이 사실상 발생하지 않는다."""

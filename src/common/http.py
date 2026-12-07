@@ -10,6 +10,7 @@ import ssl
 
 import requests
 from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 
 class _LegacySSLAdapter(HTTPAdapter):
@@ -31,5 +32,8 @@ def get_session() -> requests.Session:
     global _session
     if _session is None:
         _session = requests.Session()
-        _session.mount("https://", _LegacySSLAdapter())
+        # 접속 단계 실패(ConnectTimeout 등)는 요청이 서버에 닿기 전이라 POST여도 재시도해도 안전하다.
+        # (KOSMES가 2026-12월 ConnectTimeout으로 며칠 연속 실패한 적 있음)
+        retry = Retry(total=None, connect=2, read=0, status=0, other=0, backoff_factor=5)
+        _session.mount("https://", _LegacySSLAdapter(max_retries=retry))
     return _session

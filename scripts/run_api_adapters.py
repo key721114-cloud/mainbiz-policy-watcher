@@ -31,6 +31,7 @@ from pipeline import (  # noqa: E402
     API_RUN_SUMMARY_PATH,
     RAW_API_PATH,
     build_announcements,
+    carry_over_failed,
     rebuild_source_status,
     save_raw,
     save_run_summary,
@@ -58,6 +59,7 @@ def main() -> int:
 
     all_results = []
     summary = []
+    failed_sources: set[str] = set()
     exit_code = 0
 
     for adapter in adapters:
@@ -71,8 +73,11 @@ def main() -> int:
             print(f"[FAIL] {label}: {exc}")
             traceback.print_exc()
             summary.append((label, "FAIL", 0, str(exc)))
+            failed_sources.add(adapter.source)
             exit_code = 1
 
+    # 실패한 소스는 직전 수집분을 유지 (상태는 FAIL로 남겨 대시보드 배너에는 계속 표시)
+    all_results.extend(carry_over_failed(ROOT / RAW_API_PATH, failed_sources))
     save_raw(all_results, ROOT / RAW_API_PATH)
     save_run_summary(ROOT / API_RUN_SUMMARY_PATH, summary)
     # 아래 두 줄은 로컬에서 한 번에 돌려볼 때 편하라고 두는 것 - CI에서는

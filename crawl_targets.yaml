@@ -133,6 +133,46 @@
         selector: 'dt:-soup-contains("신청기간") + dd'
         attr: text
 
+- id: exportvoucher
+  name: 수출바우처(수출지원기반활용사업)
+  org: 대한무역투자진흥공사
+  stage: 모집공고
+  driver: static_html
+  enabled: true
+  list:
+    # 2026-12-07 추가: "2027년 수출지원기반활용사업(수출바우처사업) 위탁사업자(총괄수행기관)
+    # 모집 공고"(2026-10-19)가 KOTRA 사업신청 목록·기업마당 어디에도 안 올라오고 이 포털
+    # 공지사항에만 올라와서 놓쳤음. 서버사이드 렌더링 게시판이라 static_html로 충분.
+    url: "https://www.exportvoucher.com/portal/board/boardList"
+    method: GET
+    params:
+      bbs_id: 1
+      pageUnit: 30
+    pagination:
+      param: pageNo
+      max_pages: 2
+    # 2026-12-07 확인: search_type=SJ(제목) + search_text로 실제 필터링됨(전체 914건 중
+    # "수행기관" 357건, 없는 단어는 0건). 상단 고정 공지 2건은 검색과 무관하게 항상 붙어 나옴.
+    keyword_search:
+      keyword_param: search_text
+      extra: {search_type: SJ}
+      max_pages: 2
+    row_selector: "table tbody tr"
+    fields:
+      title:
+        selector: "td.left a"
+        attr: text
+      detail_url:
+        selector: "td.left a"
+        attr: onclick
+        regex: "goDetail\\((\\d+)\\)"
+        template: "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id={0}&active_menu_cd=EZ005004000"
+      external_id:
+        selector: "td.left a"
+        attr: onclick
+        regex: "goDetail\\((\\d+)\\)"
+      # 목록에 접수기간이 없고 등록일만 있어 period는 비워둔다.
+
 - id: keit
   name: 한국산업기술기획평가원(KEIT)
   org: 한국산업기술기획평가원
