@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:27:02+09:00",
+  "generated_at": "2026-12-07T18:31:57+09:00",
   "count": 557,
   "items": [
     {
@@ -5619,6 +5619,1510 @@
       "collected_at": "2026-12-07T05:16:19+09:00"
     },
     {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2019 지역기업-청년 희망이음지원 사업 주관기관 추가 선정 공고",
+      "org": "지역경제총괄과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/65311/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2019 지역기업-청년 희망이음지원 사업 주관기관 추가 선정 공고",
+      "content": "",
+      "posted_at": "2019-03-28",
+      "site_closed": false,
+      "matched_keywords": [
+        "주관기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:54+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2019 지역기업-청년 희망이음 지원사업 주관기관 선정 공고",
+      "org": "지역경제총괄과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/65235/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2019 지역기업-청년 희망이음 지원사업 주관기관 선정 공고",
+      "content": "",
+      "posted_at": "2019-02-18",
+      "site_closed": false,
+      "matched_keywords": [
+        "주관기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:54+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "섬유패션 현장밀착 플랫폼 지원 사업 주관기관 선정 재공고",
+      "org": "섬유세라믹과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/64870/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-섬유패션 현장밀착 플랫폼 지원 사업 주관기관 선정 재공고",
+      "content": "",
+      "posted_at": "2018-06-08",
+      "site_closed": false,
+      "matched_keywords": [
+        "주관기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:54+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "섬유패션 현장밀착 플랫폼 지원 사업 주관기관 선정 공고",
+      "org": "섬유세라믹과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/64790/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-섬유패션 현장밀착 플랫폼 지원 사업 주관기관 선정 공고",
+      "content": "",
+      "posted_at": "2018-04-20",
+      "site_closed": false,
+      "matched_keywords": [
+        "주관기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:54+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2018년 민군겸용기술개발사업 주관기관 선정계획 공고",
+      "org": "기계로봇과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/64727/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2018년 민군겸용기술개발사업 주관기관 선정계획 공고",
+      "content": "",
+      "posted_at": "2018-03-16",
+      "site_closed": false,
+      "matched_keywords": [
+        "주관기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:54+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2016년 섬유패션활성화사업 및 K-패션토탈비즈니스 활성화 사업 주관기관 선정 공고",
+      "org": "섬유세라믹과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/63434/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2016년 섬유패션활성화사업 및 K-패션토탈비즈니스 활성화 사업 주관기관 선정 공고",
+      "content": "",
+      "posted_at": "2015-12-14",
+      "site_closed": false,
+      "matched_keywords": [
+        "주관기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:54+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "K-패션토탈비즈니스활성화사업 주관기관 선정공고",
+      "org": "섬유세라믹과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/63197/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-K-패션토탈비즈니스활성화사업 주관기관 선정공고",
+      "content": "",
+      "posted_at": "2015-07-06",
+      "site_closed": false,
+      "matched_keywords": [
+        "주관기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:54+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "섬유패션기술력향상사업 주관기관 선정공고",
+      "org": "섬유세라믹과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/62884/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-섬유패션기술력향상사업 주관기관 선정공고",
+      "content": "",
+      "posted_at": "2015-01-27",
+      "site_closed": false,
+      "matched_keywords": [
+        "주관기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:54+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2014년도 에너지기술개발사업 신규지원 대상과제 공고(3차)(혁신기술프로그램 주관기관 유형 수정)",
+      "org": "에너지기술과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/62695/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2014년도 에너지기술개발사업 신규지원 대상과제 공고(3차)(혁신기술프로그램 주관기관 유형 수정)",
+      "content": "",
+      "posted_at": "2014-09-26",
+      "site_closed": false,
+      "matched_keywords": [
+        "주관기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:54+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "엔지니어링 해외인재 유치사업 주관기관 선정 공고",
+      "org": "창의산업정책과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/62640/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-엔지니어링 해외인재 유치사업 주관기관 선정 공고",
+      "content": "",
+      "posted_at": "2014-08-29",
+      "site_closed": false,
+      "matched_keywords": [
+        "주관기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:54+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "FTA활용 전문인력양성사업 운영기관 모집공고",
+      "org": "국내대책과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/68063/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-FTA활용 전문인력양성사업 운영기관 모집공고",
+      "content": "",
+      "posted_at": "2022-12-07",
+      "site_closed": false,
+      "matched_keywords": [
+        "운영기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:55+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2017년도 국제기술교류회 운영기관 선정 공고",
+      "org": "산업기술개발과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/64191/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2017년도 국제기술교류회 운영기관 선정 공고",
+      "content": "",
+      "posted_at": "2017-03-17",
+      "site_closed": false,
+      "matched_keywords": [
+        "운영기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:55+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "국제기술교류지원사업 운영기관 선정 공고",
+      "org": "산업기술개발과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/63805/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-국제기술교류지원사업 운영기관 선정 공고",
+      "content": "",
+      "posted_at": "2016-07-22",
+      "site_closed": false,
+      "matched_keywords": [
+        "운영기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:55+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2016년도 「FTA 활용 전문 인력 양성사업」운영기관 공고",
+      "org": "총괄기획과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/63693/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2016년도 「FTA 활용 전문 인력 양성사업」운영기관 공고",
+      "content": "",
+      "posted_at": "2016-05-23",
+      "site_closed": false,
+      "matched_keywords": [
+        "운영기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:55+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2015년 FTA 전문 컨설턴트 양성사업 운영기관 공모",
+      "org": "총괄기획과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/62980/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2015년 FTA 전문 컨설턴트 양성사업 운영기관 공모",
+      "content": "",
+      "posted_at": "2015-03-13",
+      "site_closed": false,
+      "matched_keywords": [
+        "운영기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:55+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "국제기술교류회 운영기관 선정 공고",
+      "org": "산업기술개발과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/62685/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-국제기술교류회 운영기관 선정 공고",
+      "content": "",
+      "posted_at": "2014-09-23",
+      "site_closed": false,
+      "matched_keywords": [
+        "운영기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:55+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "지역산업위기대응 맞춤형지원사업 충남 당진시 수행기관 선정 공고",
+      "org": "지역경제진흥과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/71164/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-지역산업위기대응 맞춤형지원사업 충남 당진시 수행기관 선정 공고",
+      "content": "",
+      "posted_at": "2026-06-16",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:56+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "지역산업위기대응 맞춤형지원사업 울산광역시 남구 수행기관 선정 공고",
+      "org": "지역경제진흥과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/71163/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-지역산업위기대응 맞춤형지원사업 울산광역시 남구 수행기관 선정 공고",
+      "content": "",
+      "posted_at": "2026-06-16",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:56+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2026년도「해외기술도입지원기관」사업  신규 수행기관 선정 공고",
+      "org": "산업기술시장과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/70893/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2026년도「해외기술도입지원기관」사업  신규 수행기관 선정 공고",
+      "content": "",
+      "posted_at": "2026-03-09",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관",
+        "지원기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:56+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "지역산업위기대응 맞춤형지원사업 전남 광양시 수행기관 모집공고",
+      "org": "지역경제진흥과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/70733/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-지역산업위기대응 맞춤형지원사업 전남 광양시 수행기관 모집공고",
+      "content": "",
+      "posted_at": "2026-01-02",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:56+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2025년도「해외기술도입지원기관」사업 신규 수행기관 선정 공고",
+      "org": "산업기술개발과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/70536/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2025년도「해외기술도입지원기관」사업 신규 수행기관 선정 공고",
+      "content": "",
+      "posted_at": "2025-09-04",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관",
+        "지원기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:56+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "「지역산업위기대응 맞춤형 지원사업」 충남 서산시 수행기관 모집 공고",
+      "org": "지역경제진흥과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/70519/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-「지역산업위기대응 맞춤형 지원사업」 충남 서산시 수행기관 모집 공고",
+      "content": "",
+      "posted_at": "2025-08-28",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:56+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "「지역산업위기대응 맞춤형 지원사업」 경북 포항시 수행기관 모집 공고",
+      "org": "지역경제진흥과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/70518/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-「지역산업위기대응 맞춤형 지원사업」 경북 포항시 수행기관 모집 공고",
+      "content": "",
+      "posted_at": "2025-08-28",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:56+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2025년도 탄소중립산단 대표모델 구축사업 수행기관 모집 공고",
+      "org": "입지총괄과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/70442/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2025년도 탄소중립산단 대표모델 구축사업 수행기관 모집 공고",
+      "content": "",
+      "posted_at": "2025-07-25",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:56+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "「지역산업위기대응 맞춤형 지원사업」 전남 여수시 수행기관 모집 공고",
+      "org": "지역경제진흥과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/70440/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-「지역산업위기대응 맞춤형 지원사업」 전남 여수시 수행기관 모집 공고",
+      "content": "",
+      "posted_at": "2025-07-24",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:56+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "코리아세일페스타 사업 수행기관(보조사업자) 모집 재공고(안)",
+      "org": "유통물류과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/70021/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-코리아세일페스타 사업 수행기관(보조사업자) 모집 재공고(안)",
+      "content": "",
+      "posted_at": "2025-02-06",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관",
+        "보조사업자"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:56+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "가맹사업 선진화 기반 구축 사업 수행기관(보조사업자) 모집 재공고(안)",
+      "org": "유통물류과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/70020/view?mno=&pageIndex=2",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-가맹사업 선진화 기반 구축 사업 수행기관(보조사업자) 모집 재공고(안)",
+      "content": "",
+      "posted_at": "2025-02-06",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관",
+        "보조사업자"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:57+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "가맹사업 선진화 기반 구축 사업 수행기관(보조사업자) 모집 공고",
+      "org": "유통물류과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/69937/view?mno=&pageIndex=2",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-가맹사업 선진화 기반 구축 사업 수행기관(보조사업자) 모집 공고",
+      "content": "",
+      "posted_at": "2025-01-10",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관",
+        "보조사업자"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:57+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "코리아세일페스타 사업 수행기관(보조사업자) 모집 공고",
+      "org": "유통물류과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/69936/view?mno=&pageIndex=2",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-코리아세일페스타 사업 수행기관(보조사업자) 모집 공고",
+      "content": "",
+      "posted_at": "2025-01-10",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관",
+        "보조사업자"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:57+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2023년도 전사적 DX촉진 기술개발 컨설팅 수행기관 모집 공고",
+      "org": "산업기술시장혁신과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/68357/view?mno=&pageIndex=2",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2023년도 전사적 DX촉진 기술개발 컨설팅 수행기관 모집 공고",
+      "content": "",
+      "posted_at": "2023-03-03",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:57+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "코리아세일페스타 사업 수행기관(보조사업자) 모집 재공고",
+      "org": "유통물류과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/68290/view?mno=&pageIndex=2",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-코리아세일페스타 사업 수행기관(보조사업자) 모집 재공고",
+      "content": "",
+      "posted_at": "2023-02-15",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관",
+        "보조사업자"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:57+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "유통산업 실태조사 사업 수행기관(보조사업자) 모집 재공고",
+      "org": "유통물류과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/68289/view?mno=&pageIndex=2",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-유통산업 실태조사 사업 수행기관(보조사업자) 모집 재공고",
+      "content": "",
+      "posted_at": "2023-02-15",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관",
+        "보조사업자"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:57+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "유통산업 상생협력 및 발전기반 조성 사업 수행기관(보조사업자) 모집 재공고",
+      "org": "유통물류과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/68288/view?mno=&pageIndex=2",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-유통산업 상생협력 및 발전기반 조성 사업 수행기관(보조사업자) 모집 재공고",
+      "content": "",
+      "posted_at": "2023-02-15",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관",
+        "보조사업자"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:57+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "가맹사업 선진화 기반 구축 사업 수행기관(보조사업자) 모집 재공고",
+      "org": "유통물류과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/68286/view?mno=&pageIndex=2",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-가맹사업 선진화 기반 구축 사업 수행기관(보조사업자) 모집 재공고",
+      "content": "",
+      "posted_at": "2023-02-15",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관",
+        "보조사업자"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:57+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "유통산업 실태조사 사업 수행기관(보조사업자) 모집 공고",
+      "org": "유통물류과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/68183/view?mno=&pageIndex=2",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-유통산업 실태조사 사업 수행기관(보조사업자) 모집 공고",
+      "content": "",
+      "posted_at": "2023-01-18",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관",
+        "보조사업자"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:57+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "유통산업 상생협력 및 발전기반 조성 사업 수행기관(보조사업자) 모집 공고",
+      "org": "유통물류과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/68182/view?mno=&pageIndex=3",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-유통산업 상생협력 및 발전기반 조성 사업 수행기관(보조사업자) 모집 공고",
+      "content": "",
+      "posted_at": "2023-01-18",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관",
+        "보조사업자"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:57+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2022년도 산업맞춤형 전문기술인력양성사업 수행기관 모집공고",
+      "org": "소재부품장비시장지원과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/67401/view?mno=&pageIndex=3",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2022년도 산업맞춤형 전문기술인력양성사업 수행기관 모집공고",
+      "content": "",
+      "posted_at": "2022-02-28",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:57+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2022년도 사업재편 이행전략 컨설팅 지원사업 컨설팅 수행기관 신규 모집 공고",
+      "org": "산업정책과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/67396/view?mno=&pageIndex=3",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2022년도 사업재편 이행전략 컨설팅 지원사업 컨설팅 수행기관 신규 모집 공고",
+      "content": "",
+      "posted_at": "2022-02-24",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:57+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2022년도 디지털통상 전문인력양성 사업 수행기관(보조사업자) 모집",
+      "org": "디지털경제통상과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/67358/view?mno=&pageIndex=3",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2022년도 디지털통상 전문인력양성 사업 수행기관(보조사업자) 모집",
+      "content": "",
+      "posted_at": "2022-02-15",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관",
+        "보조사업자"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:57+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2022년 디지털 뿌리 명장 교육센터 수행기관 모집 공고",
+      "org": "소재부품장비총괄과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/67244/view?mno=&pageIndex=3",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2022년 디지털 뿌리 명장 교육센터 수행기관 모집 공고",
+      "content": "",
+      "posted_at": "2022-01-11",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:57+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2021년도 사업재편 연계 컨설팅 지원사업 컨설팅 수행기관 신규 모집 공고",
+      "org": "산업정책과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/66799/view?mno=&pageIndex=3",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2021년도 사업재편 연계 컨설팅 지원사업 컨설팅 수행기관 신규 모집 공고",
+      "content": "",
+      "posted_at": "2021-06-03",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:57+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2021년 풀필먼트 구축 시범사업 수행기관 공고",
+      "org": "유통물류과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/66755/view?mno=&pageIndex=3",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2021년 풀필먼트 구축 시범사업 수행기관 공고",
+      "content": "",
+      "posted_at": "2021-05-11",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:57+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2021년 「신뢰성기반활용지원사업」 수행기관 모집 공고",
+      "org": "소재부품장비시장지원과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/66723/view?mno=&pageIndex=3",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2021년 「신뢰성기반활용지원사업」 수행기관 모집 공고",
+      "content": "",
+      "posted_at": "2021-04-27",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:57+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2021년도 산업맞춤형 전문기술인력양성(재직자 맞춤형 기술교육) 사업 수행기관 모집 공고",
+      "org": "소재부품장비총괄과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/66563/view?mno=&pageIndex=3",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2021년도 산업맞춤형 전문기술인력양성(재직자 맞춤형 기술교육) 사업 수행기관 모집 공고",
+      "content": "",
+      "posted_at": "2021-03-03",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:57+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2023년도 중견기업재도약지원사업  사전타당성연구(기술컨설팅) 지원기관(민간 포함) 모집 공고",
+      "org": "중견기업정책과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/68121/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2023년도 중견기업재도약지원사업  사전타당성연구(기술컨설팅) 지원기관(민간 포함) 모집 공고",
+      "content": "",
+      "posted_at": "2022-12-30",
+      "site_closed": false,
+      "matched_keywords": [
+        "지원기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:58+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2022년도 중견기업재도약지원사업 사전타당성연구(기술컨설팅) 지원기관(민간포함) 모집 공고",
+      "org": "중견기업정책과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/67198/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2022년도 중견기업재도약지원사업 사전타당성연구(기술컨설팅) 지원기관(민간포함) 모집 공고",
+      "content": "",
+      "posted_at": "2021-12-30",
+      "site_closed": false,
+      "matched_keywords": [
+        "지원기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:58+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "비즈니스아이디어(BI) 사업화지원기관 추가지정 신청 공고",
+      "org": "산업기술시장과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/62778/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-비즈니스아이디어(BI) 사업화지원기관 추가지정 신청 공고",
+      "content": "",
+      "posted_at": "2014-11-11",
+      "site_closed": false,
+      "matched_keywords": [
+        "지원기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:58+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "소재부품장비 융합혁신지원단 참여기관 모집 공고",
+      "org": "소재부품장비개발과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/70653/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-소재부품장비 융합혁신지원단 참여기관 모집 공고",
+      "content": "",
+      "posted_at": "2025-11-17",
+      "site_closed": false,
+      "matched_keywords": [
+        "참여기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:28:59+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "FTA 실무인력 양성사업 전담기관 모집 공고",
+      "org": "통상협정활용과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/71441/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-FTA 실무인력 양성사업 전담기관 모집 공고",
+      "content": "",
+      "posted_at": "2026-11-26",
+      "site_closed": false,
+      "matched_keywords": [
+        "전담기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:29:00+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "미래자동차 부품 전문기업 지정 및 지원 전담기관 선정 공고문",
+      "org": "자동차과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/69797/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-미래자동차 부품 전문기업 지정 및 지원 전담기관 선정 공고문",
+      "content": "",
+      "posted_at": "2024-10-28",
+      "site_closed": false,
+      "matched_keywords": [
+        "전담기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:29:00+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "코리아세일페스타 사업 전담기관 모집 (재)공고",
+      "org": "유통물류과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/65276/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-코리아세일페스타 사업 전담기관 모집 (재)공고",
+      "content": "",
+      "posted_at": "2019-03-05",
+      "site_closed": false,
+      "matched_keywords": [
+        "전담기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:29:00+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "유통산업 실태조사 사업 전담기관 모집 (재)공고",
+      "org": "유통물류과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/65275/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-유통산업 실태조사 사업 전담기관 모집 (재)공고",
+      "content": "",
+      "posted_at": "2019-03-05",
+      "site_closed": false,
+      "matched_keywords": [
+        "전담기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:29:00+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "유통산업 실태조사 사업 전담기관 모집공고",
+      "org": "유통물류과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/65255/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-유통산업 실태조사 사업 전담기관 모집공고",
+      "content": "",
+      "posted_at": "2019-02-22",
+      "site_closed": false,
+      "matched_keywords": [
+        "전담기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:29:00+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "유통산업 상생협력 및 발전기반조성 사업 전담기관 모집공고",
+      "org": "유통물류과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/65254/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-유통산업 상생협력 및 발전기반조성 사업 전담기관 모집공고",
+      "content": "",
+      "posted_at": "2019-02-22",
+      "site_closed": false,
+      "matched_keywords": [
+        "전담기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:29:00+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "코리아세일페스타 사업 전담기관 모집공고",
+      "org": "유통물류과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/65242/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-코리아세일페스타 사업 전담기관 모집공고",
+      "content": "",
+      "posted_at": "2019-02-20",
+      "site_closed": false,
+      "matched_keywords": [
+        "전담기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:29:00+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "FTA활용 전문인력양성 전담기관 모집 공고",
+      "org": "총괄기획과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/64567/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-FTA활용 전문인력양성 전담기관 모집 공고",
+      "content": "",
+      "posted_at": "2017-12-04",
+      "site_closed": false,
+      "matched_keywords": [
+        "전담기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:29:00+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "자유무역지역 성과평가 전담기관 공고",
+      "org": "산업물류투자팀",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/64117/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-자유무역지역 성과평가 전담기관 공고",
+      "content": "",
+      "posted_at": "2017-02-03",
+      "site_closed": false,
+      "matched_keywords": [
+        "전담기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:29:00+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "엔지니어링 표준품셈 관리기관 선정 공고",
+      "org": "엔지니어링디자인과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/64538/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-엔지니어링 표준품셈 관리기관 선정 공고",
+      "content": "",
+      "posted_at": "2017-11-16",
+      "site_closed": false,
+      "matched_keywords": [
+        "관리기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:29:02+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "중소·중견기업 수입규제 대응지원 사업 보조사업자 선정 공모",
+      "org": "통상법무기획과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/70744/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-중소·중견기업 수입규제 대응지원 사업 보조사업자 선정 공모",
+      "content": "",
+      "posted_at": "2026-01-07",
+      "site_closed": false,
+      "matched_keywords": [
+        "보조사업자"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:29:03+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "중소·중견기업 수입규제 대응지원 사업 보조사업자 선정 공모 (긴급)",
+      "org": "통상법무기획과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/70125/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-중소·중견기업 수입규제 대응지원 사업 보조사업자 선정 공모 (긴급)",
+      "content": "",
+      "posted_at": "2025-03-05",
+      "site_closed": false,
+      "matched_keywords": [
+        "보조사업자"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:29:03+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2025년 풍력 현장기술인력양성 플랫폼 구축 지원  보조사업자 모집 공고",
+      "org": "에너지기술과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/70065/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2025년 풍력 현장기술인력양성 플랫폼 구축 지원  보조사업자 모집 공고",
+      "content": "",
+      "posted_at": "2025-02-17",
+      "site_closed": false,
+      "matched_keywords": [
+        "보조사업자"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:29:03+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2024년 에너지산업융복합단지 활성화 지원사업 보조사업자 모집 공고",
+      "org": "에너지기술과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/69389/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2024년 에너지산업융복합단지 활성화 지원사업 보조사업자 모집 공고",
+      "content": "",
+      "posted_at": "2024-04-19",
+      "site_closed": false,
+      "matched_keywords": [
+        "보조사업자"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:29:03+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2023년도 수소터빈 시험연구센터 구축사업 보조사업자 모집 공고",
+      "org": "전력산업정책과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/68863/view?mno=&pageIndex=1",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2023년도 수소터빈 시험연구센터 구축사업 보조사업자 모집 공고",
+      "content": "",
+      "posted_at": "2023-09-20",
+      "site_closed": false,
+      "matched_keywords": [
+        "보조사업자"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:29:03+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2023년도 바이오사업화촉진지원사업 보조사업자 선정 공고",
+      "org": "바이오융합산업과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/68229/view?mno=&pageIndex=2",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2023년도 바이오사업화촉진지원사업 보조사업자 선정 공고",
+      "content": "",
+      "posted_at": "2023-02-01",
+      "site_closed": false,
+      "matched_keywords": [
+        "보조사업자"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:29:03+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "｢LNG 냉열 활용 냉매물류단지 기반 구축사업｣ 보조사업자 모집 공고",
+      "org": "가스산업과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/67769/view?mno=&pageIndex=2",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-｢LNG 냉열 활용 냉매물류단지 기반 구축사업｣ 보조사업자 모집 공고",
+      "content": "",
+      "posted_at": "2022-07-19",
+      "site_closed": false,
+      "matched_keywords": [
+        "보조사업자"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:29:03+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2022년 「바이오나노산업개방형생태계조성촉진사업」 신규 내역사업 보조사업자 선정 모집 공고",
+      "org": "바이오융합산업과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/67303/view?mno=&pageIndex=3",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2022년 「바이오나노산업개방형생태계조성촉진사업」 신규 내역사업 보조사업자 선정 모집 공고",
+      "content": "",
+      "posted_at": "2022-01-28",
+      "site_closed": false,
+      "matched_keywords": [
+        "보조사업자"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:29:04+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2022년 바이오인력양성사업 보조사업자 모집 공고",
+      "org": "바이오융합산업과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/67253/view?mno=&pageIndex=3",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2022년 바이오인력양성사업 보조사업자 모집 공고",
+      "content": "",
+      "posted_at": "2022-01-14",
+      "site_closed": false,
+      "matched_keywords": [
+        "보조사업자"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:29:04+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2021년 「바이오나노산업개방형생태계조성촉진사업」 신규지원과제 보조사업자 모집 공고",
+      "org": "바이오융합산업과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/66758/view?mno=&pageIndex=3",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2021년 「바이오나노산업개방형생태계조성촉진사업」 신규지원과제 보조사업자 모집 공고",
+      "content": "",
+      "posted_at": "2021-05-12",
+      "site_closed": false,
+      "matched_keywords": [
+        "보조사업자"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:29:04+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "2021년 바이오인력양성사업 보조사업자 모집 공고",
+      "org": "바이오융합산업과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/66561/view?mno=&pageIndex=3",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-2021년 바이오인력양성사업 보조사업자 모집 공고",
+      "content": "",
+      "posted_at": "2021-03-03",
+      "site_closed": false,
+      "matched_keywords": [
+        "보조사업자"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:29:04+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "광융합제품 글로벌보급 지원사업 보조사업자 선정 재공고",
+      "org": "전자전기과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/65952/view?mno=&pageIndex=3",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-광융합제품 글로벌보급 지원사업 보조사업자 선정 재공고",
+      "content": "",
+      "posted_at": "2020-04-02",
+      "site_closed": false,
+      "matched_keywords": [
+        "보조사업자"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:29:04+09:00"
+    },
+    {
+      "source": "MOTIE",
+      "source_name": "산업통상부(본체)",
+      "title": "라이다융합산업상용화기술지원사업 보조사업자 선정 공고",
+      "org": "전자전기과",
+      "period_text": "",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/64930/view?mno=&pageIndex=3",
+      "collect_method": "CRAWL",
+      "stage": "모집공고",
+      "external_id": "MOTIE-라이다융합산업상용화기술지원사업 보조사업자 선정 공고",
+      "content": "",
+      "posted_at": "2018-07-19",
+      "site_closed": false,
+      "matched_keywords": [
+        "보조사업자"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-07T18:29:04+09:00"
+    },
+    {
       "source": "KIAT",
       "source_name": "한국산업기술진흥원(KIAT)",
       "title": "2021년도 월드클래스플러스사업 IP 전략수립 주관기관 선정 및 신규 지원기관 모집 공고",
@@ -5638,7 +7142,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:41+09:00"
+      "collected_at": "2026-12-07T18:29:07+09:00"
     },
     {
       "source": "KIAT",
@@ -5659,7 +7163,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:41+09:00"
+      "collected_at": "2026-12-07T18:29:07+09:00"
     },
     {
       "source": "KIAT",
@@ -5680,7 +7184,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:41+09:00"
+      "collected_at": "2026-12-07T18:29:07+09:00"
     },
     {
       "source": "KIAT",
@@ -5701,7 +7205,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:41+09:00"
+      "collected_at": "2026-12-07T18:29:07+09:00"
     },
     {
       "source": "KIAT",
@@ -5722,7 +7226,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:41+09:00"
+      "collected_at": "2026-12-07T18:29:07+09:00"
     },
     {
       "source": "KIAT",
@@ -5743,7 +7247,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:41+09:00"
+      "collected_at": "2026-12-07T18:29:07+09:00"
     },
     {
       "source": "KIAT",
@@ -5764,7 +7268,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:41+09:00"
+      "collected_at": "2026-12-07T18:29:07+09:00"
     },
     {
       "source": "KIAT",
@@ -5785,7 +7289,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:41+09:00"
+      "collected_at": "2026-12-07T18:29:07+09:00"
     },
     {
       "source": "KIAT",
@@ -5805,8 +7309,8 @@
       "matched_keywords": [
         "주관기관"
       ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:41+09:00"
+      "is_duplicate": true,
+      "collected_at": "2026-12-07T18:29:07+09:00"
     },
     {
       "source": "KIAT",
@@ -5827,7 +7331,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:41+09:00"
+      "collected_at": "2026-12-07T18:29:07+09:00"
     },
     {
       "source": "KIAT",
@@ -5848,7 +7352,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:42+09:00"
+      "collected_at": "2026-12-07T18:29:09+09:00"
     },
     {
       "source": "KIAT",
@@ -5869,7 +7373,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:42+09:00"
+      "collected_at": "2026-12-07T18:29:09+09:00"
     },
     {
       "source": "KIAT",
@@ -5890,7 +7394,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:42+09:00"
+      "collected_at": "2026-12-07T18:29:09+09:00"
     },
     {
       "source": "KIAT",
@@ -5910,8 +7414,8 @@
       "matched_keywords": [
         "주관기관"
       ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:42+09:00"
+      "is_duplicate": true,
+      "collected_at": "2026-12-07T18:29:09+09:00"
     },
     {
       "source": "KIAT",
@@ -5932,7 +7436,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:42+09:00"
+      "collected_at": "2026-12-07T18:29:09+09:00"
     },
     {
       "source": "KIAT",
@@ -5953,7 +7457,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:42+09:00"
+      "collected_at": "2026-12-07T18:29:09+09:00"
     },
     {
       "source": "KIAT",
@@ -5974,7 +7478,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:42+09:00"
+      "collected_at": "2026-12-07T18:29:09+09:00"
     },
     {
       "source": "KIAT",
@@ -5995,7 +7499,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:45+09:00"
+      "collected_at": "2026-12-07T18:29:11+09:00"
     },
     {
       "source": "KIAT",
@@ -6016,7 +7520,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:45+09:00"
+      "collected_at": "2026-12-07T18:29:11+09:00"
     },
     {
       "source": "KIAT",
@@ -6036,8 +7540,8 @@
       "matched_keywords": [
         "운영기관"
       ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:45+09:00"
+      "is_duplicate": true,
+      "collected_at": "2026-12-07T18:29:11+09:00"
     },
     {
       "source": "KIAT",
@@ -6058,7 +7562,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:45+09:00"
+      "collected_at": "2026-12-07T18:29:11+09:00"
     },
     {
       "source": "KIAT",
@@ -6079,7 +7583,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:45+09:00"
+      "collected_at": "2026-12-07T18:29:11+09:00"
     },
     {
       "source": "KIAT",
@@ -6100,7 +7604,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:45+09:00"
+      "collected_at": "2026-12-07T18:29:11+09:00"
     },
     {
       "source": "KIAT",
@@ -6121,7 +7625,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:45+09:00"
+      "collected_at": "2026-12-07T18:29:11+09:00"
     },
     {
       "source": "KIAT",
@@ -6142,7 +7646,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:45+09:00"
+      "collected_at": "2026-12-07T18:29:11+09:00"
     },
     {
       "source": "KIAT",
@@ -6163,7 +7667,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:45+09:00"
+      "collected_at": "2026-12-07T18:29:11+09:00"
     },
     {
       "source": "KIAT",
@@ -6184,7 +7688,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:45+09:00"
+      "collected_at": "2026-12-07T18:29:11+09:00"
     },
     {
       "source": "KIAT",
@@ -6204,8 +7708,8 @@
       "matched_keywords": [
         "수행기관"
       ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:49+09:00"
+      "is_duplicate": true,
+      "collected_at": "2026-12-07T18:29:16+09:00"
     },
     {
       "source": "KIAT",
@@ -6225,8 +7729,8 @@
       "matched_keywords": [
         "수행기관"
       ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:49+09:00"
+      "is_duplicate": true,
+      "collected_at": "2026-12-07T18:29:16+09:00"
     },
     {
       "source": "KIAT",
@@ -6247,8 +7751,8 @@
         "수행기관",
         "지원기관"
       ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:49+09:00"
+      "is_duplicate": true,
+      "collected_at": "2026-12-07T18:29:16+09:00"
     },
     {
       "source": "KIAT",
@@ -6269,7 +7773,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:49+09:00"
+      "collected_at": "2026-12-07T18:29:16+09:00"
     },
     {
       "source": "KIAT",
@@ -6290,8 +7794,8 @@
         "수행기관",
         "지원기관"
       ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:49+09:00"
+      "is_duplicate": true,
+      "collected_at": "2026-12-07T18:29:16+09:00"
     },
     {
       "source": "KIAT",
@@ -6312,7 +7816,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:49+09:00"
+      "collected_at": "2026-12-07T18:29:16+09:00"
     },
     {
       "source": "KIAT",
@@ -6333,7 +7837,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:49+09:00"
+      "collected_at": "2026-12-07T18:29:16+09:00"
     },
     {
       "source": "KIAT",
@@ -6354,7 +7858,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:49+09:00"
+      "collected_at": "2026-12-07T18:29:16+09:00"
     },
     {
       "source": "KIAT",
@@ -6375,7 +7879,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:49+09:00"
+      "collected_at": "2026-12-07T18:29:16+09:00"
     },
     {
       "source": "KIAT",
@@ -6395,8 +7899,8 @@
       "matched_keywords": [
         "수행기관"
       ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:49+09:00"
+      "is_duplicate": true,
+      "collected_at": "2026-12-07T18:29:16+09:00"
     },
     {
       "source": "KIAT",
@@ -6416,8 +7920,8 @@
       "matched_keywords": [
         "수행기관"
       ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:53+09:00"
+      "is_duplicate": true,
+      "collected_at": "2026-12-07T18:29:19+09:00"
     },
     {
       "source": "KIAT",
@@ -6437,8 +7941,8 @@
       "matched_keywords": [
         "수행기관"
       ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:53+09:00"
+      "is_duplicate": true,
+      "collected_at": "2026-12-07T18:29:19+09:00"
     },
     {
       "source": "KIAT",
@@ -6459,7 +7963,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:53+09:00"
+      "collected_at": "2026-12-07T18:29:19+09:00"
     },
     {
       "source": "KIAT",
@@ -6479,8 +7983,8 @@
       "matched_keywords": [
         "수행기관"
       ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:53+09:00"
+      "is_duplicate": true,
+      "collected_at": "2026-12-07T18:29:19+09:00"
     },
     {
       "source": "KIAT",
@@ -6500,8 +8004,8 @@
       "matched_keywords": [
         "수행기관"
       ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:53+09:00"
+      "is_duplicate": true,
+      "collected_at": "2026-12-07T18:29:19+09:00"
     },
     {
       "source": "KIAT",
@@ -6521,8 +8025,8 @@
       "matched_keywords": [
         "수행기관"
       ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:53+09:00"
+      "is_duplicate": true,
+      "collected_at": "2026-12-07T18:29:19+09:00"
     },
     {
       "source": "KIAT",
@@ -6543,7 +8047,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:53+09:00"
+      "collected_at": "2026-12-07T18:29:19+09:00"
     },
     {
       "source": "KIAT",
@@ -6564,7 +8068,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:53+09:00"
+      "collected_at": "2026-12-07T18:29:19+09:00"
     },
     {
       "source": "KIAT",
@@ -6585,7 +8089,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:53+09:00"
+      "collected_at": "2026-12-07T18:29:19+09:00"
     },
     {
       "source": "KIAT",
@@ -6606,7 +8110,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:53+09:00"
+      "collected_at": "2026-12-07T18:29:19+09:00"
     },
     {
       "source": "KIAT",
@@ -6627,7 +8131,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:56+09:00"
+      "collected_at": "2026-12-07T18:29:23+09:00"
     },
     {
       "source": "KIAT",
@@ -6648,7 +8152,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:56+09:00"
+      "collected_at": "2026-12-07T18:29:23+09:00"
     },
     {
       "source": "KIAT",
@@ -6669,7 +8173,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:56+09:00"
+      "collected_at": "2026-12-07T18:29:23+09:00"
     },
     {
       "source": "KIAT",
@@ -6690,7 +8194,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:56+09:00"
+      "collected_at": "2026-12-07T18:29:23+09:00"
     },
     {
       "source": "KIAT",
@@ -6711,7 +8215,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:56+09:00"
+      "collected_at": "2026-12-07T18:29:23+09:00"
     },
     {
       "source": "KIAT",
@@ -6732,7 +8236,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:56+09:00"
+      "collected_at": "2026-12-07T18:29:23+09:00"
     },
     {
       "source": "KIAT",
@@ -6753,7 +8257,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:56+09:00"
+      "collected_at": "2026-12-07T18:29:23+09:00"
     },
     {
       "source": "KIAT",
@@ -6774,7 +8278,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:56+09:00"
+      "collected_at": "2026-12-07T18:29:23+09:00"
     },
     {
       "source": "KIAT",
@@ -6795,7 +8299,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:56+09:00"
+      "collected_at": "2026-12-07T18:29:23+09:00"
     },
     {
       "source": "KIAT",
@@ -6816,7 +8320,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:56+09:00"
+      "collected_at": "2026-12-07T18:29:23+09:00"
     },
     {
       "source": "KIAT",
@@ -6837,7 +8341,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:57+09:00"
+      "collected_at": "2026-12-07T18:29:24+09:00"
     },
     {
       "source": "KIAT",
@@ -6857,8 +8361,8 @@
       "matched_keywords": [
         "지원기관"
       ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:57+09:00"
+      "is_duplicate": true,
+      "collected_at": "2026-12-07T18:29:24+09:00"
     },
     {
       "source": "KIAT",
@@ -6878,8 +8382,8 @@
       "matched_keywords": [
         "지원기관"
       ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:57+09:00"
+      "is_duplicate": true,
+      "collected_at": "2026-12-07T18:29:24+09:00"
     },
     {
       "source": "KIAT",
@@ -6900,7 +8404,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:57+09:00"
+      "collected_at": "2026-12-07T18:29:24+09:00"
     },
     {
       "source": "KIAT",
@@ -6922,7 +8426,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:57+09:00"
+      "collected_at": "2026-12-07T18:29:24+09:00"
     },
     {
       "source": "KIAT",
@@ -6942,8 +8446,8 @@
       "matched_keywords": [
         "지원기관"
       ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:57+09:00"
+      "is_duplicate": true,
+      "collected_at": "2026-12-07T18:29:24+09:00"
     },
     {
       "source": "KIAT",
@@ -6963,8 +8467,8 @@
       "matched_keywords": [
         "지원기관"
       ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:57+09:00"
+      "is_duplicate": true,
+      "collected_at": "2026-12-07T18:29:24+09:00"
     },
     {
       "source": "KIAT",
@@ -6985,7 +8489,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:58+09:00"
+      "collected_at": "2026-12-07T18:29:25+09:00"
     },
     {
       "source": "KIAT",
@@ -7006,7 +8510,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:22:58+09:00"
+      "collected_at": "2026-12-07T18:29:25+09:00"
     },
     {
       "source": "KIAT",
@@ -7027,7 +8531,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:23:01+09:00"
+      "collected_at": "2026-12-07T18:29:28+09:00"
     },
     {
       "source": "KIAT",
@@ -7048,7 +8552,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:23:01+09:00"
+      "collected_at": "2026-12-07T18:29:28+09:00"
     },
     {
       "source": "KIAT",
@@ -7068,8 +8572,8 @@
       "matched_keywords": [
         "참여기관"
       ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:23:01+09:00"
+      "is_duplicate": true,
+      "collected_at": "2026-12-07T18:29:28+09:00"
     },
     {
       "source": "KIAT",
@@ -7090,7 +8594,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:23:01+09:00"
+      "collected_at": "2026-12-07T18:29:28+09:00"
     },
     {
       "source": "KIAT",
@@ -7111,7 +8615,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:23:01+09:00"
+      "collected_at": "2026-12-07T18:29:28+09:00"
     },
     {
       "source": "KIAT",
@@ -7132,7 +8636,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:23:01+09:00"
+      "collected_at": "2026-12-07T18:29:28+09:00"
     },
     {
       "source": "KIAT",
@@ -7153,7 +8657,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:23:01+09:00"
+      "collected_at": "2026-12-07T18:29:28+09:00"
     },
     {
       "source": "KIAT",
@@ -7174,7 +8678,7 @@
         "전담기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:23:02+09:00"
+      "collected_at": "2026-12-07T18:29:29+09:00"
     },
     {
       "source": "KIAT",
@@ -7194,8 +8698,8 @@
       "matched_keywords": [
         "전담기관"
       ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:23:02+09:00"
+      "is_duplicate": true,
+      "collected_at": "2026-12-07T18:29:29+09:00"
     },
     {
       "source": "KIAT",
@@ -7216,7 +8720,7 @@
         "전담기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:23:02+09:00"
+      "collected_at": "2026-12-07T18:29:29+09:00"
     },
     {
       "source": "KIAT",
@@ -7237,7 +8741,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:23:04+09:00"
+      "collected_at": "2026-12-07T18:29:31+09:00"
     },
     {
       "source": "KIAT",
@@ -7258,7 +8762,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:23:04+09:00"
+      "collected_at": "2026-12-07T18:29:31+09:00"
     },
     {
       "source": "KIAT",
@@ -7279,7 +8783,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:23:04+09:00"
+      "collected_at": "2026-12-07T18:29:31+09:00"
     },
     {
       "source": "KIAT",
@@ -7299,8 +8803,8 @@
       "matched_keywords": [
         "보조사업자"
       ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:23:04+09:00"
+      "is_duplicate": true,
+      "collected_at": "2026-12-07T18:29:31+09:00"
     },
     {
       "source": "KIAT",
@@ -7321,7 +8825,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:23:04+09:00"
+      "collected_at": "2026-12-07T18:29:31+09:00"
     },
     {
       "source": "KIAT",
@@ -7341,8 +8845,8 @@
       "matched_keywords": [
         "보조사업자"
       ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:23:04+09:00"
+      "is_duplicate": true,
+      "collected_at": "2026-12-07T18:29:31+09:00"
     },
     {
       "source": "KIAT",
@@ -7363,7 +8867,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:23:04+09:00"
+      "collected_at": "2026-12-07T18:29:31+09:00"
     },
     {
       "source": "KIAT",
@@ -7384,7 +8888,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:23:04+09:00"
+      "collected_at": "2026-12-07T18:29:31+09:00"
     },
     {
       "source": "KIAT",
@@ -7405,7 +8909,7 @@
         "사업수행자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:23:05+09:00"
+      "collected_at": "2026-12-07T18:29:32+09:00"
     },
     {
       "source": "KIAT",
@@ -7426,7 +8930,7 @@
         "사업수행자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:23:05+09:00"
+      "collected_at": "2026-12-07T18:29:32+09:00"
     },
     {
       "source": "KIAT",
@@ -7447,7 +8951,7 @@
         "사업수행자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:23:05+09:00"
+      "collected_at": "2026-12-07T18:29:32+09:00"
     },
     {
       "source": "EXPORTVOUCHER",
@@ -7468,7 +8972,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:24:48+09:00"
+      "collected_at": "2026-12-07T18:29:38+09:00"
     },
     {
       "source": "EXPORTVOUCHER",
@@ -7489,7 +8993,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:24:48+09:00"
+      "collected_at": "2026-12-07T18:29:38+09:00"
     },
     {
       "source": "EXPORTVOUCHER",
@@ -7510,7 +9014,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:24:48+09:00"
+      "collected_at": "2026-12-07T18:29:38+09:00"
     },
     {
       "source": "EXPORTVOUCHER",
@@ -7531,7 +9035,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:24:48+09:00"
+      "collected_at": "2026-12-07T18:29:38+09:00"
     },
     {
       "source": "EXPORTVOUCHER",
@@ -7552,7 +9056,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:24:48+09:00"
+      "collected_at": "2026-12-07T18:29:38+09:00"
     },
     {
       "source": "EXPORTVOUCHER",
@@ -7573,7 +9077,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:24:48+09:00"
+      "collected_at": "2026-12-07T18:29:38+09:00"
     },
     {
       "source": "EXPORTVOUCHER",
@@ -7594,7 +9098,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:24:48+09:00"
+      "collected_at": "2026-12-07T18:29:38+09:00"
     },
     {
       "source": "EXPORTVOUCHER",
@@ -7615,7 +9119,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:24:48+09:00"
+      "collected_at": "2026-12-07T18:29:38+09:00"
     },
     {
       "source": "EXPORTVOUCHER",
@@ -7636,7 +9140,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:24:48+09:00"
+      "collected_at": "2026-12-07T18:29:38+09:00"
     },
     {
       "source": "EXPORTVOUCHER",
@@ -7657,7 +9161,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:24:48+09:00"
+      "collected_at": "2026-12-07T18:29:38+09:00"
     },
     {
       "source": "EXPORTVOUCHER",
@@ -7678,7 +9182,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:24:48+09:00"
+      "collected_at": "2026-12-07T18:29:38+09:00"
     },
     {
       "source": "EXPORTVOUCHER",
@@ -7699,7 +9203,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:24:48+09:00"
+      "collected_at": "2026-12-07T18:29:38+09:00"
     },
     {
       "source": "KEIT",
@@ -7719,8 +9223,8 @@
       "matched_keywords": [
         "주관기관"
       ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:24:50+09:00"
+      "is_duplicate": true,
+      "collected_at": "2026-12-07T18:29:41+09:00"
     },
     {
       "source": "KEIT",
@@ -7740,8 +9244,8 @@
       "matched_keywords": [
         "주관기관"
       ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:24:50+09:00"
+      "is_duplicate": true,
+      "collected_at": "2026-12-07T18:29:41+09:00"
     },
     {
       "source": "KETEP",
@@ -7762,7 +9266,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:24:59+09:00"
+      "collected_at": "2026-12-07T18:29:52+09:00"
     },
     {
       "source": "KETEP",
@@ -7783,7 +9287,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:24:59+09:00"
+      "collected_at": "2026-12-07T18:29:52+09:00"
     },
     {
       "source": "KETEP",
@@ -7804,7 +9308,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:24:59+09:00"
+      "collected_at": "2026-12-07T18:29:52+09:00"
     },
     {
       "source": "KETEP",
@@ -7825,7 +9329,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:24:59+09:00"
+      "collected_at": "2026-12-07T18:29:52+09:00"
     },
     {
       "source": "KETEP",
@@ -7846,7 +9350,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:01+09:00"
+      "collected_at": "2026-12-07T18:29:55+09:00"
     },
     {
       "source": "KETEP",
@@ -7866,8 +9370,8 @@
       "matched_keywords": [
         "보조사업자"
       ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:01+09:00"
+      "is_duplicate": true,
+      "collected_at": "2026-12-07T18:29:55+09:00"
     },
     {
       "source": "KETEP",
@@ -7888,7 +9392,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:01+09:00"
+      "collected_at": "2026-12-07T18:29:55+09:00"
     },
     {
       "source": "SEMAS",
@@ -7909,7 +9413,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:04+09:00"
+      "collected_at": "2026-12-07T18:30:01+09:00"
     },
     {
       "source": "SEMAS",
@@ -7930,7 +9434,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:04+09:00"
+      "collected_at": "2026-12-07T18:30:01+09:00"
     },
     {
       "source": "SEMAS",
@@ -7951,7 +9455,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:04+09:00"
+      "collected_at": "2026-12-07T18:30:01+09:00"
     },
     {
       "source": "SEMAS",
@@ -7972,7 +9476,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:04+09:00"
+      "collected_at": "2026-12-07T18:30:01+09:00"
     },
     {
       "source": "SEMAS",
@@ -7993,7 +9497,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:04+09:00"
+      "collected_at": "2026-12-07T18:30:01+09:00"
     },
     {
       "source": "SEMAS",
@@ -8014,7 +9518,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:05+09:00"
+      "collected_at": "2026-12-07T18:30:02+09:00"
     },
     {
       "source": "SEMAS",
@@ -8035,7 +9539,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:05+09:00"
+      "collected_at": "2026-12-07T18:30:02+09:00"
     },
     {
       "source": "SEMAS",
@@ -8056,7 +9560,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:05+09:00"
+      "collected_at": "2026-12-07T18:30:02+09:00"
     },
     {
       "source": "SEMAS",
@@ -8077,7 +9581,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:05+09:00"
+      "collected_at": "2026-12-07T18:30:02+09:00"
     },
     {
       "source": "SEMAS",
@@ -8098,7 +9602,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:05+09:00"
+      "collected_at": "2026-12-07T18:30:02+09:00"
     },
     {
       "source": "SEMAS",
@@ -8119,7 +9623,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:05+09:00"
+      "collected_at": "2026-12-07T18:30:02+09:00"
     },
     {
       "source": "SEMAS",
@@ -8140,7 +9644,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:05+09:00"
+      "collected_at": "2026-12-07T18:30:02+09:00"
     },
     {
       "source": "SEMAS",
@@ -8161,7 +9665,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:05+09:00"
+      "collected_at": "2026-12-07T18:30:02+09:00"
     },
     {
       "source": "SEMAS",
@@ -8182,7 +9686,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:05+09:00"
+      "collected_at": "2026-12-07T18:30:02+09:00"
     },
     {
       "source": "SEMAS",
@@ -8203,7 +9707,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:05+09:00"
+      "collected_at": "2026-12-07T18:30:02+09:00"
     },
     {
       "source": "SEMAS",
@@ -8224,7 +9728,7 @@
         "운영기관"
       ],
       "is_duplicate": true,
-      "collected_at": "2026-12-07T18:25:05+09:00"
+      "collected_at": "2026-12-07T18:30:03+09:00"
     },
     {
       "source": "SEMAS",
@@ -8245,7 +9749,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:05+09:00"
+      "collected_at": "2026-12-07T18:30:03+09:00"
     },
     {
       "source": "SEMAS",
@@ -8266,7 +9770,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:05+09:00"
+      "collected_at": "2026-12-07T18:30:03+09:00"
     },
     {
       "source": "SEMAS",
@@ -8287,7 +9791,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:05+09:00"
+      "collected_at": "2026-12-07T18:30:03+09:00"
     },
     {
       "source": "SEMAS",
@@ -8308,7 +9812,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:05+09:00"
+      "collected_at": "2026-12-07T18:30:03+09:00"
     },
     {
       "source": "SEMAS",
@@ -8329,7 +9833,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:06+09:00"
+      "collected_at": "2026-12-07T18:30:03+09:00"
     },
     {
       "source": "SEMAS",
@@ -8350,7 +9854,7 @@
         "운영기관"
       ],
       "is_duplicate": true,
-      "collected_at": "2026-12-07T18:25:06+09:00"
+      "collected_at": "2026-12-07T18:30:03+09:00"
     },
     {
       "source": "SEMAS",
@@ -8371,7 +9875,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:06+09:00"
+      "collected_at": "2026-12-07T18:30:03+09:00"
     },
     {
       "source": "SEMAS",
@@ -8392,7 +9896,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:06+09:00"
+      "collected_at": "2026-12-07T18:30:03+09:00"
     },
     {
       "source": "SEMAS",
@@ -8413,7 +9917,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:06+09:00"
+      "collected_at": "2026-12-07T18:30:03+09:00"
     },
     {
       "source": "SEMAS",
@@ -8434,7 +9938,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:06+09:00"
+      "collected_at": "2026-12-07T18:30:03+09:00"
     },
     {
       "source": "SEMAS",
@@ -8455,7 +9959,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:06+09:00"
+      "collected_at": "2026-12-07T18:30:03+09:00"
     },
     {
       "source": "SEMAS",
@@ -8476,7 +9980,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:06+09:00"
+      "collected_at": "2026-12-07T18:30:03+09:00"
     },
     {
       "source": "SEMAS",
@@ -8497,7 +10001,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:06+09:00"
+      "collected_at": "2026-12-07T18:30:03+09:00"
     },
     {
       "source": "SEMAS",
@@ -8518,7 +10022,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:06+09:00"
+      "collected_at": "2026-12-07T18:30:03+09:00"
     },
     {
       "source": "SEMAS",
@@ -8539,7 +10043,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:06+09:00"
+      "collected_at": "2026-12-07T18:30:04+09:00"
     },
     {
       "source": "SEMAS",
@@ -8560,7 +10064,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:06+09:00"
+      "collected_at": "2026-12-07T18:30:04+09:00"
     },
     {
       "source": "SEMAS",
@@ -8581,7 +10085,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:06+09:00"
+      "collected_at": "2026-12-07T18:30:04+09:00"
     },
     {
       "source": "SEMAS",
@@ -8602,7 +10106,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:06+09:00"
+      "collected_at": "2026-12-07T18:30:04+09:00"
     },
     {
       "source": "SEMAS",
@@ -8623,7 +10127,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:06+09:00"
+      "collected_at": "2026-12-07T18:30:04+09:00"
     },
     {
       "source": "SEMAS",
@@ -8644,7 +10148,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:07+09:00"
+      "collected_at": "2026-12-07T18:30:04+09:00"
     },
     {
       "source": "SEMAS",
@@ -8665,7 +10169,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:07+09:00"
+      "collected_at": "2026-12-07T18:30:04+09:00"
     },
     {
       "source": "SEMAS",
@@ -8686,7 +10190,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:07+09:00"
+      "collected_at": "2026-12-07T18:30:04+09:00"
     },
     {
       "source": "SEMAS",
@@ -8707,7 +10211,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:07+09:00"
+      "collected_at": "2026-12-07T18:30:04+09:00"
     },
     {
       "source": "SEMAS",
@@ -8728,7 +10232,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:07+09:00"
+      "collected_at": "2026-12-07T18:30:04+09:00"
     },
     {
       "source": "SEMAS",
@@ -8749,7 +10253,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:07+09:00"
+      "collected_at": "2026-12-07T18:30:04+09:00"
     },
     {
       "source": "SEMAS",
@@ -8770,7 +10274,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:07+09:00"
+      "collected_at": "2026-12-07T18:30:04+09:00"
     },
     {
       "source": "SEMAS",
@@ -8791,7 +10295,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:25:07+09:00"
+      "collected_at": "2026-12-07T18:30:04+09:00"
     },
     {
       "source": "SEMAS",
@@ -8812,7 +10316,7 @@
         "전담기관"
       ],
       "is_duplicate": true,
-      "collected_at": "2026-12-07T18:25:08+09:00"
+      "collected_at": "2026-12-07T18:30:05+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -8833,7 +10337,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -8854,7 +10358,7 @@
         "주관기관"
       ],
       "is_duplicate": true,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -8875,7 +10379,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -8896,7 +10400,7 @@
         "주관기관"
       ],
       "is_duplicate": true,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -8917,7 +10421,7 @@
         "주관기관"
       ],
       "is_duplicate": true,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -8938,7 +10442,7 @@
         "주관기관"
       ],
       "is_duplicate": true,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -8959,7 +10463,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -8980,7 +10484,7 @@
         "주관기관"
       ],
       "is_duplicate": true,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9001,7 +10505,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9022,7 +10526,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9043,7 +10547,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9064,7 +10568,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9085,7 +10589,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9106,7 +10610,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9127,7 +10631,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9148,7 +10652,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9169,7 +10673,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9190,7 +10694,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9211,7 +10715,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9232,7 +10736,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9253,7 +10757,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9274,7 +10778,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9295,7 +10799,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9316,7 +10820,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9337,7 +10841,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9358,7 +10862,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9379,7 +10883,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9400,7 +10904,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9421,7 +10925,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9442,7 +10946,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9463,7 +10967,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9484,7 +10988,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9505,7 +11009,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9526,7 +11030,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9547,7 +11051,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9568,7 +11072,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9589,7 +11093,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9610,7 +11114,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9631,7 +11135,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:58+09:00"
+      "collected_at": "2026-12-07T18:31:52+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9652,7 +11156,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:59+09:00"
+      "collected_at": "2026-12-07T18:31:53+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9673,7 +11177,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:59+09:00"
+      "collected_at": "2026-12-07T18:31:53+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9694,7 +11198,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:59+09:00"
+      "collected_at": "2026-12-07T18:31:53+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9715,7 +11219,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:59+09:00"
+      "collected_at": "2026-12-07T18:31:53+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9736,7 +11240,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:59+09:00"
+      "collected_at": "2026-12-07T18:31:53+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9757,7 +11261,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:59+09:00"
+      "collected_at": "2026-12-07T18:31:53+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9778,7 +11282,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:59+09:00"
+      "collected_at": "2026-12-07T18:31:53+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9799,7 +11303,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:59+09:00"
+      "collected_at": "2026-12-07T18:31:53+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9820,7 +11324,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:59+09:00"
+      "collected_at": "2026-12-07T18:31:53+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9841,7 +11345,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:59+09:00"
+      "collected_at": "2026-12-07T18:31:53+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9862,7 +11366,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:59+09:00"
+      "collected_at": "2026-12-07T18:31:53+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9883,7 +11387,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:59+09:00"
+      "collected_at": "2026-12-07T18:31:53+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9904,7 +11408,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:59+09:00"
+      "collected_at": "2026-12-07T18:31:53+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9925,7 +11429,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:59+09:00"
+      "collected_at": "2026-12-07T18:31:53+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9946,7 +11450,7 @@
         "운영기관"
       ],
       "is_duplicate": true,
-      "collected_at": "2026-12-07T18:26:59+09:00"
+      "collected_at": "2026-12-07T18:31:53+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9968,7 +11472,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:59+09:00"
+      "collected_at": "2026-12-07T18:31:53+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -9989,7 +11493,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:59+09:00"
+      "collected_at": "2026-12-07T18:31:53+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -10010,7 +11514,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:59+09:00"
+      "collected_at": "2026-12-07T18:31:53+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -10031,7 +11535,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:59+09:00"
+      "collected_at": "2026-12-07T18:31:53+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -10052,7 +11556,7 @@
         "수행기관"
       ],
       "is_duplicate": true,
-      "collected_at": "2026-12-07T18:26:59+09:00"
+      "collected_at": "2026-12-07T18:31:53+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -10073,7 +11577,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:59+09:00"
+      "collected_at": "2026-12-07T18:31:53+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -10094,7 +11598,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:59+09:00"
+      "collected_at": "2026-12-07T18:31:53+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -10115,7 +11619,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:26:59+09:00"
+      "collected_at": "2026-12-07T18:31:53+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -10136,7 +11640,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:27:00+09:00"
+      "collected_at": "2026-12-07T18:31:54+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -10157,7 +11661,7 @@
         "보조사업자"
       ],
       "is_duplicate": true,
-      "collected_at": "2026-12-07T18:27:00+09:00"
+      "collected_at": "2026-12-07T18:31:54+09:00"
     },
     {
       "source": "TIPA_SMARTFACTORY",
@@ -10178,1511 +11682,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T18:27:00+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2019 지역기업-청년 희망이음지원 사업 주관기관 추가 선정 공고",
-      "org": "지역경제총괄과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/65311/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2019 지역기업-청년 희망이음지원 사업 주관기관 추가 선정 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "주관기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:28+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2019 지역기업-청년 희망이음 지원사업 주관기관 선정 공고",
-      "org": "지역경제총괄과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/65235/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2019 지역기업-청년 희망이음 지원사업 주관기관 선정 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "주관기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:28+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "섬유패션 현장밀착 플랫폼 지원 사업 주관기관 선정 재공고",
-      "org": "섬유세라믹과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/64870/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-섬유패션 현장밀착 플랫폼 지원 사업 주관기관 선정 재공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "주관기관"
-      ],
-      "is_duplicate": true,
-      "collected_at": "2026-12-07T18:01:28+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "섬유패션 현장밀착 플랫폼 지원 사업 주관기관 선정 공고",
-      "org": "섬유세라믹과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/64790/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-섬유패션 현장밀착 플랫폼 지원 사업 주관기관 선정 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "주관기관"
-      ],
-      "is_duplicate": true,
-      "collected_at": "2026-12-07T18:01:28+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2018년 민군겸용기술개발사업 주관기관 선정계획 공고",
-      "org": "기계로봇과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/64727/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2018년 민군겸용기술개발사업 주관기관 선정계획 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "주관기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:28+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2016년 섬유패션활성화사업 및 K-패션토탈비즈니스 활성화 사업 주관기관 선정 공고",
-      "org": "섬유세라믹과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/63434/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2016년 섬유패션활성화사업 및 K-패션토탈비즈니스 활성화 사업 주관기관 선정 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "주관기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:28+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "K-패션토탈비즈니스활성화사업 주관기관 선정공고",
-      "org": "섬유세라믹과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/63197/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-K-패션토탈비즈니스활성화사업 주관기관 선정공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "주관기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:28+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "섬유패션기술력향상사업 주관기관 선정공고",
-      "org": "섬유세라믹과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/62884/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-섬유패션기술력향상사업 주관기관 선정공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "주관기관"
-      ],
-      "is_duplicate": true,
-      "collected_at": "2026-12-07T18:01:28+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2014년도 에너지기술개발사업 신규지원 대상과제 공고(3차)(혁신기술프로그램 주관기관 유형 수정)",
-      "org": "에너지기술과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/62695/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2014년도 에너지기술개발사업 신규지원 대상과제 공고(3차)(혁신기술프로그램 주관기관 유형 수정)",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "주관기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:28+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "엔지니어링 해외인재 유치사업 주관기관 선정 공고",
-      "org": "창의산업정책과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/62640/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-엔지니어링 해외인재 유치사업 주관기관 선정 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "주관기관"
-      ],
-      "is_duplicate": true,
-      "collected_at": "2026-12-07T18:01:28+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "FTA활용 전문인력양성사업 운영기관 모집공고",
-      "org": "국내대책과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/68063/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-FTA활용 전문인력양성사업 운영기관 모집공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "운영기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:29+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2017년도 국제기술교류회 운영기관 선정 공고",
-      "org": "산업기술개발과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/64191/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2017년도 국제기술교류회 운영기관 선정 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "운영기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:29+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "국제기술교류지원사업 운영기관 선정 공고",
-      "org": "산업기술개발과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/63805/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-국제기술교류지원사업 운영기관 선정 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "운영기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:29+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2016년도 「FTA 활용 전문 인력 양성사업」운영기관 공고",
-      "org": "총괄기획과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/63693/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2016년도 「FTA 활용 전문 인력 양성사업」운영기관 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "운영기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:29+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2015년 FTA 전문 컨설턴트 양성사업 운영기관 공모",
-      "org": "총괄기획과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/62980/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2015년 FTA 전문 컨설턴트 양성사업 운영기관 공모",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "운영기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:29+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "국제기술교류회 운영기관 선정 공고",
-      "org": "산업기술개발과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/62685/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-국제기술교류회 운영기관 선정 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "운영기관"
-      ],
-      "is_duplicate": true,
-      "collected_at": "2026-12-07T18:01:29+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "지역산업위기대응 맞춤형지원사업 충남 당진시 수행기관 선정 공고",
-      "org": "지역경제진흥과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/71164/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-지역산업위기대응 맞춤형지원사업 충남 당진시 수행기관 선정 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관"
-      ],
-      "is_duplicate": true,
-      "collected_at": "2026-12-07T18:01:30+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "지역산업위기대응 맞춤형지원사업 울산광역시 남구 수행기관 선정 공고",
-      "org": "지역경제진흥과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/71163/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-지역산업위기대응 맞춤형지원사업 울산광역시 남구 수행기관 선정 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관"
-      ],
-      "is_duplicate": true,
-      "collected_at": "2026-12-07T18:01:30+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2026년도「해외기술도입지원기관」사업  신규 수행기관 선정 공고",
-      "org": "산업기술시장과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/70893/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2026년도「해외기술도입지원기관」사업  신규 수행기관 선정 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관",
-        "지원기관"
-      ],
-      "is_duplicate": true,
-      "collected_at": "2026-12-07T18:01:30+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "지역산업위기대응 맞춤형지원사업 전남 광양시 수행기관 모집공고",
-      "org": "지역경제진흥과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/70733/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-지역산업위기대응 맞춤형지원사업 전남 광양시 수행기관 모집공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:30+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2025년도「해외기술도입지원기관」사업 신규 수행기관 선정 공고",
-      "org": "산업기술개발과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/70536/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2025년도「해외기술도입지원기관」사업 신규 수행기관 선정 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관",
-        "지원기관"
-      ],
-      "is_duplicate": true,
-      "collected_at": "2026-12-07T18:01:30+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "「지역산업위기대응 맞춤형 지원사업」 충남 서산시 수행기관 모집 공고",
-      "org": "지역경제진흥과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/70519/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-「지역산업위기대응 맞춤형 지원사업」 충남 서산시 수행기관 모집 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:30+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "「지역산업위기대응 맞춤형 지원사업」 경북 포항시 수행기관 모집 공고",
-      "org": "지역경제진흥과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/70518/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-「지역산업위기대응 맞춤형 지원사업」 경북 포항시 수행기관 모집 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:30+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2025년도 탄소중립산단 대표모델 구축사업 수행기관 모집 공고",
-      "org": "입지총괄과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/70442/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2025년도 탄소중립산단 대표모델 구축사업 수행기관 모집 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:30+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "「지역산업위기대응 맞춤형 지원사업」 전남 여수시 수행기관 모집 공고",
-      "org": "지역경제진흥과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/70440/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-「지역산업위기대응 맞춤형 지원사업」 전남 여수시 수행기관 모집 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:30+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "코리아세일페스타 사업 수행기관(보조사업자) 모집 재공고(안)",
-      "org": "유통물류과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/70021/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-코리아세일페스타 사업 수행기관(보조사업자) 모집 재공고(안)",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관",
-        "보조사업자"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:30+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "가맹사업 선진화 기반 구축 사업 수행기관(보조사업자) 모집 재공고(안)",
-      "org": "유통물류과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/70020/view?mno=&pageIndex=2",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-가맹사업 선진화 기반 구축 사업 수행기관(보조사업자) 모집 재공고(안)",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관",
-        "보조사업자"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:31+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "가맹사업 선진화 기반 구축 사업 수행기관(보조사업자) 모집 공고",
-      "org": "유통물류과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/69937/view?mno=&pageIndex=2",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-가맹사업 선진화 기반 구축 사업 수행기관(보조사업자) 모집 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관",
-        "보조사업자"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:31+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "코리아세일페스타 사업 수행기관(보조사업자) 모집 공고",
-      "org": "유통물류과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/69936/view?mno=&pageIndex=2",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-코리아세일페스타 사업 수행기관(보조사업자) 모집 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관",
-        "보조사업자"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:31+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2023년도 전사적 DX촉진 기술개발 컨설팅 수행기관 모집 공고",
-      "org": "산업기술시장혁신과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/68357/view?mno=&pageIndex=2",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2023년도 전사적 DX촉진 기술개발 컨설팅 수행기관 모집 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관"
-      ],
-      "is_duplicate": true,
-      "collected_at": "2026-12-07T18:01:31+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "코리아세일페스타 사업 수행기관(보조사업자) 모집 재공고",
-      "org": "유통물류과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/68290/view?mno=&pageIndex=2",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-코리아세일페스타 사업 수행기관(보조사업자) 모집 재공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관",
-        "보조사업자"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:31+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "유통산업 실태조사 사업 수행기관(보조사업자) 모집 재공고",
-      "org": "유통물류과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/68289/view?mno=&pageIndex=2",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-유통산업 실태조사 사업 수행기관(보조사업자) 모집 재공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관",
-        "보조사업자"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:31+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "유통산업 상생협력 및 발전기반 조성 사업 수행기관(보조사업자) 모집 재공고",
-      "org": "유통물류과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/68288/view?mno=&pageIndex=2",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-유통산업 상생협력 및 발전기반 조성 사업 수행기관(보조사업자) 모집 재공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관",
-        "보조사업자"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:31+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "가맹사업 선진화 기반 구축 사업 수행기관(보조사업자) 모집 재공고",
-      "org": "유통물류과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/68286/view?mno=&pageIndex=2",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-가맹사업 선진화 기반 구축 사업 수행기관(보조사업자) 모집 재공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관",
-        "보조사업자"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:31+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "유통산업 실태조사 사업 수행기관(보조사업자) 모집 공고",
-      "org": "유통물류과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/68183/view?mno=&pageIndex=2",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-유통산업 실태조사 사업 수행기관(보조사업자) 모집 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관",
-        "보조사업자"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:31+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "유통산업 상생협력 및 발전기반 조성 사업 수행기관(보조사업자) 모집 공고",
-      "org": "유통물류과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/68182/view?mno=&pageIndex=3",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-유통산업 상생협력 및 발전기반 조성 사업 수행기관(보조사업자) 모집 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관",
-        "보조사업자"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:31+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2022년도 산업맞춤형 전문기술인력양성사업 수행기관 모집공고",
-      "org": "소재부품장비시장지원과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/67401/view?mno=&pageIndex=3",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2022년도 산업맞춤형 전문기술인력양성사업 수행기관 모집공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관"
-      ],
-      "is_duplicate": true,
-      "collected_at": "2026-12-07T18:01:31+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2022년도 사업재편 이행전략 컨설팅 지원사업 컨설팅 수행기관 신규 모집 공고",
-      "org": "산업정책과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/67396/view?mno=&pageIndex=3",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2022년도 사업재편 이행전략 컨설팅 지원사업 컨설팅 수행기관 신규 모집 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관"
-      ],
-      "is_duplicate": true,
-      "collected_at": "2026-12-07T18:01:31+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2022년도 디지털통상 전문인력양성 사업 수행기관(보조사업자) 모집",
-      "org": "디지털경제통상과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/67358/view?mno=&pageIndex=3",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2022년도 디지털통상 전문인력양성 사업 수행기관(보조사업자) 모집",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관",
-        "보조사업자"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:31+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2022년 디지털 뿌리 명장 교육센터 수행기관 모집 공고",
-      "org": "소재부품장비총괄과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/67244/view?mno=&pageIndex=3",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2022년 디지털 뿌리 명장 교육센터 수행기관 모집 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:31+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2021년도 사업재편 연계 컨설팅 지원사업 컨설팅 수행기관 신규 모집 공고",
-      "org": "산업정책과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/66799/view?mno=&pageIndex=3",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2021년도 사업재편 연계 컨설팅 지원사업 컨설팅 수행기관 신규 모집 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:31+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2021년 풀필먼트 구축 시범사업 수행기관 공고",
-      "org": "유통물류과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/66755/view?mno=&pageIndex=3",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2021년 풀필먼트 구축 시범사업 수행기관 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관"
-      ],
-      "is_duplicate": true,
-      "collected_at": "2026-12-07T18:01:31+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2021년 「신뢰성기반활용지원사업」 수행기관 모집 공고",
-      "org": "소재부품장비시장지원과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/66723/view?mno=&pageIndex=3",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2021년 「신뢰성기반활용지원사업」 수행기관 모집 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관"
-      ],
-      "is_duplicate": true,
-      "collected_at": "2026-12-07T18:01:31+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2021년도 산업맞춤형 전문기술인력양성(재직자 맞춤형 기술교육) 사업 수행기관 모집 공고",
-      "org": "소재부품장비총괄과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/66563/view?mno=&pageIndex=3",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2021년도 산업맞춤형 전문기술인력양성(재직자 맞춤형 기술교육) 사업 수행기관 모집 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관"
-      ],
-      "is_duplicate": true,
-      "collected_at": "2026-12-07T18:01:31+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2023년도 중견기업재도약지원사업  사전타당성연구(기술컨설팅) 지원기관(민간 포함) 모집 공고",
-      "org": "중견기업정책과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/68121/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2023년도 중견기업재도약지원사업  사전타당성연구(기술컨설팅) 지원기관(민간 포함) 모집 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "지원기관"
-      ],
-      "is_duplicate": true,
-      "collected_at": "2026-12-07T18:01:32+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2022년도 중견기업재도약지원사업 사전타당성연구(기술컨설팅) 지원기관(민간포함) 모집 공고",
-      "org": "중견기업정책과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/67198/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2022년도 중견기업재도약지원사업 사전타당성연구(기술컨설팅) 지원기관(민간포함) 모집 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "지원기관"
-      ],
-      "is_duplicate": true,
-      "collected_at": "2026-12-07T18:01:32+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "비즈니스아이디어(BI) 사업화지원기관 추가지정 신청 공고",
-      "org": "산업기술시장과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/62778/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-비즈니스아이디어(BI) 사업화지원기관 추가지정 신청 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "지원기관"
-      ],
-      "is_duplicate": true,
-      "collected_at": "2026-12-07T18:01:32+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "소재부품장비 융합혁신지원단 참여기관 모집 공고",
-      "org": "소재부품장비개발과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/70653/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-소재부품장비 융합혁신지원단 참여기관 모집 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "참여기관"
-      ],
-      "is_duplicate": true,
-      "collected_at": "2026-12-07T18:01:33+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "FTA 실무인력 양성사업 전담기관 모집 공고",
-      "org": "통상협정활용과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/71441/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-FTA 실무인력 양성사업 전담기관 모집 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "전담기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:34+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "미래자동차 부품 전문기업 지정 및 지원 전담기관 선정 공고문",
-      "org": "자동차과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/69797/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-미래자동차 부품 전문기업 지정 및 지원 전담기관 선정 공고문",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "전담기관"
-      ],
-      "is_duplicate": true,
-      "collected_at": "2026-12-07T18:01:34+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "코리아세일페스타 사업 전담기관 모집 (재)공고",
-      "org": "유통물류과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/65276/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-코리아세일페스타 사업 전담기관 모집 (재)공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "전담기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:34+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "유통산업 실태조사 사업 전담기관 모집 (재)공고",
-      "org": "유통물류과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/65275/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-유통산업 실태조사 사업 전담기관 모집 (재)공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "전담기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:34+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "유통산업 실태조사 사업 전담기관 모집공고",
-      "org": "유통물류과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/65255/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-유통산업 실태조사 사업 전담기관 모집공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "전담기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:34+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "유통산업 상생협력 및 발전기반조성 사업 전담기관 모집공고",
-      "org": "유통물류과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/65254/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-유통산업 상생협력 및 발전기반조성 사업 전담기관 모집공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "전담기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:34+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "코리아세일페스타 사업 전담기관 모집공고",
-      "org": "유통물류과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/65242/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-코리아세일페스타 사업 전담기관 모집공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "전담기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:34+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "FTA활용 전문인력양성 전담기관 모집 공고",
-      "org": "총괄기획과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/64567/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-FTA활용 전문인력양성 전담기관 모집 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "전담기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:34+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "자유무역지역 성과평가 전담기관 공고",
-      "org": "산업물류투자팀",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/64117/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-자유무역지역 성과평가 전담기관 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "전담기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:34+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "엔지니어링 표준품셈 관리기관 선정 공고",
-      "org": "엔지니어링디자인과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/64538/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-엔지니어링 표준품셈 관리기관 선정 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "관리기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:35+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "중소·중견기업 수입규제 대응지원 사업 보조사업자 선정 공모",
-      "org": "통상법무기획과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/70744/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-중소·중견기업 수입규제 대응지원 사업 보조사업자 선정 공모",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "보조사업자"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:36+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "중소·중견기업 수입규제 대응지원 사업 보조사업자 선정 공모 (긴급)",
-      "org": "통상법무기획과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/70125/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-중소·중견기업 수입규제 대응지원 사업 보조사업자 선정 공모 (긴급)",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "보조사업자"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:36+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2025년 풍력 현장기술인력양성 플랫폼 구축 지원  보조사업자 모집 공고",
-      "org": "에너지기술과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/70065/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2025년 풍력 현장기술인력양성 플랫폼 구축 지원  보조사업자 모집 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "보조사업자"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:36+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2024년 에너지산업융복합단지 활성화 지원사업 보조사업자 모집 공고",
-      "org": "에너지기술과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/69389/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2024년 에너지산업융복합단지 활성화 지원사업 보조사업자 모집 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "보조사업자"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:36+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2023년도 수소터빈 시험연구센터 구축사업 보조사업자 모집 공고",
-      "org": "전력산업정책과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/68863/view?mno=&pageIndex=1",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2023년도 수소터빈 시험연구센터 구축사업 보조사업자 모집 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "보조사업자"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:36+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2023년도 바이오사업화촉진지원사업 보조사업자 선정 공고",
-      "org": "바이오융합산업과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/68229/view?mno=&pageIndex=2",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2023년도 바이오사업화촉진지원사업 보조사업자 선정 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "보조사업자"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:37+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "｢LNG 냉열 활용 냉매물류단지 기반 구축사업｣ 보조사업자 모집 공고",
-      "org": "가스산업과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/67769/view?mno=&pageIndex=2",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-｢LNG 냉열 활용 냉매물류단지 기반 구축사업｣ 보조사업자 모집 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "보조사업자"
-      ],
-      "is_duplicate": true,
-      "collected_at": "2026-12-07T18:01:37+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2022년 「바이오나노산업개방형생태계조성촉진사업」 신규 내역사업 보조사업자 선정 모집 공고",
-      "org": "바이오융합산업과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/67303/view?mno=&pageIndex=3",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2022년 「바이오나노산업개방형생태계조성촉진사업」 신규 내역사업 보조사업자 선정 모집 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "보조사업자"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:37+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2022년 바이오인력양성사업 보조사업자 모집 공고",
-      "org": "바이오융합산업과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/67253/view?mno=&pageIndex=3",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2022년 바이오인력양성사업 보조사업자 모집 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "보조사업자"
-      ],
-      "is_duplicate": true,
-      "collected_at": "2026-12-07T18:01:37+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2021년 「바이오나노산업개방형생태계조성촉진사업」 신규지원과제 보조사업자 모집 공고",
-      "org": "바이오융합산업과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/66758/view?mno=&pageIndex=3",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2021년 「바이오나노산업개방형생태계조성촉진사업」 신규지원과제 보조사업자 모집 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "보조사업자"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:37+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "2021년 바이오인력양성사업 보조사업자 모집 공고",
-      "org": "바이오융합산업과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/66561/view?mno=&pageIndex=3",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-2021년 바이오인력양성사업 보조사업자 모집 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "보조사업자"
-      ],
-      "is_duplicate": true,
-      "collected_at": "2026-12-07T18:01:37+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "광융합제품 글로벌보급 지원사업 보조사업자 선정 재공고",
-      "org": "전자전기과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/65952/view?mno=&pageIndex=3",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-광융합제품 글로벌보급 지원사업 보조사업자 선정 재공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "보조사업자"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:37+09:00"
-    },
-    {
-      "source": "MOTIE",
-      "source_name": "산업통상부(본체)",
-      "title": "라이다융합산업상용화기술지원사업 보조사업자 선정 공고",
-      "org": "전자전기과",
-      "period_text": "",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/64930/view?mno=&pageIndex=3",
-      "collect_method": "CRAWL",
-      "stage": "모집공고",
-      "external_id": "MOTIE-라이다융합산업상용화기술지원사업 보조사업자 선정 공고",
-      "content": "",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "보조사업자"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T18:01:37+09:00"
+      "collected_at": "2026-12-07T18:31:54+09:00"
     },
     {
       "source": "KOSMES",
