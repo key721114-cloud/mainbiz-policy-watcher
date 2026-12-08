@@ -17,6 +17,7 @@ PRD 상 나라장터는 '모집공고'가 아니라 이미 선정된 사업자�
 """
 from __future__ import annotations
 
+import time
 from datetime import datetime, timedelta
 
 import requests
@@ -36,6 +37,8 @@ OPERATIONS = {
 MAX_WINDOW_DAYS = 7
 OK_CODES = {"00"}
 NO_DATA_CODES = {"03"}  # 데이터 없음 - 이 둘 외의 resultCode는 오류로 본다
+RETRY_ATTEMPTS = 3
+RETRY_WAIT_SECONDS = 10
 
 DETAIL_URL_TMPL ="https://www.g2b.go.kr/ep/invitation/publicity/bidPublicityDtl.do?bidno={no}&bidseq={ord}"
 
@@ -51,7 +54,7 @@ class G2BAdapter(Adapter):
         lookback_days: int = 21,
         num_of_rows: int = 100,
         max_pages_per_call: int = 10,
-        timeout: int = 30,
+        timeout: int = 60,
     ):
         self.service_key = service_key
         self.keywords = keywords
@@ -120,13 +123,28 @@ class G2BAdapter(Adapter):
             end_day = start_day - timedelta(days=1)
         return windows
 
+    def _get_json(self, operation: str, params: dict) -> dict:
+        # 7일 구간 분할로 한 번 수집에 70회 넘게 호출하게 되면서, 호출 1건의 Read timeout이
+        # 소스 전체 실패로 번짐(2026-12-08 실제 발생) - MSS와 같은 방식으로 재시도한다.
+        for attempt in range(1, RETRY_ATTEMPTS + 1):
+            try:
+                resp = requests.get(f"{BASE_URL}/{operation}", params=params, timeout=self.timeout)
+                resp.raise_for_status()
+                return resp.json()
+            except (requests.Timeout, requests.ConnectionError) as exc:
+                if attempt == RETRY_ATTEMPTS:
+                    raise
+                print(f"[G2B] {attempt}차 시도 실패({exc.__class__.__name__}) - {RETRY_WAIT_SECONDS}초 후 재시도")
+                time.sleep(RETRY_WAIT_SECONDS)
+        raise AssertionError("unreachable")
+
     def _fetch_operation(self, operation: str, keyword: str, begin: str, end: str) -> list[dict]:
         rows: list[dict] = []
         page = 1
         while page <= self.max_pages_per_call:
-            resp = requests.get(
-                f"{BASE_URL}/{operation}",
-                params={
+            payload = self._get_json(
+                operation,
+                {
                     "serviceKey": self.service_key,
                     "pageNo": page,
                     "numOfRows": self.num_of_rows,
@@ -136,10 +154,7 @@ class G2BAdapter(Adapter):
                     "bidNtceNm": keyword,
                     "type": "json",
                 },
-                timeout=self.timeout,
             )
-            resp.raise_for_status()
-            payload = resp.json()
             # 오류일 때는 최상위 키가 "response"가 아니라
             # "nkoneps.com.response.ResponseError"처럼 다른 이름으로 온다
             response = payload.get("response") or next(iter(payload.values()), {})
