@@ -10,8 +10,10 @@ PRD 상 나라장터는 '모집공고'가 아니라 이미 선정된 사업자�
   - 신규 공고 조기포착용이 아니라 선정 사업 후속 추적용 보조 소스이므로,
     API 자체가 bidNtceNm(공고명) 키워드 검색을 지원하는 점을 활용해
     keywords.env 키워드로 직접 필터링해서 불필요한 대량 수집을 피한다.
-  - 한 번의 날짜범위 조회는 약 1개월을 넘기면 "입력범위값 초과 에러"가
-    나는 것을 확인했다 - lookback_days 기본값을 21일로 보수적으로 잡는다.
+  - 한 번의 날짜범위 조회 허용 폭이 2026-11경 약 1개월 → 7일로 줄었다(resultCode 07
+    "입력범위값 초과 에러"). 그걸 결과 없음으로 오인해 11월 중순부터 계속 0건이었음.
+    그래서 lookback_days(21일)를 MAX_WINDOW_DAYS 구간으로 쪼개 조회하고,
+    정상/데이터없음 외의 resultCode는 예외로 올려 소스 실패로 드러나게 한다.
 """
 from __future__ import annotations
 
@@ -30,7 +32,12 @@ OPERATIONS = {
     "SERVC": "getBidPblancListInfoServcPPSSrch",  # 용역
 }
 
-DETAIL_URL_TMPL = "https://www.g2b.go.kr/ep/invitation/publicity/bidPublicityDtl.do?bidno={no}&bidseq={ord}"
+# 한 번 조회할 수 있는 최대 일수(시작일 00:00 ~ 종료일 23:59, 양 끝 포함)
+MAX_WINDOW_DAYS = 7
+OK_CODES = {"00"}
+NO_DATA_CODES = {"03"}  # 데이터 없음 - 이 둘 외의 resultCode는 오류로 본다
+
+DETAIL_URL_TMPL ="https://www.g2b.go.kr/ep/invitation/publicity/bidPublicityDtl.do?bidno={no}&bidseq={ord}"
 
 
 class G2BAdapter(Adapter):
@@ -57,16 +64,17 @@ class G2BAdapter(Adapter):
         if not self.keywords:
             return []
 
-        now = datetime.now()
-        begin = (now - timedelta(days=self.lookback_days)).strftime("%Y%m%d0000")
-        end = now.strftime("%Y%m%d2359")
+        windows = self._date_windows(datetime.now())
 
         seen_ids: set[str] = set()
         results: list[Announcement] = []
 
         for op_key, operation in OPERATIONS.items():
             for keyword in self.keywords:
-                for row in self._fetch_operation(operation, keyword, begin, end):
+                rows = []
+                for begin, end in windows:
+                    rows.extend(self._fetch_operation(operation, keyword, begin, end))
+                for row in rows:
                     bid_no = row.get("bidNtceNo") or ""
                     bid_ord = row.get("bidNtceOrd") or "000"
                     uid = f"{bid_no}-{bid_ord}"
@@ -101,6 +109,17 @@ class G2BAdapter(Adapter):
 
         return results
 
+    def _date_windows(self, now: datetime) -> list[tuple[str, str]]:
+        """오늘부터 lookback_days 전까지를 MAX_WINDOW_DAYS일 단위 (시작, 종료) 구간으로 쪼갠다."""
+        windows = []
+        end_day = now.date()
+        first_day = end_day - timedelta(days=self.lookback_days)
+        while end_day >= first_day:
+            start_day = max(first_day, end_day - timedelta(days=MAX_WINDOW_DAYS - 1))
+            windows.append((start_day.strftime("%Y%m%d0000"), end_day.strftime("%Y%m%d2359")))
+            end_day = start_day - timedelta(days=1)
+        return windows
+
     def _fetch_operation(self, operation: str, keyword: str, begin: str, end: str) -> list[dict]:
         rows: list[dict] = []
         page = 1
@@ -121,11 +140,15 @@ class G2BAdapter(Adapter):
             )
             resp.raise_for_status()
             payload = resp.json()
-            response = payload.get("response", {})
+            # 오류일 때는 최상위 키가 "response"가 아니라
+            # "nkoneps.com.response.ResponseError"처럼 다른 이름으로 온다
+            response = payload.get("response") or next(iter(payload.values()), {})
             header = response.get("header", {})
-            if header.get("resultCode") != "00":
-                # 결과 없음(코드 04 등) 포함 - 예외로 전체를 죽이지 않고 조용히 스킵
+            code = header.get("resultCode")
+            if code in NO_DATA_CODES:
                 break
+            if code not in OK_CODES:
+                raise RuntimeError(f"G2B API 오류 {code}: {header.get('resultMsg')}")
 
             body = response.get("body", {})
             items = body.get("items") or []
