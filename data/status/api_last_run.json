@@ -4,27 +4,27 @@
     "status": "OK",
     "count": 2235,
     "error": "",
-    "run_at": "2026-12-08T09:45:08+09:00"
+    "run_at": "2026-12-08T10:24:52+09:00"
   },
   {
     "label": "KSTARTUP(창업진흥원(K-Startup))",
     "status": "OK",
     "count": 400,
     "error": "",
-    "run_at": "2026-12-08T09:45:08+09:00"
+    "run_at": "2026-12-08T10:24:52+09:00"
   },
   {
     "label": "BIZINFO(기업마당)",
     "status": "OK",
     "count": 1119,
     "error": "",
-    "run_at": "2026-12-08T09:45:08+09:00"
+    "run_at": "2026-12-08T10:24:52+09:00"
   },
   {
     "label": "G2B(나라장터(조달청))",
-    "status": "OK",
+    "status": "FAIL",
     "count": 0,
-    "error": "",
-    "run_at": "2026-12-08T09:45:08+09:00"
+    "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=30)",
+    "run_at": "2026-12-08T10:24:52+09:00"
   }
 ]
