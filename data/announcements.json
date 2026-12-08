@@ -1,617 +1,7 @@
 {
-  "generated_at": "2026-12-07T18:31:57+09:00",
+  "generated_at": "2026-12-08T09:45:11+09:00",
   "count": 557,
   "items": [
-    {
-      "source": "KSTARTUP",
-      "source_name": "창업진흥원(K-Startup)",
-      "title": "2027년도 초격차 스타트업 프로젝트 기술 사업화 주관기관 모집 공고",
-      "org": "중소벤처기업부 장관",
-      "period_text": "2026-12-04~2026-12-23",
-      "period_start": "2026-12-04",
-      "period_end": "2026-12-23",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179953",
-      "collect_method": "API",
-      "stage": "모집공고",
-      "external_id": "KSTARTUP-179953",
-      "content": "초격차 스타트업 기술 완성·고도화를 통해 글로벌 진출과 국내·외 스케일업 지원을 위한「초격차 스타트업 프로젝트」주관기관을 다음과 같이 모집 공고합니다.",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "주관기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T16:34:55+09:00"
-    },
-    {
-      "source": "KSTARTUP",
-      "source_name": "창업진흥원(K-Startup)",
-      "title": "2027년 창업중심대학 신규 주관기관 모집공고",
-      "org": "중소벤처기업부",
-      "period_text": "2026-12-02~2026-12-23",
-      "period_start": "2026-12-02",
-      "period_end": "2026-12-23",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179941",
-      "collect_method": "API",
-      "stage": "모집공고",
-      "external_id": "KSTARTUP-179941",
-      "content": "대학·청년·지역 창업 활성화를 위해 우수한 창업지원 역량을 보유한 창업중심대학 신규 주관기관을 다음과 같이 모집합니다.",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "주관기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T16:34:55+09:00"
-    },
-    {
-      "source": "KSTARTUP",
-      "source_name": "창업진흥원(K-Startup)",
-      "title": "2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고",
-      "org": "중소벤처기업부 장관",
-      "period_text": "2026-11-25~2026-12-28",
-      "period_start": "2026-11-25",
-      "period_end": "2026-12-28",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179887",
-      "collect_method": "API",
-      "stage": "모집공고",
-      "external_id": "KSTARTUP-179887",
-      "content": "국내 창업기업의 해외 진출 가능성 탐색 및 글로벌 시장 안착지원을 수행할 범부처 협업 글로벌 액셀러레이팅(GMEP) 주관기관을 다음과 같이 모집 공고합니다.",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "주관기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T16:34:55+09:00"
-    },
-    {
-      "source": "KSTARTUP",
-      "source_name": "창업진흥원(K-Startup)",
-      "title": "2026년 중동 상황 대응 규격 컨설팅 지원사업「수혜기업 모집」",
-      "org": "서울경제진흥원",
-      "period_text": "2026-10-28~2026-11-09",
-      "period_start": "2026-10-28",
-      "period_end": "2026-11-09",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179723",
-      "collect_method": "API",
-      "stage": "모집공고",
-      "external_id": "KSTARTUP-179723",
-      "content": "서울경제진흥원(SBA)에서는 미·이란 분쟁 등 중동 상황 장기화로 인해 수출 통관·인증 장벽 및 물류·계약 애로를 겪고 있거나, 중동(GCC) 및 이슬람권 대체시장으로 진출하려는 서울 소재 중소기업을 위해 SBA가 엄선한 전문 수행기관을 1:1 매칭하여 현지 규격·인허가 취득 전 과정을 실무 대행하는 「2026년 중동 상황 대응 규격 컨설팅 지원사업」 참여기업(수혜기업)을 다음과 같이 모집합니다.",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T16:34:57+09:00"
-    },
-    {
-      "source": "KSTARTUP",
-      "source_name": "창업진흥원(K-Startup)",
-      "title": "2027년도 '맞춤형 해외 저작권 바우처 지원' 사업 수행기관 모집 공고",
-      "org": "한국저작권보호원장",
-      "period_text": "2026-11-04~2026-11-30",
-      "period_start": "2026-11-04",
-      "period_end": "2026-11-30",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179722",
-      "collect_method": "API",
-      "stage": "모집공고",
-      "external_id": "KSTARTUP-179722",
-      "content": "해외로 진출하는 K-콘텐츠 기업 및 개인의 경쟁력 강화와 저작권 보호를 위한 ‘맞춤형 해외 저작권 바우처 지원’ 사업의 수행기관을 아래와 같이 모집합니다.",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T16:34:57+09:00"
-    },
-    {
-      "source": "KSTARTUP",
-      "source_name": "창업진흥원(K-Startup)",
-      "title": "2027년도 초기창업·창업도약 패키지 사업 신규 주관기관 모집  수정공고",
-      "org": "중소벤처기업부 장관",
-      "period_text": "2026-10-30~2026-11-23",
-      "period_start": "2026-10-30",
-      "period_end": "2026-11-23",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179705",
-      "collect_method": "API",
-      "stage": "모집공고",
-      "external_id": "KSTARTUP-179705",
-      "content": "성장단계별(초기·도약기) 창업기업 발굴 및 육성을 위해 우수한 창업지원 역량을 갖춘 초기창업·창업도약 패키지 사업의 주관기관을 다음과 같이 모집 공고합니다.",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "주관기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T16:34:57+09:00"
-    },
-    {
-      "source": "KSTARTUP",
-      "source_name": "창업진흥원(K-Startup)",
-      "title": "2027년도 초기창업·창업도약 패키지 사업 신규 주관기관 모집 공고",
-      "org": "중소벤처기업부 장관",
-      "period_text": "2026-10-30~2026-11-03",
-      "period_start": "2026-10-30",
-      "period_end": "2026-11-03",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179660",
-      "collect_method": "API",
-      "stage": "모집공고",
-      "external_id": "KSTARTUP-179660",
-      "content": "성장단계별(초기·도약기) 창업기업 발굴 및 육성을 위해 우수한 창업지원 역량을 갖춘 초기창업·창업도약 패키지 사업의 주관기관을 다음과 같이 모집 공고합니다.",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "주관기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T16:34:57+09:00"
-    },
-    {
-      "source": "BIZINFO",
-      "source_name": "기업마당",
-      "title": "2026년 4차 전력정보화 및 정책지원사업(재생에너지 분야) 과제 공고(수행기관 재선정)",
-      "org": "기후에너지환경부",
-      "period_text": "2026-12-03 ~ 2026-12-09",
-      "period_start": "2026-12-03",
-      "period_end": "2026-12-09",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128270",
-      "collect_method": "API",
-      "stage": "모집공고",
-      "external_id": "BIZINFO-PBLN_000000000128270",
-      "content": "2026년도 전력정보화 및 정책지원사업(재생에너지 분야) 지원 과제의 계속 추진을 위한 수행기관을 선정하고자 다음과 같이 공고하오니, 참여를 희망하는 기관은 신청하여 주시기 바랍니다. ☞「국가연구개발혁신법」및 동법 시행령에서 정한 기관, 또는「에너지기술개발사업 공통 운영요령」제2조에 해당하는 기관 ※ 법령 검토와 관련된 과제의 경우 「변호사법」에 따라 설립된 전문성을 갖춘 기관도 참여 가능 - 주관연구개발기관 및 공동연구개발기관이 기업인 경우는 접수마감일(’26.12.10.)을 기준으로 법인사업자 또는 동등 이상의 자격을 보유한 사업자 ☞ 고내구성ㆍ친환경 모듈 보급 확대를 위한 탄소배출 등급 체계 개선 연구개발비 지원 ※ 자세한 지원내용 공고문 참조",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T16:35:01+09:00"
-    },
-    {
-      "source": "BIZINFO",
-      "source_name": "기업마당",
-      "title": "2027년 창업중심대학 신규 주관기관 모집 공고",
-      "org": "중소벤처기업부",
-      "period_text": "2026-12-02 ~ 2026-12-23",
-      "period_start": "2026-12-02",
-      "period_end": "2026-12-23",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128233",
-      "collect_method": "API",
-      "stage": "모집공고",
-      "external_id": "BIZINFO-PBLN_000000000128233",
-      "content": "대학ㆍ청년ㆍ지역 창업 활성화를 위해 우수한 창업지원 역량을 보유한 창업중심대학 신규 주관기관을 모집하오니 보다 자세한 사항은 붙임의 공고문을 확인해주시기 바랍니다. ☞ 수도권, 충청권, 호남권, 강원권, 대경권, 동남권 소재 창업지원 전담조직(인력), 협력 네트워크, 인프라 등을 보유하고, 아래 신청 자격 중 어느 하나에 해당하는 대학 - 신청 대학은 권역 내 지방정부, 타 대학(해외대학 포함), 기관, 연구소, 투자사 등 협력기관을 구성하여 사업 참여 가능 - 사업에 신청하는 본교(캠퍼스 포함) 또는 분교에 창업지원기능 결집, 창업지원조직 설치 유무가 확인되어야 함 ※ 자세한 지원대상 공고문 참조 ☞ 중장기 창업활성화 전략 수립 및 실행, 지방정부 협력체계 구축, 창업기업 발굴 및 스케일업 지원, 중장기 목표 및 계획 달성 평가 지원",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "주관기관"
-      ],
-      "is_duplicate": true,
-      "collected_at": "2026-12-07T16:35:01+09:00"
-    },
-    {
-      "source": "BIZINFO",
-      "source_name": "기업마당",
-      "title": "2027년 상생협력 실증 프로그램 사전 공고",
-      "org": "기후에너지환경부",
-      "period_text": "2026-11-23 ~ 2026-12-10",
-      "period_start": "2026-11-23",
-      "period_end": "2026-12-10",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128157",
-      "collect_method": "API",
-      "stage": "모집공고",
-      "external_id": "BIZINFO-PBLN_000000000128157",
-      "content": "「2027년 상생협력 실증 프로그램」사업의 본 공고에 앞서 희망기업 참여율 제고, 지원 준비기간 확보 등을 위해 다음과 같이 사업 내용을 사전 공고하오니 사전 신청을 희망하는 기업은 2026.12.10.(목) 18:00 까지 신청하여 주시기 바랍니다. ☞ 환경 분야 기술을 보유한 공급기업과 관련 설비를 설치하고자 하는 수요기관으로 구성된 컨소시엄(수행기관) - (공급기업) 신청과제 관련 환경기술 권리를 보유한 중소ㆍ중견기업 - (수요기관) 실증장소를 제공하는 대기업, 중소ㆍ중견, 지자체, 공공기관 등 - 지원분야 : 기후ㆍ에너지ㆍ환경 AI 기술, 기후위기 대응기술, 오염방지 및 보전ㆍ보건기술, 자원순환기술 ☞ 수요기관 내 설비를 제작ㆍ설치하는데 소요되는 자금 컨소시엄당 최대 15억원 이내 지원",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T16:35:05+09:00"
-    },
-    {
-      "source": "BIZINFO",
-      "source_name": "기업마당",
-      "title": "2027년 마이데이터 중계 인프라 운영 지원사업 공모",
-      "org": "개인정보보호위원회",
-      "period_text": "2026-11-23 ~ 2026-12-14",
-      "period_start": "2026-11-23",
-      "period_end": "2026-12-14",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128075",
-      "collect_method": "API",
-      "stage": "모집공고",
-      "external_id": "BIZINFO-PBLN_000000000128075",
-      "content": "개인정보보호위원회와 한국인터넷진흥원은 국내 마이데이터 제도 및 이종 산업 간 연계체계의 안정적 운영을 위하여 2027년 마이데이터 중계 인프라 운영 지원사업의 참가기업 및 기관을 모집하오니 많은 참여 바랍니다. ☞「개인정보 보호법 시행령」제42조의9제1항제1호에 따라 중계 전문기관으로 지정되어 중계 인프라를 운영 중인 기업 또는 기관 ☞ 중계전문기관 운영 업무 수행에 필요한 운영비용 지원 -「개인정보 보호법」제35조의2에 따른 개인정보 전송 요구권에 따라 마이데이터의 중계 업무를 수행하고, 마이데이터 유관 사업 및 참여기관 연계 지원",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "참여기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T16:35:05+09:00"
-    },
-    {
-      "source": "BIZINFO",
-      "source_name": "기업마당",
-      "title": "[대구] 2026년 기업집적지 현장캠퍼스 운영(디지털전환) 맞춤개발 프로젝트  기업 추가 모집 공고(지역성장 인재양성체계(앵커)사업)",
-      "org": "대구광역시",
-      "period_text": "2026-11-16 ~ 2026-12-31",
-      "period_start": "2026-11-16",
-      "period_end": "2026-12-31",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127962",
-      "collect_method": "API",
-      "stage": "모집공고",
-      "external_id": "BIZINFO-PBLN_000000000127962",
-      "content": "경북대학교 첨단정보통신융합산업기술원에서는 대구 앵커 사업 ‘3-2) 기업집적지 현장캠퍼스 운영’ 단위과제 수행과 관련하여 디지털전환을 통한 경쟁력 강화를 지원하고자 지원대상 기업을 모집합니다. ☞ 대구광역시에 본사, 지사, 공장, 연구소 중 하나 이상 소재 - 경북대 소속 인력(전임, 비전임 교수, 연구원 등) 및 기업지원기관(연구소 포함)과 공동으로 컨소시엄을 구성하여 신청 가능 - 지원분야 : 디지털 제조 관련 전후방 분야(제조 디지털전환 全분야) ※ 제조와 직접적으로 연계되지 않은 분야(예: 마케팅, 유통 등)는 지원 제외 ☞ 맞춤 개발 프로젝트에 따른 개발비 등 지원(과제당 2,000만원 내외) - 재료비 : 개발 등에 소요되는 재료비 - 외부 용역비 : 개발 아이디어 검증, 성능 및 품질 테스트, 디자인 및 사용성 평가 등을 위한 용역비 지원 - 지식재산권 획득 등 : 특허출원ㆍ등록비 등 ※ 자세한 지원내용 공고문 참조",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "지원기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T16:35:08+09:00"
-    },
-    {
-      "source": "BIZINFO",
-      "source_name": "기업마당",
-      "title": "[대전] 사회연대경제 청년 일경험사업 시범사업 4차 참여기업 추가 모집 공고",
-      "org": "행정안전부",
-      "period_text": "2026-11-05 ~ 2026-12-31",
-      "period_start": "2026-11-05",
-      "period_end": "2026-12-31",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127762",
-      "collect_method": "API",
-      "stage": "모집공고",
-      "external_id": "BIZINFO-PBLN_000000000127762",
-      "content": "대전일자리경제진흥원은 행정안전부와 대전광역시가 함께 추진하는「사회연대경제 청년 일경험 시범사업」의 운영기관으로서, 미취업 청년에게 사회연대경제 분야의 양질의 일경험 기회를 제공하기 위한 참여기업을 모집합니다. ☞「마을기업 육성 및 지원에 관한 법률」에 따른 마을기업,「협동조합 기본법」에 따른 협동조합, 고용 10인 미만 사회연대경제 관련 비영리법인ㆍ단체 등 - 사업을 정상적으로 영위하고 있을 것 - 최근 6개월 내 실질적인 경영활동이 확인될 것 ☞ 참여청년 인건비, 참여청년 1인당 운영비 월 20만원, 멘토수당 월 15만원, 4대보험료 기업부담분(11.47%) 지원",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "운영기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T16:35:08+09:00"
-    },
-    {
-      "source": "BIZINFO",
-      "source_name": "기업마당",
-      "title": "2026년 시설농업 AI로봇 실증기반 구축사업 기술지원(기술지도) 수혜기업 모집 공고",
-      "org": "산업통상부",
-      "period_text": "상시 접수",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127373",
-      "collect_method": "API",
-      "stage": "모집공고",
-      "external_id": "BIZINFO-PBLN_000000000127373",
-      "content": "한국생산기술연구원에서는 산업통상부에서 시행하는2026년 시설농업 AI로봇 실증기반 구축사업(주관: 한국전자기술연구원)」의 일환으로, 국내 시설농업 AI로봇 산업의 기업 경쟁력 강화를 위해 관련 기업 (혹은 연관기업)을 대상으로 “기술지도” 지원을 공고하오니, 희망하시는 기업의 많은 참여 바랍니다. ☞ 시설농업AI로봇(본사, 공장, 연구소 등) 관련 기업 및 연관기업 ※ 연관기업: 시설농업AI로봇 완제품 제조뿐만 아니라 AI모델, 로봇 부품, 설계, SW 등을 개발하는 기업 포함 ☞ 지원 기관의 전문 인력을 통한 기술지도, 지원기관 방문 또는 기업 현장 방문을 통한 기술지도 지원",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "지원기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T16:35:08+09:00"
-    },
-    {
-      "source": "BIZINFO",
-      "source_name": "기업마당",
-      "title": "[전남광주] 2026년 제작 장비사용 수수료 지원사업 농식품업체 모집 공고",
-      "org": "전남광주통합특별시",
-      "period_text": "예산 소진시까지",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126835",
-      "collect_method": "API",
-      "stage": "모집공고",
-      "external_id": "BIZINFO-PBLN_000000000126835",
-      "content": "2026년도 전라남도가 지원하는 시제품 제작 장비사용 수수료 지원사업 수행기관으로 지정된 (재)남해안권발효식품산업지원센터에서 농식품업체를 대상으로 모집을 안내하오니, 해당 참여를 희망하는 전남지역 농식품업체의 많은 신청 바랍니다. ☞ (농식품업체) 주 사업장이 도내에 위치한 즉석판매제조가공업, 식품제조가공업, 건강기능식품 제조가공업 등록을 마친 식품기업 ☞ 시제품 제작을 위해 연구장비 지원기관이 보유한 장비 사용에 따른 수수료 업체당 최대 10백만원 지원",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관",
-        "지원기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T16:35:11+09:00"
-    },
-    {
-      "source": "BIZINFO",
-      "source_name": "기업마당",
-      "title": "[충북] 2026년 지역 중대재해 예방 사각지대 해소사업 대상기업 모집 변경 공고(충북 중대재해 4각지대 해소ㆍ3중 안전 방호망 구축 사업)",
-      "org": "충청북도",
-      "period_text": "모집 완료시까지",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126501",
-      "collect_method": "API",
-      "stage": "모집공고",
-      "external_id": "BIZINFO-PBLN_000000000126501",
-      "content": "충청북도와 총괄 사업 운영기관인 한국표준협회는 도내 중대재해 사각지대에 놓인 영세ㆍ소규모 사업장의 자율 예방체계 구축 및 중대재해 예방을 위해 「충북 중대재해 4각지대 해소, 3중 안전 방호망 구축 사업」을 추진하고 있습니다. 이에 대상기업 모집기준을 완화하여 다음과 같이 변경공고하오니, 참여를 희망하는 건설현장 및 제조사업장에서는 안내에 따라 신청하여 주시기 바랍니다. ☞ 충북 청주, 충주, 제천, 진천, 음성 지역내 소재한 아래 과제별 요건에 해당하는 건설현장 및 사업장 - 과제1(건설업) : 공사금액 7억 미만 소규모 건설공사 현장 - 과제2(제조업) : 설립 10년 이상 노후 시설을 보유한 상시 근로자 30인미만 화재ㆍ폭발ㆍ누출ㆍ질식 위험 보유 영세 사업장 - 과제3(외국인/제조업) : 50인 미만 제조업 중 외국인 근로자 비중이 20% 이상인 영세 사업장 ☞ 단순한 장비나 물품 지원을 넘어 “안전진단(위험성평가 기반), 맞춤형 개선(공학적/관리적 지원), 역량 확보(교육ㆍ훈련 및 사후관리)로 이어지는 종합 패키지 형태 지원 ※ 자세한 지원내용 공고문 참조",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "운영기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T16:35:11+09:00"
-    },
-    {
-      "source": "BIZINFO",
-      "source_name": "기업마당",
-      "title": "[전남광주] 2026년 4차 사회연대경제 청년 일경험사업 시범사업 참여기업 모집 공고",
-      "org": "전남광주통합특별시",
-      "period_text": "모집 마감시",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126473",
-      "collect_method": "API",
-      "stage": "모집공고",
-      "external_id": "BIZINFO-PBLN_000000000126473",
-      "content": "전남사회적경제통합지원센터는 행정안전부와 전라남도가 공동 추진하는「사회연대경제 청년 일경험 시범사업」의 운영기관으로서, 미취업 청년에게 사회연대경제 분야의 양질의 일경험 기회를 제공하고자 참여기업을 모집합니다. ☞ 마을기업, 협동조합 및 고용 10인미만의 사회연대 경제 관련 비영리 법인ㆍ단체 - 3차 선정 이후 잔여 사업량이 발생한 지자체 소재 기업 ※ 참여가능 지역 : 담양군, 화순군, 무안군 ※ 자세한 지원대상 공고문 참조 ☞ 참여청년 인건비, 운영비, 멘토수당, 4대 보험료 기업 부담분(11.47%) 지원 ※ 자세한 지원내용 공고문 참조",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "운영기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T16:35:11+09:00"
-    },
-    {
-      "source": "BIZINFO",
-      "source_name": "기업마당",
-      "title": "[충남ㆍ충북ㆍ대전ㆍ세종] 2026년 중소기업 AI훈련확산센터 참여기업 모집 공고",
-      "org": "고용노동부",
-      "period_text": "모집 완료시",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125707",
-      "collect_method": "API",
-      "stage": "모집공고",
-      "external_id": "BIZINFO-PBLN_000000000125707",
-      "content": "한국생산성본부는 고용노동부와 한국산업인력공단이 주관하는 2026년 중소기업 AI훈련확산센터의 수행기관으로, 중소기업의 AI 도입 및 실무 역량 강화를 지원하고 있습니다. 맞춤형 AI 훈련과정 개발 및 무료훈련 지원 프로그램에 참여할 기업을 모집합니다. ☞ (충청권) 충남, 충북, 대전, 세종 + 상시근로자 20인 이상인 중소기업 ※ 단, AI 활용 의지가 강하거나 데이터 기반 업무가 있는 경우 20인 미만인 기업도 가능 (예: AI 기반 스타트업 등) ☞ AI 훈련과정 개발, AI 교육 지원 - AI 훈련과정 개발 : AI 훈련 로드맵 수립, AI PBL 과정 개발 지원 - AI 교육 : 외부 무료교육 연계, 자체훈련 비용(기업당 최대 783만원) 지원 ※ 자세한 지원내용 공고문 참조",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T16:35:14+09:00"
-    },
-    {
-      "source": "BIZINFO",
-      "source_name": "기업마당",
-      "title": "[전남광주] 2026년 전남형 신중년 사회연대경제 노동통합 모델 구축사업 참여기업 상시 모집 공고",
-      "org": "고용노동부",
-      "period_text": "상시 접수",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125345",
-      "collect_method": "API",
-      "stage": "모집공고",
-      "external_id": "BIZINFO-PBLN_000000000125345",
-      "content": "전남사회적경제통합지원센터에서는 고용노동부와 전라남도가 함께 추진하는「전략사업별 지역생태계 활성화 사업」의 운영기관으로서, 사회연대경제기업의 성장과 현장 혁신을 지원하고, 신중년의 경력과 전문성을 지역사회에 환원할 수 있는 지속가능한 노동통합 모델 구축을 위해 다음과 같이 참여기업을 모집하오니, 관련 기업의 적극적인 관심과 참여를 바랍니다. ☞ 근로자 5인 미만 기업(70%), 5인 이상 기업(30%) -「사회적기업 육성법」에 따른 (예비)사회적기업 -「마을기업 육성 및 지원에 관한 법률」에 따른 (예비)마을기업 -「협동조합 기본법」에 따른 사회적협동조합 ☞ 기업 운영비 월 23만원 지원 - 기업교육 운영, 현장배치 인턴십, 문제해결 프로젝트 수행 ※ 자세한 지원내용 공고문 참조",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "운영기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T16:35:14+09:00"
-    },
-    {
-      "source": "BIZINFO",
-      "source_name": "기업마당",
-      "title": "[경북] 청도군 2026년 스마트산업ㆍ문화관광 융합 신성장 지원사업 공고(시군구연고산업육성사업ㆍ스마트 기술 컨설팅)",
-      "org": "중소벤처기업부",
-      "period_text": "예산 소진시까지",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124442",
-      "collect_method": "API",
-      "stage": "모집공고",
-      "external_id": "BIZINFO-PBLN_000000000124442",
-      "content": "2026년도 중소벤처기업부와 경상북도 및 청도군이 지원하는 시군구 연고산업 육성사업 수행자로 선정된 수행기관별 지원 프로그램을 안내하오니, 해당 프로그램 참여를 희망하는 청도군 지역 중소기업의 많은 신청 바랍니다. ☞ 청도군에 소재(본사, 공장 기준)한 중소기업 - 농업(소규모 스마트팜), 제조가공(농식품 제조기업), 문화관광(콘텐츠 스타트업) 관련 분야 중 하나에 해당하는 기업 ☞ 스마트 기술 컨설팅 지원 - ICTㆍIoTㆍAX 등 스마트기술 적용 맞춤 컨설팅 - 스마트 기술 인프라 운영을 위한 기술지도",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T16:35:18+09:00"
-    },
-    {
-      "source": "BIZINFO",
-      "source_name": "기업마당",
-      "title": "AIoT융합부품 성능검증시스템 고도화사업 수혜기업모집 수시 공고",
-      "org": "산업통상부",
-      "period_text": "상시 접수",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124300",
-      "collect_method": "API",
-      "stage": "모집공고",
-      "external_id": "BIZINFO-PBLN_000000000124300",
-      "content": "2026년도 산업통상자원부와 충청북도, 청주시가 지원하는「AIoT융합부품 성능검증시스템 고도화사업」해당 프로그램 참여를 희망하는 기업의 많은 신청 바랍니다. ☞ AIoT융합부품 성능검증시스템 고도화사업 전ㆍ후방 연관 제품(기술) 분야 기업 ☞ 시제품 제작, 시험평가인증, 기술지도, 네트워크, 기타 등 ※ 수행기관 內 장비를 활용하여 기술지원 (직접지원, 각 수행기관별 연계기원 가능) ※ 자세한 지원내용 공고문 참조",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T16:35:18+09:00"
-    },
-    {
-      "source": "BIZINFO",
-      "source_name": "기업마당",
-      "title": "2026년 중소ㆍ중견기업 수입규제 대응 컨설팅 신청 공고",
-      "org": "산업통상부",
-      "period_text": "2026-03-01 ~ 2026-12-31",
-      "period_start": "2026-03-01",
-      "period_end": "2026-12-31",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123922",
-      "collect_method": "API",
-      "stage": "모집공고",
-      "external_id": "BIZINFO-PBLN_000000000123922",
-      "content": "대한상공회의소는 전문 수행기관을 통해 국제무역에 참여하는 중소ㆍ중견기업 및 협ㆍ단체를 대상으로 수입규제 대응, 미국 무역확장법 제 232조 등 주요 통상 이슈 대응, 산업피해 대응을 위한 맞춤형 컨설팅을 제공합니다. ☞ 국제무역 종사기업 중 중소ㆍ중견기업, 협ㆍ단체 등 비영리법인 ☞ 수입규제 기본ㆍ심화 컨설팅, 산업피해 컨설팅, 철강ㆍ알루미늄 등 美무역확장법 232조 등 대응 컨설팅 지원",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T16:35:18+09:00"
-    },
-    {
-      "source": "BIZINFO",
-      "source_name": "기업마당",
-      "title": "[충남] 2026년 사용후 배터리 재사용 산업활성화 지원사업 수혜기업 상시 모집 공고",
-      "org": "충청남도",
-      "period_text": "예산 소진시까지",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123820",
-      "collect_method": "API",
-      "stage": "모집공고",
-      "external_id": "BIZINFO-PBLN_000000000123820",
-      "content": "2026년도 충남테크노파크 첨단산업본부 배터리화학센터에서 지원하는「사용후 배터리 재사용 산업 활성화 지원」사업의 기업지원 프로그램을 안내하오니, 해당 프로그램 참여를 희망하는 충남지역 중소ㆍ중견기업의 많은 신청 바랍니다. ☞ 충남지역 내에 소재한 중소ㆍ중견기업으로 재사용 배터리를 활용하는 이차전지산업 관련 기업 ☞ 성능 검증 및 시험 평가 지원 - 외부기관(KTL 외)을 활용하여 재사용 배터리를 활용하는이차전지기업의시험ㆍ평가ㆍ인증지원 - 수행기관에구축된이차전지장비와전문인력 활용하여 재사용배터리를활용하는이차전지 기업의 시험ㆍ평가ㆍ인증지원 - (선택사항) 재사용 배터리제품개발및시험에 필요한 장비 활용 지원",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T16:35:18+09:00"
-    },
-    {
-      "source": "BIZINFO",
-      "source_name": "기업마당",
-      "title": "2026년 상생형 AX선도모델 주관기관(대기업 등) 모집 공고",
-      "org": "중소벤처기업부",
-      "period_text": "예산 소진시 까지",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121226",
-      "collect_method": "API",
-      "stage": "모집공고",
-      "external_id": "BIZINFO-PBLN_000000000121226",
-      "content": "중소기업 제조 현장의 경쟁력 제고를 위하여 상생형 AX선도모델 스마트공장 구축지원 주관기관 모집계획을 다음과 같이 공고합니다. ☞ 대기업(계열사 포함), 중견기업 등 ☞ 선도모델 구축지원, 상생협력 지원 - (선도모델 구축지원) 주관기관은 제조혁신 역량을 기반으로 중소ㆍ중견기업의 전사적 AX전환 및 선도모델 구축지원 - (상생협력 지원) 주관기관은 중소기업의 전사적 AX전환을 지원하기 위해 기술지도, 데이터 및 AI인프라 제공",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "주관기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T16:35:21+09:00"
-    },
-    {
-      "source": "BIZINFO",
-      "source_name": "기업마당",
-      "title": "[서울] 중구ㆍ종로구ㆍ동대문구 2026년 청년일자리도약장려금 사업 참여기업 모집 공고",
-      "org": "고용노동부",
-      "period_text": "상시 접수",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119850",
-      "collect_method": "API",
-      "stage": "모집공고",
-      "external_id": "BIZINFO-PBLN_000000000119850",
-      "content": "서울시 중구, 종로구, 동대문구 관할 운영기관 종로여성인력개발센터입니다. 기업과 청년의 동반 도약을 위해 정부가 지원하는 「26년 청년일자리도약장려금」 사업을 안내하오니, 많은 참여를 부탁드립니다. ☞ 서울시 종로구, 중구, 동대문구 소재 5인 이상 우선지원대상 기업 - 지식서비스산업, 문화콘텐츠산업, 벤처기업, 청년창업기업 등 1인 이상 ~ 5인 미만 가능 ☞ 청년 1인당 월 60만원, 연간 720만원 지원",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "운영기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T16:35:24+09:00"
-    },
-    {
-      "source": "BIZINFO",
-      "source_name": "기업마당",
-      "title": "2026년 일터혁신상생컨설팅 참여기업 모집 공고",
-      "org": "고용노동부",
-      "period_text": "상시 접수",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119677",
-      "collect_method": "API",
-      "stage": "모집공고",
-      "external_id": "BIZINFO-PBLN_000000000119677",
-      "content": "본 수행기관은 인사노무 및 일터혁신 분야의 탁월한 전문성은 물론, 산업전반에 대한 깊은 이해도와 현장 노하우를 보유하고 있습니다. 산업 맞춤형 진단을 통해 귀사의 실정에 최적화된 실행 가능한 솔루션을 제공해 드립니다. 하단 네이버폼을 작성하여 제출해 주시면, 수행기관 담당자가 유선 연락 드리겠습니다. ☞ 일터혁신이 필요성과 의지가 있는 회원사 ※ 피보험자 20인 이상, 참여제한조건 확인 必 ☞ 기업 진단, 자문 컨설팅, 전문 컨설팅, 심화컨설팅 지원",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "수행기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T16:35:28+09:00"
-    },
-    {
-      "source": "BIZINFO",
-      "source_name": "기업마당",
-      "title": "2026년 미래내일 일경험 지원사업(인턴형) 참여기업 모집 공고",
-      "org": "고용노동부",
-      "period_text": "예산 소진시까지",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119571",
-      "collect_method": "API",
-      "stage": "모집공고",
-      "external_id": "BIZINFO-PBLN_000000000119571",
-      "content": "주식회사 에스테이트(운영기관)는 고용노동부, 대한상공회의소와 협력하여 인재를 필요로 하는 기업을 대상으로 인턴십 프로그램을 운영하고 있습니다. 이에 따라 「2026년 미래내일 일경험 지원사업(인턴형)」 참여기업 모집을 아래와 같이 안내드리오니 많은 관심과 참여 바랍니다. ☞ 고용보험 피보험자 10인 이상 기업, 공공기관, 지방공기업, 비영리단체, 비영리 법인 등 ※ 일경험 사업 참여 신청 직전 월말 기준. 다만, 고용보험 피보험자수 10인 미만의 기업이라도 다음의 기업은 참여 가능 ☞ 8주/10주 인턴형 프로그램 전액 지원 (주 25시간) - 참여기업 지원금 지원 : 참여청년 1인당 최대 50만원 (주당 5만원) 지원 - 멘토 지원금 : 멘토 1인당 최대 37.5만원 (주당 3.75만원) 지원 - 참여청년 인건비 지원: 최대 375만원 (주당 37.5만원) 전액 지원",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "운영기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T16:35:28+09:00"
-    },
-    {
-      "source": "BIZINFO",
-      "source_name": "기업마당",
-      "title": "2026년 미래내일일경험사업(인턴형) 참여기업 모집 공고",
-      "org": "고용노동부",
-      "period_text": "상시 접수",
-      "period_start": null,
-      "period_end": null,
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119489",
-      "collect_method": "API",
-      "stage": "모집공고",
-      "external_id": "BIZINFO-PBLN_000000000119489",
-      "content": "청년이 필요로 하는 다양한 일경험을 제공하며 직무탐색, 직무역량 강화 등을 지원함으로써 청년의 원활한 노동시장 진입과 성장기반을 마련하기 위한 제도입니다. ☞ 고용보험 피보험자 10인 이상 기업, 공공기관, 지방공기업, 비영리단체, 비영리법인 등 ※ 워크넷 가입(기업회원) 필수 ☞ 기업 지원금 청년 1인당 월 20만원 지원 - 기업 및 청년 지원금은 매월 단위로 정산하여 운영기관에서 직접 지급",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "운영기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T16:35:28+09:00"
-    },
-    {
-      "source": "BIZINFO",
-      "source_name": "기업마당",
-      "title": "2026년 농산업 수출활성화사업 맞춤형 컨설팅 참가기업 모집 공고",
-      "org": "농림축산식품부",
-      "period_text": "2026-03-03 ~ 2026-12-31",
-      "period_start": "2026-03-03",
-      "period_end": "2026-12-31",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119324",
-      "collect_method": "API",
-      "stage": "모집공고",
-      "external_id": "BIZINFO-PBLN_000000000119324",
-      "content": "농기자재 관련 기업을 대상으로 기업별 수출 역량진단을 통해 수출에 필요한 맞춤형 컨설팅 지원해드리는 사업입니다. ☞ (개별)농기자재 8개 품목 수출(예정)업체 / (단체)농기자재 8개 품목 관련 운영기관 - 농기자재 8개 품목 : 농기계, 비료, 농약, 종자, 시설자재, 친환경농자재, 사료, 동물용의약품 ☞ 맞춤형 컨설팅(시장수요 분석, 경쟁력 진단, 진입장벽 대응, 잠재고객 조사) 지원 - 컨설팅 전문업체의 기업별 전담 컨설턴트를 통해 진행",
-      "posted_at": null,
-      "site_closed": false,
-      "matched_keywords": [
-        "운영기관"
-      ],
-      "is_duplicate": false,
-      "collected_at": "2026-12-07T16:35:28+09:00"
-    },
     {
       "source": "MSS",
       "source_name": "중소벤처기업부",
@@ -630,8 +20,8 @@
       "matched_keywords": [
         "주관기관"
       ],
-      "is_duplicate": true,
-      "collected_at": "2026-12-07T05:14:58+09:00"
+      "is_duplicate": false,
+      "collected_at": "2026-12-08T09:42:54+09:00"
     },
     {
       "source": "MSS",
@@ -652,7 +42,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:14:58+09:00"
+      "collected_at": "2026-12-08T09:42:54+09:00"
     },
     {
       "source": "MSS",
@@ -673,7 +63,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:14:58+09:00"
+      "collected_at": "2026-12-08T09:42:54+09:00"
     },
     {
       "source": "MSS",
@@ -694,7 +84,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:14:58+09:00"
+      "collected_at": "2026-12-08T09:42:54+09:00"
     },
     {
       "source": "MSS",
@@ -714,8 +104,8 @@
       "matched_keywords": [
         "주관기관"
       ],
-      "is_duplicate": true,
-      "collected_at": "2026-12-07T05:14:58+09:00"
+      "is_duplicate": false,
+      "collected_at": "2026-12-08T09:42:54+09:00"
     },
     {
       "source": "MSS",
@@ -735,8 +125,8 @@
       "matched_keywords": [
         "주관기관"
       ],
-      "is_duplicate": true,
-      "collected_at": "2026-12-07T05:14:58+09:00"
+      "is_duplicate": false,
+      "collected_at": "2026-12-08T09:42:54+09:00"
     },
     {
       "source": "MSS",
@@ -757,7 +147,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:14:58+09:00"
+      "collected_at": "2026-12-08T09:42:54+09:00"
     },
     {
       "source": "MSS",
@@ -778,7 +168,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:14:58+09:00"
+      "collected_at": "2026-12-08T09:42:54+09:00"
     },
     {
       "source": "MSS",
@@ -799,7 +189,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:14:58+09:00"
+      "collected_at": "2026-12-08T09:42:54+09:00"
     },
     {
       "source": "MSS",
@@ -820,7 +210,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:14:58+09:00"
+      "collected_at": "2026-12-08T09:42:54+09:00"
     },
     {
       "source": "MSS",
@@ -841,7 +231,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:14:58+09:00"
+      "collected_at": "2026-12-08T09:42:54+09:00"
     },
     {
       "source": "MSS",
@@ -862,7 +252,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:14:58+09:00"
+      "collected_at": "2026-12-08T09:42:54+09:00"
     },
     {
       "source": "MSS",
@@ -883,7 +273,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:14:58+09:00"
+      "collected_at": "2026-12-08T09:42:58+09:00"
     },
     {
       "source": "MSS",
@@ -904,7 +294,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:02+09:00"
+      "collected_at": "2026-12-08T09:42:58+09:00"
     },
     {
       "source": "MSS",
@@ -925,7 +315,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:02+09:00"
+      "collected_at": "2026-12-08T09:42:58+09:00"
     },
     {
       "source": "MSS",
@@ -946,7 +336,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:02+09:00"
+      "collected_at": "2026-12-08T09:42:58+09:00"
     },
     {
       "source": "MSS",
@@ -967,7 +357,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:02+09:00"
+      "collected_at": "2026-12-08T09:42:58+09:00"
     },
     {
       "source": "MSS",
@@ -988,7 +378,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:02+09:00"
+      "collected_at": "2026-12-08T09:42:58+09:00"
     },
     {
       "source": "MSS",
@@ -1009,7 +399,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:02+09:00"
+      "collected_at": "2026-12-08T09:42:58+09:00"
     },
     {
       "source": "MSS",
@@ -1030,7 +420,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:02+09:00"
+      "collected_at": "2026-12-08T09:42:58+09:00"
     },
     {
       "source": "MSS",
@@ -1051,7 +441,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:02+09:00"
+      "collected_at": "2026-12-08T09:42:58+09:00"
     },
     {
       "source": "MSS",
@@ -1072,7 +462,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:02+09:00"
+      "collected_at": "2026-12-08T09:42:58+09:00"
     },
     {
       "source": "MSS",
@@ -1093,7 +483,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:06+09:00"
+      "collected_at": "2026-12-08T09:43:02+09:00"
     },
     {
       "source": "MSS",
@@ -1114,7 +504,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:06+09:00"
+      "collected_at": "2026-12-08T09:43:02+09:00"
     },
     {
       "source": "MSS",
@@ -1135,7 +525,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:06+09:00"
+      "collected_at": "2026-12-08T09:43:02+09:00"
     },
     {
       "source": "MSS",
@@ -1156,7 +546,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:06+09:00"
+      "collected_at": "2026-12-08T09:43:02+09:00"
     },
     {
       "source": "MSS",
@@ -1177,7 +567,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:06+09:00"
+      "collected_at": "2026-12-08T09:43:02+09:00"
     },
     {
       "source": "MSS",
@@ -1198,7 +588,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:06+09:00"
+      "collected_at": "2026-12-08T09:43:02+09:00"
     },
     {
       "source": "MSS",
@@ -1219,7 +609,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:06+09:00"
+      "collected_at": "2026-12-08T09:43:02+09:00"
     },
     {
       "source": "MSS",
@@ -1240,7 +630,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:06+09:00"
+      "collected_at": "2026-12-08T09:43:02+09:00"
     },
     {
       "source": "MSS",
@@ -1261,7 +651,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:10+09:00"
+      "collected_at": "2026-12-08T09:43:06+09:00"
     },
     {
       "source": "MSS",
@@ -1282,7 +672,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:10+09:00"
+      "collected_at": "2026-12-08T09:43:06+09:00"
     },
     {
       "source": "MSS",
@@ -1303,7 +693,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:10+09:00"
+      "collected_at": "2026-12-08T09:43:06+09:00"
     },
     {
       "source": "MSS",
@@ -1324,7 +714,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:10+09:00"
+      "collected_at": "2026-12-08T09:43:06+09:00"
     },
     {
       "source": "MSS",
@@ -1345,7 +735,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:10+09:00"
+      "collected_at": "2026-12-08T09:43:06+09:00"
     },
     {
       "source": "MSS",
@@ -1366,7 +756,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:10+09:00"
+      "collected_at": "2026-12-08T09:43:06+09:00"
     },
     {
       "source": "MSS",
@@ -1387,7 +777,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:10+09:00"
+      "collected_at": "2026-12-08T09:43:06+09:00"
     },
     {
       "source": "MSS",
@@ -1408,7 +798,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:10+09:00"
+      "collected_at": "2026-12-08T09:43:06+09:00"
     },
     {
       "source": "MSS",
@@ -1429,7 +819,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:10+09:00"
+      "collected_at": "2026-12-08T09:43:06+09:00"
     },
     {
       "source": "MSS",
@@ -1450,7 +840,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:10+09:00"
+      "collected_at": "2026-12-08T09:43:06+09:00"
     },
     {
       "source": "MSS",
@@ -1471,7 +861,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:10+09:00"
+      "collected_at": "2026-12-08T09:43:06+09:00"
     },
     {
       "source": "MSS",
@@ -1492,7 +882,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:10+09:00"
+      "collected_at": "2026-12-08T09:43:06+09:00"
     },
     {
       "source": "MSS",
@@ -1513,7 +903,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:10+09:00"
+      "collected_at": "2026-12-08T09:43:06+09:00"
     },
     {
       "source": "MSS",
@@ -1534,7 +924,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:10+09:00"
+      "collected_at": "2026-12-08T09:43:06+09:00"
     },
     {
       "source": "MSS",
@@ -1555,7 +945,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:10+09:00"
+      "collected_at": "2026-12-08T09:43:06+09:00"
     },
     {
       "source": "MSS",
@@ -1576,7 +966,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:10+09:00"
+      "collected_at": "2026-12-08T09:43:06+09:00"
     },
     {
       "source": "MSS",
@@ -1597,7 +987,7 @@
         "관리기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:10+09:00"
+      "collected_at": "2026-12-08T09:43:06+09:00"
     },
     {
       "source": "MSS",
@@ -1618,7 +1008,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:14+09:00"
+      "collected_at": "2026-12-08T09:43:09+09:00"
     },
     {
       "source": "MSS",
@@ -1640,7 +1030,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:14+09:00"
+      "collected_at": "2026-12-08T09:43:09+09:00"
     },
     {
       "source": "MSS",
@@ -1661,7 +1051,7 @@
         "관리기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:14+09:00"
+      "collected_at": "2026-12-08T09:43:09+09:00"
     },
     {
       "source": "MSS",
@@ -1682,7 +1072,7 @@
         "전담기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:14+09:00"
+      "collected_at": "2026-12-08T09:43:09+09:00"
     },
     {
       "source": "MSS",
@@ -1703,7 +1093,7 @@
         "관리기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:14+09:00"
+      "collected_at": "2026-12-08T09:43:09+09:00"
     },
     {
       "source": "MSS",
@@ -1724,7 +1114,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:14+09:00"
+      "collected_at": "2026-12-08T09:43:09+09:00"
     },
     {
       "source": "MSS",
@@ -1746,7 +1136,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:18+09:00"
+      "collected_at": "2026-12-08T09:43:13+09:00"
     },
     {
       "source": "MSS",
@@ -1767,7 +1157,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:18+09:00"
+      "collected_at": "2026-12-08T09:43:13+09:00"
     },
     {
       "source": "MSS",
@@ -1788,7 +1178,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:18+09:00"
+      "collected_at": "2026-12-08T09:43:13+09:00"
     },
     {
       "source": "MSS",
@@ -1809,7 +1199,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:18+09:00"
+      "collected_at": "2026-12-08T09:43:13+09:00"
     },
     {
       "source": "MSS",
@@ -1830,7 +1220,7 @@
         "관리기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:18+09:00"
+      "collected_at": "2026-12-08T09:43:13+09:00"
     },
     {
       "source": "MSS",
@@ -1851,7 +1241,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:18+09:00"
+      "collected_at": "2026-12-08T09:43:13+09:00"
     },
     {
       "source": "MSS",
@@ -1872,7 +1262,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:18+09:00"
+      "collected_at": "2026-12-08T09:43:13+09:00"
     },
     {
       "source": "MSS",
@@ -1893,7 +1283,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:18+09:00"
+      "collected_at": "2026-12-08T09:43:13+09:00"
     },
     {
       "source": "MSS",
@@ -1914,7 +1304,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:18+09:00"
+      "collected_at": "2026-12-08T09:43:13+09:00"
     },
     {
       "source": "MSS",
@@ -1935,7 +1325,7 @@
         "관리기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:18+09:00"
+      "collected_at": "2026-12-08T09:43:13+09:00"
     },
     {
       "source": "MSS",
@@ -1956,7 +1346,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:18+09:00"
+      "collected_at": "2026-12-08T09:43:13+09:00"
     },
     {
       "source": "MSS",
@@ -1977,7 +1367,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:18+09:00"
+      "collected_at": "2026-12-08T09:43:13+09:00"
     },
     {
       "source": "MSS",
@@ -1999,7 +1389,7 @@
         "관리기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:18+09:00"
+      "collected_at": "2026-12-08T09:43:13+09:00"
     },
     {
       "source": "MSS",
@@ -2020,7 +1410,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:18+09:00"
+      "collected_at": "2026-12-08T09:43:13+09:00"
     },
     {
       "source": "MSS",
@@ -2041,7 +1431,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:18+09:00"
+      "collected_at": "2026-12-08T09:43:13+09:00"
     },
     {
       "source": "MSS",
@@ -2062,7 +1452,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:21+09:00"
+      "collected_at": "2026-12-08T09:43:17+09:00"
     },
     {
       "source": "MSS",
@@ -2083,7 +1473,7 @@
         "관리기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:21+09:00"
+      "collected_at": "2026-12-08T09:43:17+09:00"
     },
     {
       "source": "MSS",
@@ -2104,7 +1494,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:21+09:00"
+      "collected_at": "2026-12-08T09:43:17+09:00"
     },
     {
       "source": "MSS",
@@ -2125,7 +1515,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:21+09:00"
+      "collected_at": "2026-12-08T09:43:17+09:00"
     },
     {
       "source": "MSS",
@@ -2146,7 +1536,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:21+09:00"
+      "collected_at": "2026-12-08T09:43:17+09:00"
     },
     {
       "source": "MSS",
@@ -2167,7 +1557,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:21+09:00"
+      "collected_at": "2026-12-08T09:43:17+09:00"
     },
     {
       "source": "MSS",
@@ -2188,7 +1578,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:21+09:00"
+      "collected_at": "2026-12-08T09:43:17+09:00"
     },
     {
       "source": "MSS",
@@ -2209,7 +1599,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:21+09:00"
+      "collected_at": "2026-12-08T09:43:17+09:00"
     },
     {
       "source": "MSS",
@@ -2230,7 +1620,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:21+09:00"
+      "collected_at": "2026-12-08T09:43:17+09:00"
     },
     {
       "source": "MSS",
@@ -2251,7 +1641,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:21+09:00"
+      "collected_at": "2026-12-08T09:43:17+09:00"
     },
     {
       "source": "MSS",
@@ -2272,7 +1662,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:21+09:00"
+      "collected_at": "2026-12-08T09:43:17+09:00"
     },
     {
       "source": "MSS",
@@ -2293,7 +1683,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:21+09:00"
+      "collected_at": "2026-12-08T09:43:17+09:00"
     },
     {
       "source": "MSS",
@@ -2314,7 +1704,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:21+09:00"
+      "collected_at": "2026-12-08T09:43:17+09:00"
     },
     {
       "source": "MSS",
@@ -2335,7 +1725,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:21+09:00"
+      "collected_at": "2026-12-08T09:43:17+09:00"
     },
     {
       "source": "MSS",
@@ -2356,7 +1746,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:21+09:00"
+      "collected_at": "2026-12-08T09:43:17+09:00"
     },
     {
       "source": "MSS",
@@ -2377,7 +1767,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:21+09:00"
+      "collected_at": "2026-12-08T09:43:17+09:00"
     },
     {
       "source": "MSS",
@@ -2398,7 +1788,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:21+09:00"
+      "collected_at": "2026-12-08T09:43:17+09:00"
     },
     {
       "source": "MSS",
@@ -2419,7 +1809,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:25+09:00"
+      "collected_at": "2026-12-08T09:43:21+09:00"
     },
     {
       "source": "MSS",
@@ -2440,7 +1830,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:25+09:00"
+      "collected_at": "2026-12-08T09:43:21+09:00"
     },
     {
       "source": "MSS",
@@ -2461,7 +1851,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:25+09:00"
+      "collected_at": "2026-12-08T09:43:21+09:00"
     },
     {
       "source": "MSS",
@@ -2482,7 +1872,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:25+09:00"
+      "collected_at": "2026-12-08T09:43:21+09:00"
     },
     {
       "source": "MSS",
@@ -2503,7 +1893,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:25+09:00"
+      "collected_at": "2026-12-08T09:43:21+09:00"
     },
     {
       "source": "MSS",
@@ -2524,7 +1914,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:25+09:00"
+      "collected_at": "2026-12-08T09:43:21+09:00"
     },
     {
       "source": "MSS",
@@ -2545,7 +1935,7 @@
         "관리기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:25+09:00"
+      "collected_at": "2026-12-08T09:43:21+09:00"
     },
     {
       "source": "MSS",
@@ -2567,7 +1957,7 @@
         "관리기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:28+09:00"
+      "collected_at": "2026-12-08T09:43:24+09:00"
     },
     {
       "source": "MSS",
@@ -2589,7 +1979,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:28+09:00"
+      "collected_at": "2026-12-08T09:43:24+09:00"
     },
     {
       "source": "MSS",
@@ -2610,7 +2000,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:28+09:00"
+      "collected_at": "2026-12-08T09:43:24+09:00"
     },
     {
       "source": "MSS",
@@ -2631,7 +2021,7 @@
         "관리기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:28+09:00"
+      "collected_at": "2026-12-08T09:43:24+09:00"
     },
     {
       "source": "MSS",
@@ -2652,7 +2042,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:28+09:00"
+      "collected_at": "2026-12-08T09:43:24+09:00"
     },
     {
       "source": "MSS",
@@ -2673,7 +2063,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:28+09:00"
+      "collected_at": "2026-12-08T09:43:24+09:00"
     },
     {
       "source": "MSS",
@@ -2694,7 +2084,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:32+09:00"
+      "collected_at": "2026-12-08T09:43:28+09:00"
     },
     {
       "source": "MSS",
@@ -2715,7 +2105,7 @@
         "관리기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:32+09:00"
+      "collected_at": "2026-12-08T09:43:28+09:00"
     },
     {
       "source": "MSS",
@@ -2736,7 +2126,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:32+09:00"
+      "collected_at": "2026-12-08T09:43:28+09:00"
     },
     {
       "source": "MSS",
@@ -2757,7 +2147,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:32+09:00"
+      "collected_at": "2026-12-08T09:43:28+09:00"
     },
     {
       "source": "MSS",
@@ -2778,7 +2168,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:32+09:00"
+      "collected_at": "2026-12-08T09:43:28+09:00"
     },
     {
       "source": "MSS",
@@ -2799,7 +2189,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:32+09:00"
+      "collected_at": "2026-12-08T09:43:28+09:00"
     },
     {
       "source": "MSS",
@@ -2820,7 +2210,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:32+09:00"
+      "collected_at": "2026-12-08T09:43:28+09:00"
     },
     {
       "source": "MSS",
@@ -2841,7 +2231,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:32+09:00"
+      "collected_at": "2026-12-08T09:43:28+09:00"
     },
     {
       "source": "MSS",
@@ -2862,7 +2252,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:32+09:00"
+      "collected_at": "2026-12-08T09:43:28+09:00"
     },
     {
       "source": "MSS",
@@ -2883,7 +2273,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:32+09:00"
+      "collected_at": "2026-12-08T09:43:28+09:00"
     },
     {
       "source": "MSS",
@@ -2904,7 +2294,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:32+09:00"
+      "collected_at": "2026-12-08T09:43:28+09:00"
     },
     {
       "source": "MSS",
@@ -2925,7 +2315,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:36+09:00"
+      "collected_at": "2026-12-08T09:43:32+09:00"
     },
     {
       "source": "MSS",
@@ -2946,7 +2336,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:36+09:00"
+      "collected_at": "2026-12-08T09:43:32+09:00"
     },
     {
       "source": "MSS",
@@ -2967,7 +2357,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:36+09:00"
+      "collected_at": "2026-12-08T09:43:32+09:00"
     },
     {
       "source": "MSS",
@@ -2988,7 +2378,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:36+09:00"
+      "collected_at": "2026-12-08T09:43:32+09:00"
     },
     {
       "source": "MSS",
@@ -3009,7 +2399,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:36+09:00"
+      "collected_at": "2026-12-08T09:43:32+09:00"
     },
     {
       "source": "MSS",
@@ -3030,7 +2420,7 @@
         "전담기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:36+09:00"
+      "collected_at": "2026-12-08T09:43:32+09:00"
     },
     {
       "source": "MSS",
@@ -3051,7 +2441,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:36+09:00"
+      "collected_at": "2026-12-08T09:43:32+09:00"
     },
     {
       "source": "MSS",
@@ -3072,7 +2462,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:36+09:00"
+      "collected_at": "2026-12-08T09:43:32+09:00"
     },
     {
       "source": "MSS",
@@ -3093,7 +2483,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:39+09:00"
+      "collected_at": "2026-12-08T09:43:36+09:00"
     },
     {
       "source": "MSS",
@@ -3114,7 +2504,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:39+09:00"
+      "collected_at": "2026-12-08T09:43:36+09:00"
     },
     {
       "source": "MSS",
@@ -3135,7 +2525,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:43+09:00"
+      "collected_at": "2026-12-08T09:43:39+09:00"
     },
     {
       "source": "MSS",
@@ -3156,7 +2546,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:43+09:00"
+      "collected_at": "2026-12-08T09:43:39+09:00"
     },
     {
       "source": "MSS",
@@ -3177,7 +2567,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:43+09:00"
+      "collected_at": "2026-12-08T09:43:39+09:00"
     },
     {
       "source": "MSS",
@@ -3198,7 +2588,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:43+09:00"
+      "collected_at": "2026-12-08T09:43:39+09:00"
     },
     {
       "source": "MSS",
@@ -3219,7 +2609,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:43+09:00"
+      "collected_at": "2026-12-08T09:43:39+09:00"
     },
     {
       "source": "MSS",
@@ -3240,7 +2630,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:43+09:00"
+      "collected_at": "2026-12-08T09:43:39+09:00"
     },
     {
       "source": "MSS",
@@ -3261,7 +2651,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:43+09:00"
+      "collected_at": "2026-12-08T09:43:39+09:00"
     },
     {
       "source": "MSS",
@@ -3282,7 +2672,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:43+09:00"
+      "collected_at": "2026-12-08T09:43:39+09:00"
     },
     {
       "source": "MSS",
@@ -3303,7 +2693,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:43+09:00"
+      "collected_at": "2026-12-08T09:43:39+09:00"
     },
     {
       "source": "MSS",
@@ -3324,7 +2714,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:43+09:00"
+      "collected_at": "2026-12-08T09:43:39+09:00"
     },
     {
       "source": "MSS",
@@ -3345,7 +2735,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:43+09:00"
+      "collected_at": "2026-12-08T09:43:39+09:00"
     },
     {
       "source": "MSS",
@@ -3366,7 +2756,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:43+09:00"
+      "collected_at": "2026-12-08T09:43:39+09:00"
     },
     {
       "source": "MSS",
@@ -3387,7 +2777,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:43+09:00"
+      "collected_at": "2026-12-08T09:43:39+09:00"
     },
     {
       "source": "MSS",
@@ -3409,7 +2799,7 @@
         "전담기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:43+09:00"
+      "collected_at": "2026-12-08T09:43:39+09:00"
     },
     {
       "source": "MSS",
@@ -3430,7 +2820,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:43+09:00"
+      "collected_at": "2026-12-08T09:43:39+09:00"
     },
     {
       "source": "MSS",
@@ -3451,7 +2841,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:43+09:00"
+      "collected_at": "2026-12-08T09:43:39+09:00"
     },
     {
       "source": "MSS",
@@ -3472,7 +2862,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:43+09:00"
+      "collected_at": "2026-12-08T09:43:39+09:00"
     },
     {
       "source": "MSS",
@@ -3493,7 +2883,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:43+09:00"
+      "collected_at": "2026-12-08T09:43:39+09:00"
     },
     {
       "source": "MSS",
@@ -3514,7 +2904,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:43+09:00"
+      "collected_at": "2026-12-08T09:43:39+09:00"
     },
     {
       "source": "MSS",
@@ -3536,7 +2926,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:43+09:00"
+      "collected_at": "2026-12-08T09:43:39+09:00"
     },
     {
       "source": "MSS",
@@ -3557,7 +2947,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:43+09:00"
+      "collected_at": "2026-12-08T09:43:39+09:00"
     },
     {
       "source": "MSS",
@@ -3578,7 +2968,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:43+09:00"
+      "collected_at": "2026-12-08T09:43:39+09:00"
     },
     {
       "source": "MSS",
@@ -3599,7 +2989,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:43+09:00"
+      "collected_at": "2026-12-08T09:43:39+09:00"
     },
     {
       "source": "MSS",
@@ -3620,7 +3010,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:43+09:00"
+      "collected_at": "2026-12-08T09:43:39+09:00"
     },
     {
       "source": "MSS",
@@ -3641,7 +3031,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:47+09:00"
+      "collected_at": "2026-12-08T09:43:43+09:00"
     },
     {
       "source": "MSS",
@@ -3662,7 +3052,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:47+09:00"
+      "collected_at": "2026-12-08T09:43:43+09:00"
     },
     {
       "source": "MSS",
@@ -3683,7 +3073,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:47+09:00"
+      "collected_at": "2026-12-08T09:43:43+09:00"
     },
     {
       "source": "MSS",
@@ -3704,7 +3094,7 @@
         "관리기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:47+09:00"
+      "collected_at": "2026-12-08T09:43:43+09:00"
     },
     {
       "source": "MSS",
@@ -3725,7 +3115,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:47+09:00"
+      "collected_at": "2026-12-08T09:43:43+09:00"
     },
     {
       "source": "MSS",
@@ -3746,7 +3136,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:47+09:00"
+      "collected_at": "2026-12-08T09:43:43+09:00"
     },
     {
       "source": "MSS",
@@ -3767,7 +3157,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:47+09:00"
+      "collected_at": "2026-12-08T09:43:43+09:00"
     },
     {
       "source": "MSS",
@@ -3788,7 +3178,7 @@
         "전담기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:47+09:00"
+      "collected_at": "2026-12-08T09:43:43+09:00"
     },
     {
       "source": "MSS",
@@ -3809,7 +3199,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:47+09:00"
+      "collected_at": "2026-12-08T09:43:43+09:00"
     },
     {
       "source": "MSS",
@@ -3830,7 +3220,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:47+09:00"
+      "collected_at": "2026-12-08T09:43:43+09:00"
     },
     {
       "source": "MSS",
@@ -3851,7 +3241,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:47+09:00"
+      "collected_at": "2026-12-08T09:43:43+09:00"
     },
     {
       "source": "MSS",
@@ -3872,7 +3262,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:50+09:00"
+      "collected_at": "2026-12-08T09:43:47+09:00"
     },
     {
       "source": "MSS",
@@ -3893,7 +3283,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:50+09:00"
+      "collected_at": "2026-12-08T09:43:47+09:00"
     },
     {
       "source": "MSS",
@@ -3914,7 +3304,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:50+09:00"
+      "collected_at": "2026-12-08T09:43:47+09:00"
     },
     {
       "source": "MSS",
@@ -3935,7 +3325,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:50+09:00"
+      "collected_at": "2026-12-08T09:43:47+09:00"
     },
     {
       "source": "MSS",
@@ -3956,7 +3346,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:50+09:00"
+      "collected_at": "2026-12-08T09:43:47+09:00"
     },
     {
       "source": "MSS",
@@ -3977,7 +3367,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:50+09:00"
+      "collected_at": "2026-12-08T09:43:47+09:00"
     },
     {
       "source": "MSS",
@@ -3998,7 +3388,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:50+09:00"
+      "collected_at": "2026-12-08T09:43:47+09:00"
     },
     {
       "source": "MSS",
@@ -4019,7 +3409,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:50+09:00"
+      "collected_at": "2026-12-08T09:43:47+09:00"
     },
     {
       "source": "MSS",
@@ -4040,7 +3430,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:50+09:00"
+      "collected_at": "2026-12-08T09:43:47+09:00"
     },
     {
       "source": "MSS",
@@ -4061,7 +3451,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:54+09:00"
+      "collected_at": "2026-12-08T09:43:50+09:00"
     },
     {
       "source": "MSS",
@@ -4082,7 +3472,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:54+09:00"
+      "collected_at": "2026-12-08T09:43:50+09:00"
     },
     {
       "source": "MSS",
@@ -4103,7 +3493,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:54+09:00"
+      "collected_at": "2026-12-08T09:43:50+09:00"
     },
     {
       "source": "MSS",
@@ -4124,7 +3514,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:54+09:00"
+      "collected_at": "2026-12-08T09:43:50+09:00"
     },
     {
       "source": "MSS",
@@ -4145,7 +3535,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:54+09:00"
+      "collected_at": "2026-12-08T09:43:50+09:00"
     },
     {
       "source": "MSS",
@@ -4166,7 +3556,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:54+09:00"
+      "collected_at": "2026-12-08T09:43:50+09:00"
     },
     {
       "source": "MSS",
@@ -4187,7 +3577,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:54+09:00"
+      "collected_at": "2026-12-08T09:43:50+09:00"
     },
     {
       "source": "MSS",
@@ -4208,7 +3598,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:54+09:00"
+      "collected_at": "2026-12-08T09:43:50+09:00"
     },
     {
       "source": "MSS",
@@ -4229,7 +3619,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:54+09:00"
+      "collected_at": "2026-12-08T09:43:50+09:00"
     },
     {
       "source": "MSS",
@@ -4250,7 +3640,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:54+09:00"
+      "collected_at": "2026-12-08T09:43:50+09:00"
     },
     {
       "source": "MSS",
@@ -4271,7 +3661,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:54+09:00"
+      "collected_at": "2026-12-08T09:43:50+09:00"
     },
     {
       "source": "MSS",
@@ -4292,7 +3682,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:54+09:00"
+      "collected_at": "2026-12-08T09:43:50+09:00"
     },
     {
       "source": "MSS",
@@ -4313,7 +3703,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:54+09:00"
+      "collected_at": "2026-12-08T09:43:50+09:00"
     },
     {
       "source": "MSS",
@@ -4334,7 +3724,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:54+09:00"
+      "collected_at": "2026-12-08T09:43:50+09:00"
     },
     {
       "source": "MSS",
@@ -4355,7 +3745,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:58+09:00"
+      "collected_at": "2026-12-08T09:43:54+09:00"
     },
     {
       "source": "MSS",
@@ -4376,7 +3766,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:58+09:00"
+      "collected_at": "2026-12-08T09:43:54+09:00"
     },
     {
       "source": "MSS",
@@ -4397,7 +3787,7 @@
         "전담기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:58+09:00"
+      "collected_at": "2026-12-08T09:43:54+09:00"
     },
     {
       "source": "MSS",
@@ -4418,7 +3808,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:15:58+09:00"
+      "collected_at": "2026-12-08T09:43:54+09:00"
     },
     {
       "source": "MSS",
@@ -4439,7 +3829,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:01+09:00"
+      "collected_at": "2026-12-08T09:43:58+09:00"
     },
     {
       "source": "MSS",
@@ -4460,7 +3850,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:01+09:00"
+      "collected_at": "2026-12-08T09:43:58+09:00"
     },
     {
       "source": "MSS",
@@ -4481,7 +3871,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:01+09:00"
+      "collected_at": "2026-12-08T09:43:58+09:00"
     },
     {
       "source": "MSS",
@@ -4502,7 +3892,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:01+09:00"
+      "collected_at": "2026-12-08T09:43:58+09:00"
     },
     {
       "source": "MSS",
@@ -4523,7 +3913,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:01+09:00"
+      "collected_at": "2026-12-08T09:43:58+09:00"
     },
     {
       "source": "MSS",
@@ -4545,7 +3935,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:01+09:00"
+      "collected_at": "2026-12-08T09:43:58+09:00"
     },
     {
       "source": "MSS",
@@ -4566,7 +3956,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:01+09:00"
+      "collected_at": "2026-12-08T09:43:58+09:00"
     },
     {
       "source": "MSS",
@@ -4587,7 +3977,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:05+09:00"
+      "collected_at": "2026-12-08T09:44:01+09:00"
     },
     {
       "source": "MSS",
@@ -4608,7 +3998,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:05+09:00"
+      "collected_at": "2026-12-08T09:44:01+09:00"
     },
     {
       "source": "MSS",
@@ -4629,7 +4019,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:05+09:00"
+      "collected_at": "2026-12-08T09:44:01+09:00"
     },
     {
       "source": "MSS",
@@ -4650,7 +4040,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:05+09:00"
+      "collected_at": "2026-12-08T09:44:01+09:00"
     },
     {
       "source": "MSS",
@@ -4671,7 +4061,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:05+09:00"
+      "collected_at": "2026-12-08T09:44:01+09:00"
     },
     {
       "source": "MSS",
@@ -4692,7 +4082,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:05+09:00"
+      "collected_at": "2026-12-08T09:44:01+09:00"
     },
     {
       "source": "MSS",
@@ -4713,7 +4103,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:05+09:00"
+      "collected_at": "2026-12-08T09:44:01+09:00"
     },
     {
       "source": "MSS",
@@ -4734,7 +4124,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:05+09:00"
+      "collected_at": "2026-12-08T09:44:01+09:00"
     },
     {
       "source": "MSS",
@@ -4755,7 +4145,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:05+09:00"
+      "collected_at": "2026-12-08T09:44:01+09:00"
     },
     {
       "source": "MSS",
@@ -4776,7 +4166,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:05+09:00"
+      "collected_at": "2026-12-08T09:44:01+09:00"
     },
     {
       "source": "MSS",
@@ -4797,7 +4187,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:05+09:00"
+      "collected_at": "2026-12-08T09:44:01+09:00"
     },
     {
       "source": "MSS",
@@ -4818,7 +4208,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:05+09:00"
+      "collected_at": "2026-12-08T09:44:01+09:00"
     },
     {
       "source": "MSS",
@@ -4839,7 +4229,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:05+09:00"
+      "collected_at": "2026-12-08T09:44:01+09:00"
     },
     {
       "source": "MSS",
@@ -4860,7 +4250,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:05+09:00"
+      "collected_at": "2026-12-08T09:44:01+09:00"
     },
     {
       "source": "MSS",
@@ -4881,7 +4271,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:05+09:00"
+      "collected_at": "2026-12-08T09:44:01+09:00"
     },
     {
       "source": "MSS",
@@ -4902,7 +4292,7 @@
         "관리기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:05+09:00"
+      "collected_at": "2026-12-08T09:44:01+09:00"
     },
     {
       "source": "MSS",
@@ -4923,7 +4313,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:09+09:00"
+      "collected_at": "2026-12-08T09:44:05+09:00"
     },
     {
       "source": "MSS",
@@ -4944,7 +4334,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:09+09:00"
+      "collected_at": "2026-12-08T09:44:05+09:00"
     },
     {
       "source": "MSS",
@@ -4965,7 +4355,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:12+09:00"
+      "collected_at": "2026-12-08T09:44:09+09:00"
     },
     {
       "source": "MSS",
@@ -4986,7 +4376,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:12+09:00"
+      "collected_at": "2026-12-08T09:44:09+09:00"
     },
     {
       "source": "MSS",
@@ -5007,7 +4397,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:12+09:00"
+      "collected_at": "2026-12-08T09:44:09+09:00"
     },
     {
       "source": "MSS",
@@ -5028,7 +4418,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:12+09:00"
+      "collected_at": "2026-12-08T09:44:09+09:00"
     },
     {
       "source": "MSS",
@@ -5049,7 +4439,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:12+09:00"
+      "collected_at": "2026-12-08T09:44:09+09:00"
     },
     {
       "source": "MSS",
@@ -5070,7 +4460,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:12+09:00"
+      "collected_at": "2026-12-08T09:44:09+09:00"
     },
     {
       "source": "MSS",
@@ -5091,7 +4481,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:16+09:00"
+      "collected_at": "2026-12-08T09:44:12+09:00"
     },
     {
       "source": "MSS",
@@ -5112,7 +4502,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:16+09:00"
+      "collected_at": "2026-12-08T09:44:12+09:00"
     },
     {
       "source": "MSS",
@@ -5133,7 +4523,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:16+09:00"
+      "collected_at": "2026-12-08T09:44:12+09:00"
     },
     {
       "source": "MSS",
@@ -5154,7 +4544,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:16+09:00"
+      "collected_at": "2026-12-08T09:44:12+09:00"
     },
     {
       "source": "MSS",
@@ -5175,7 +4565,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:16+09:00"
+      "collected_at": "2026-12-08T09:44:12+09:00"
     },
     {
       "source": "MSS",
@@ -5196,7 +4586,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:16+09:00"
+      "collected_at": "2026-12-08T09:44:12+09:00"
     },
     {
       "source": "MSS",
@@ -5217,7 +4607,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:16+09:00"
+      "collected_at": "2026-12-08T09:44:12+09:00"
     },
     {
       "source": "MSS",
@@ -5238,7 +4628,7 @@
         "전담기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:16+09:00"
+      "collected_at": "2026-12-08T09:44:12+09:00"
     },
     {
       "source": "MSS",
@@ -5259,7 +4649,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:16+09:00"
+      "collected_at": "2026-12-08T09:44:12+09:00"
     },
     {
       "source": "MSS",
@@ -5280,7 +4670,7 @@
         "전담기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:16+09:00"
+      "collected_at": "2026-12-08T09:44:12+09:00"
     },
     {
       "source": "MSS",
@@ -5301,7 +4691,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:16+09:00"
+      "collected_at": "2026-12-08T09:44:12+09:00"
     },
     {
       "source": "MSS",
@@ -5322,7 +4712,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:16+09:00"
+      "collected_at": "2026-12-08T09:44:12+09:00"
     },
     {
       "source": "MSS",
@@ -5343,7 +4733,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:16+09:00"
+      "collected_at": "2026-12-08T09:44:12+09:00"
     },
     {
       "source": "MSS",
@@ -5364,7 +4754,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:16+09:00"
+      "collected_at": "2026-12-08T09:44:12+09:00"
     },
     {
       "source": "MSS",
@@ -5385,7 +4775,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:16+09:00"
+      "collected_at": "2026-12-08T09:44:12+09:00"
     },
     {
       "source": "MSS",
@@ -5406,7 +4796,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:16+09:00"
+      "collected_at": "2026-12-08T09:44:12+09:00"
     },
     {
       "source": "MSS",
@@ -5427,7 +4817,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:16+09:00"
+      "collected_at": "2026-12-08T09:44:12+09:00"
     },
     {
       "source": "MSS",
@@ -5448,7 +4838,7 @@
         "전담기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:16+09:00"
+      "collected_at": "2026-12-08T09:44:12+09:00"
     },
     {
       "source": "MSS",
@@ -5469,7 +4859,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:16+09:00"
+      "collected_at": "2026-12-08T09:44:12+09:00"
     },
     {
       "source": "MSS",
@@ -5490,7 +4880,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:16+09:00"
+      "collected_at": "2026-12-08T09:44:12+09:00"
     },
     {
       "source": "MSS",
@@ -5511,7 +4901,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:16+09:00"
+      "collected_at": "2026-12-08T09:44:12+09:00"
     },
     {
       "source": "MSS",
@@ -5532,7 +4922,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:16+09:00"
+      "collected_at": "2026-12-08T09:44:16+09:00"
     },
     {
       "source": "MSS",
@@ -5553,7 +4943,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:19+09:00"
+      "collected_at": "2026-12-08T09:44:16+09:00"
     },
     {
       "source": "MSS",
@@ -5574,7 +4964,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:19+09:00"
+      "collected_at": "2026-12-08T09:44:16+09:00"
     },
     {
       "source": "MSS",
@@ -5595,7 +4985,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:19+09:00"
+      "collected_at": "2026-12-08T09:44:16+09:00"
     },
     {
       "source": "MSS",
@@ -5616,7 +5006,617 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-07T05:16:19+09:00"
+      "collected_at": "2026-12-08T09:44:16+09:00"
+    },
+    {
+      "source": "KSTARTUP",
+      "source_name": "창업진흥원(K-Startup)",
+      "title": "2027년도 초격차 스타트업 프로젝트 기술 사업화 주관기관 모집 공고",
+      "org": "중소벤처기업부 장관",
+      "period_text": "2026-12-04~2026-12-23",
+      "period_start": "2026-12-04",
+      "period_end": "2026-12-23",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179953",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "KSTARTUP-179953",
+      "content": "초격차 스타트업 기술 완성·고도화를 통해 글로벌 진출과 국내·외 스케일업 지원을 위한「초격차 스타트업 프로젝트」주관기관을 다음과 같이 모집 공고합니다.",
+      "posted_at": null,
+      "site_closed": false,
+      "matched_keywords": [
+        "주관기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-08T09:44:17+09:00"
+    },
+    {
+      "source": "KSTARTUP",
+      "source_name": "창업진흥원(K-Startup)",
+      "title": "2027년 창업중심대학 신규 주관기관 모집공고",
+      "org": "중소벤처기업부",
+      "period_text": "2026-12-02~2026-12-23",
+      "period_start": "2026-12-02",
+      "period_end": "2026-12-23",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179941",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "KSTARTUP-179941",
+      "content": "대학·청년·지역 창업 활성화를 위해 우수한 창업지원 역량을 보유한 창업중심대학 신규 주관기관을 다음과 같이 모집합니다.",
+      "posted_at": null,
+      "site_closed": false,
+      "matched_keywords": [
+        "주관기관"
+      ],
+      "is_duplicate": true,
+      "collected_at": "2026-12-08T09:44:17+09:00"
+    },
+    {
+      "source": "KSTARTUP",
+      "source_name": "창업진흥원(K-Startup)",
+      "title": "2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고",
+      "org": "중소벤처기업부 장관",
+      "period_text": "2026-11-25~2026-12-28",
+      "period_start": "2026-11-25",
+      "period_end": "2026-12-28",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179887",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "KSTARTUP-179887",
+      "content": "국내 창업기업의 해외 진출 가능성 탐색 및 글로벌 시장 안착지원을 수행할 범부처 협업 글로벌 액셀러레이팅(GMEP) 주관기관을 다음과 같이 모집 공고합니다.",
+      "posted_at": null,
+      "site_closed": false,
+      "matched_keywords": [
+        "주관기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-08T09:44:17+09:00"
+    },
+    {
+      "source": "KSTARTUP",
+      "source_name": "창업진흥원(K-Startup)",
+      "title": "2026년 중동 상황 대응 규격 컨설팅 지원사업「수혜기업 모집」",
+      "org": "서울경제진흥원",
+      "period_text": "2026-10-28~2026-11-09",
+      "period_start": "2026-10-28",
+      "period_end": "2026-11-09",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179723",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "KSTARTUP-179723",
+      "content": "서울경제진흥원(SBA)에서는 미·이란 분쟁 등 중동 상황 장기화로 인해 수출 통관·인증 장벽 및 물류·계약 애로를 겪고 있거나, 중동(GCC) 및 이슬람권 대체시장으로 진출하려는 서울 소재 중소기업을 위해 SBA가 엄선한 전문 수행기관을 1:1 매칭하여 현지 규격·인허가 취득 전 과정을 실무 대행하는 「2026년 중동 상황 대응 규격 컨설팅 지원사업」 참여기업(수혜기업)을 다음과 같이 모집합니다.",
+      "posted_at": null,
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-08T09:44:19+09:00"
+    },
+    {
+      "source": "KSTARTUP",
+      "source_name": "창업진흥원(K-Startup)",
+      "title": "2027년도 '맞춤형 해외 저작권 바우처 지원' 사업 수행기관 모집 공고",
+      "org": "한국저작권보호원장",
+      "period_text": "2026-11-04~2026-11-30",
+      "period_start": "2026-11-04",
+      "period_end": "2026-11-30",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179722",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "KSTARTUP-179722",
+      "content": "해외로 진출하는 K-콘텐츠 기업 및 개인의 경쟁력 강화와 저작권 보호를 위한 ‘맞춤형 해외 저작권 바우처 지원’ 사업의 수행기관을 아래와 같이 모집합니다.",
+      "posted_at": null,
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-08T09:44:19+09:00"
+    },
+    {
+      "source": "KSTARTUP",
+      "source_name": "창업진흥원(K-Startup)",
+      "title": "2027년도 초기창업·창업도약 패키지 사업 신규 주관기관 모집  수정공고",
+      "org": "중소벤처기업부 장관",
+      "period_text": "2026-10-30~2026-11-23",
+      "period_start": "2026-10-30",
+      "period_end": "2026-11-23",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179705",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "KSTARTUP-179705",
+      "content": "성장단계별(초기·도약기) 창업기업 발굴 및 육성을 위해 우수한 창업지원 역량을 갖춘 초기창업·창업도약 패키지 사업의 주관기관을 다음과 같이 모집 공고합니다.",
+      "posted_at": null,
+      "site_closed": false,
+      "matched_keywords": [
+        "주관기관"
+      ],
+      "is_duplicate": true,
+      "collected_at": "2026-12-08T09:44:19+09:00"
+    },
+    {
+      "source": "KSTARTUP",
+      "source_name": "창업진흥원(K-Startup)",
+      "title": "2027년도 초기창업·창업도약 패키지 사업 신규 주관기관 모집 공고",
+      "org": "중소벤처기업부 장관",
+      "period_text": "2026-10-30~2026-11-03",
+      "period_start": "2026-10-30",
+      "period_end": "2026-11-03",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179660",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "KSTARTUP-179660",
+      "content": "성장단계별(초기·도약기) 창업기업 발굴 및 육성을 위해 우수한 창업지원 역량을 갖춘 초기창업·창업도약 패키지 사업의 주관기관을 다음과 같이 모집 공고합니다.",
+      "posted_at": null,
+      "site_closed": false,
+      "matched_keywords": [
+        "주관기관"
+      ],
+      "is_duplicate": true,
+      "collected_at": "2026-12-08T09:44:19+09:00"
+    },
+    {
+      "source": "BIZINFO",
+      "source_name": "기업마당",
+      "title": "2026년 4차 전력정보화 및 정책지원사업(재생에너지 분야) 과제 공고(수행기관 재선정)",
+      "org": "기후에너지환경부",
+      "period_text": "2026-12-03 ~ 2026-12-09",
+      "period_start": "2026-12-03",
+      "period_end": "2026-12-09",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128270",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "BIZINFO-PBLN_000000000128270",
+      "content": "2026년도 전력정보화 및 정책지원사업(재생에너지 분야) 지원 과제의 계속 추진을 위한 수행기관을 선정하고자 다음과 같이 공고하오니, 참여를 희망하는 기관은 신청하여 주시기 바랍니다. ☞「국가연구개발혁신법」및 동법 시행령에서 정한 기관, 또는「에너지기술개발사업 공통 운영요령」제2조에 해당하는 기관 ※ 법령 검토와 관련된 과제의 경우 「변호사법」에 따라 설립된 전문성을 갖춘 기관도 참여 가능 - 주관연구개발기관 및 공동연구개발기관이 기업인 경우는 접수마감일(’26.12.10.)을 기준으로 법인사업자 또는 동등 이상의 자격을 보유한 사업자 ☞ 고내구성ㆍ친환경 모듈 보급 확대를 위한 탄소배출 등급 체계 개선 연구개발비 지원 ※ 자세한 지원내용 공고문 참조",
+      "posted_at": "2026-12-04",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-08T09:44:23+09:00"
+    },
+    {
+      "source": "BIZINFO",
+      "source_name": "기업마당",
+      "title": "2027년 창업중심대학 신규 주관기관 모집 공고",
+      "org": "중소벤처기업부",
+      "period_text": "2026-12-02 ~ 2026-12-23",
+      "period_start": "2026-12-02",
+      "period_end": "2026-12-23",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128233",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "BIZINFO-PBLN_000000000128233",
+      "content": "대학ㆍ청년ㆍ지역 창업 활성화를 위해 우수한 창업지원 역량을 보유한 창업중심대학 신규 주관기관을 모집하오니 보다 자세한 사항은 붙임의 공고문을 확인해주시기 바랍니다. ☞ 수도권, 충청권, 호남권, 강원권, 대경권, 동남권 소재 창업지원 전담조직(인력), 협력 네트워크, 인프라 등을 보유하고, 아래 신청 자격 중 어느 하나에 해당하는 대학 - 신청 대학은 권역 내 지방정부, 타 대학(해외대학 포함), 기관, 연구소, 투자사 등 협력기관을 구성하여 사업 참여 가능 - 사업에 신청하는 본교(캠퍼스 포함) 또는 분교에 창업지원기능 결집, 창업지원조직 설치 유무가 확인되어야 함 ※ 자세한 지원대상 공고문 참조 ☞ 중장기 창업활성화 전략 수립 및 실행, 지방정부 협력체계 구축, 창업기업 발굴 및 스케일업 지원, 중장기 목표 및 계획 달성 평가 지원",
+      "posted_at": "2026-12-02",
+      "site_closed": false,
+      "matched_keywords": [
+        "주관기관"
+      ],
+      "is_duplicate": true,
+      "collected_at": "2026-12-08T09:44:23+09:00"
+    },
+    {
+      "source": "BIZINFO",
+      "source_name": "기업마당",
+      "title": "2027년 상생협력 실증 프로그램 사전 공고",
+      "org": "기후에너지환경부",
+      "period_text": "2026-11-23 ~ 2026-12-10",
+      "period_start": "2026-11-23",
+      "period_end": "2026-12-10",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128157",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "BIZINFO-PBLN_000000000128157",
+      "content": "「2027년 상생협력 실증 프로그램」사업의 본 공고에 앞서 희망기업 참여율 제고, 지원 준비기간 확보 등을 위해 다음과 같이 사업 내용을 사전 공고하오니 사전 신청을 희망하는 기업은 2026.12.10.(목) 18:00 까지 신청하여 주시기 바랍니다. ☞ 환경 분야 기술을 보유한 공급기업과 관련 설비를 설치하고자 하는 수요기관으로 구성된 컨소시엄(수행기관) - (공급기업) 신청과제 관련 환경기술 권리를 보유한 중소ㆍ중견기업 - (수요기관) 실증장소를 제공하는 대기업, 중소ㆍ중견, 지자체, 공공기관 등 - 지원분야 : 기후ㆍ에너지ㆍ환경 AI 기술, 기후위기 대응기술, 오염방지 및 보전ㆍ보건기술, 자원순환기술 ☞ 수요기관 내 설비를 제작ㆍ설치하는데 소요되는 자금 컨소시엄당 최대 15억원 이내 지원",
+      "posted_at": "2026-11-27",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-08T09:44:26+09:00"
+    },
+    {
+      "source": "BIZINFO",
+      "source_name": "기업마당",
+      "title": "2027년 마이데이터 중계 인프라 운영 지원사업 공모",
+      "org": "개인정보보호위원회",
+      "period_text": "2026-11-23 ~ 2026-12-14",
+      "period_start": "2026-11-23",
+      "period_end": "2026-12-14",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128075",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "BIZINFO-PBLN_000000000128075",
+      "content": "개인정보보호위원회와 한국인터넷진흥원은 국내 마이데이터 제도 및 이종 산업 간 연계체계의 안정적 운영을 위하여 2027년 마이데이터 중계 인프라 운영 지원사업의 참가기업 및 기관을 모집하오니 많은 참여 바랍니다. ☞「개인정보 보호법 시행령」제42조의9제1항제1호에 따라 중계 전문기관으로 지정되어 중계 인프라를 운영 중인 기업 또는 기관 ☞ 중계전문기관 운영 업무 수행에 필요한 운영비용 지원 -「개인정보 보호법」제35조의2에 따른 개인정보 전송 요구권에 따라 마이데이터의 중계 업무를 수행하고, 마이데이터 유관 사업 및 참여기관 연계 지원",
+      "posted_at": "2026-11-23",
+      "site_closed": false,
+      "matched_keywords": [
+        "참여기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-08T09:44:26+09:00"
+    },
+    {
+      "source": "BIZINFO",
+      "source_name": "기업마당",
+      "title": "[대구] 2026년 기업집적지 현장캠퍼스 운영(디지털전환) 맞춤개발 프로젝트  기업 추가 모집 공고(지역성장 인재양성체계(앵커)사업)",
+      "org": "대구광역시",
+      "period_text": "2026-11-16 ~ 2026-12-31",
+      "period_start": "2026-11-16",
+      "period_end": "2026-12-31",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127962",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "BIZINFO-PBLN_000000000127962",
+      "content": "경북대학교 첨단정보통신융합산업기술원에서는 대구 앵커 사업 ‘3-2) 기업집적지 현장캠퍼스 운영’ 단위과제 수행과 관련하여 디지털전환을 통한 경쟁력 강화를 지원하고자 지원대상 기업을 모집합니다. ☞ 대구광역시에 본사, 지사, 공장, 연구소 중 하나 이상 소재 - 경북대 소속 인력(전임, 비전임 교수, 연구원 등) 및 기업지원기관(연구소 포함)과 공동으로 컨소시엄을 구성하여 신청 가능 - 지원분야 : 디지털 제조 관련 전후방 분야(제조 디지털전환 全분야) ※ 제조와 직접적으로 연계되지 않은 분야(예: 마케팅, 유통 등)는 지원 제외 ☞ 맞춤 개발 프로젝트에 따른 개발비 등 지원(과제당 2,000만원 내외) - 재료비 : 개발 등에 소요되는 재료비 - 외부 용역비 : 개발 아이디어 검증, 성능 및 품질 테스트, 디자인 및 사용성 평가 등을 위한 용역비 지원 - 지식재산권 획득 등 : 특허출원ㆍ등록비 등 ※ 자세한 지원내용 공고문 참조",
+      "posted_at": "2026-11-17",
+      "site_closed": false,
+      "matched_keywords": [
+        "지원기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-08T09:44:26+09:00"
+    },
+    {
+      "source": "BIZINFO",
+      "source_name": "기업마당",
+      "title": "[대전] 사회연대경제 청년 일경험사업 시범사업 4차 참여기업 추가 모집 공고",
+      "org": "행정안전부",
+      "period_text": "2026-11-05 ~ 2026-12-31",
+      "period_start": "2026-11-05",
+      "period_end": "2026-12-31",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127762",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "BIZINFO-PBLN_000000000127762",
+      "content": "대전일자리경제진흥원은 행정안전부와 대전광역시가 함께 추진하는「사회연대경제 청년 일경험 시범사업」의 운영기관으로서, 미취업 청년에게 사회연대경제 분야의 양질의 일경험 기회를 제공하기 위한 참여기업을 모집합니다. ☞「마을기업 육성 및 지원에 관한 법률」에 따른 마을기업,「협동조합 기본법」에 따른 협동조합, 고용 10인 미만 사회연대경제 관련 비영리법인ㆍ단체 등 - 사업을 정상적으로 영위하고 있을 것 - 최근 6개월 내 실질적인 경영활동이 확인될 것 ☞ 참여청년 인건비, 참여청년 1인당 운영비 월 20만원, 멘토수당 월 15만원, 4대보험료 기업부담분(11.47%) 지원",
+      "posted_at": "2026-11-09",
+      "site_closed": false,
+      "matched_keywords": [
+        "운영기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-08T09:44:30+09:00"
+    },
+    {
+      "source": "BIZINFO",
+      "source_name": "기업마당",
+      "title": "2026년 시설농업 AI로봇 실증기반 구축사업 기술지원(기술지도) 수혜기업 모집 공고",
+      "org": "산업통상부",
+      "period_text": "상시 접수",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127373",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "BIZINFO-PBLN_000000000127373",
+      "content": "한국생산기술연구원에서는 산업통상부에서 시행하는2026년 시설농업 AI로봇 실증기반 구축사업(주관: 한국전자기술연구원)」의 일환으로, 국내 시설농업 AI로봇 산업의 기업 경쟁력 강화를 위해 관련 기업 (혹은 연관기업)을 대상으로 “기술지도” 지원을 공고하오니, 희망하시는 기업의 많은 참여 바랍니다. ☞ 시설농업AI로봇(본사, 공장, 연구소 등) 관련 기업 및 연관기업 ※ 연관기업: 시설농업AI로봇 완제품 제조뿐만 아니라 AI모델, 로봇 부품, 설계, SW 등을 개발하는 기업 포함 ☞ 지원 기관의 전문 인력을 통한 기술지도, 지원기관 방문 또는 기업 현장 방문을 통한 기술지도 지원",
+      "posted_at": "2026-10-21",
+      "site_closed": false,
+      "matched_keywords": [
+        "지원기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-08T09:44:30+09:00"
+    },
+    {
+      "source": "BIZINFO",
+      "source_name": "기업마당",
+      "title": "[전남광주] 2026년 제작 장비사용 수수료 지원사업 농식품업체 모집 공고",
+      "org": "전남광주통합특별시",
+      "period_text": "예산 소진시까지",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126835",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "BIZINFO-PBLN_000000000126835",
+      "content": "2026년도 전라남도가 지원하는 시제품 제작 장비사용 수수료 지원사업 수행기관으로 지정된 (재)남해안권발효식품산업지원센터에서 농식품업체를 대상으로 모집을 안내하오니, 해당 참여를 희망하는 전남지역 농식품업체의 많은 신청 바랍니다. ☞ (농식품업체) 주 사업장이 도내에 위치한 즉석판매제조가공업, 식품제조가공업, 건강기능식품 제조가공업 등록을 마친 식품기업 ☞ 시제품 제작을 위해 연구장비 지원기관이 보유한 장비 사용에 따른 수수료 업체당 최대 10백만원 지원",
+      "posted_at": "2026-09-29",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관",
+        "지원기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-08T09:44:33+09:00"
+    },
+    {
+      "source": "BIZINFO",
+      "source_name": "기업마당",
+      "title": "[충북] 2026년 지역 중대재해 예방 사각지대 해소사업 대상기업 모집 변경 공고(충북 중대재해 4각지대 해소ㆍ3중 안전 방호망 구축 사업)",
+      "org": "충청북도",
+      "period_text": "모집 완료시까지",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126501",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "BIZINFO-PBLN_000000000126501",
+      "content": "충청북도와 총괄 사업 운영기관인 한국표준협회는 도내 중대재해 사각지대에 놓인 영세ㆍ소규모 사업장의 자율 예방체계 구축 및 중대재해 예방을 위해 「충북 중대재해 4각지대 해소, 3중 안전 방호망 구축 사업」을 추진하고 있습니다. 이에 대상기업 모집기준을 완화하여 다음과 같이 변경공고하오니, 참여를 희망하는 건설현장 및 제조사업장에서는 안내에 따라 신청하여 주시기 바랍니다. ☞ 충북 청주, 충주, 제천, 진천, 음성 지역내 소재한 아래 과제별 요건에 해당하는 건설현장 및 사업장 - 과제1(건설업) : 공사금액 7억 미만 소규모 건설공사 현장 - 과제2(제조업) : 설립 10년 이상 노후 시설을 보유한 상시 근로자 30인미만 화재ㆍ폭발ㆍ누출ㆍ질식 위험 보유 영세 사업장 - 과제3(외국인/제조업) : 50인 미만 제조업 중 외국인 근로자 비중이 20% 이상인 영세 사업장 ☞ 단순한 장비나 물품 지원을 넘어 “안전진단(위험성평가 기반), 맞춤형 개선(공학적/관리적 지원), 역량 확보(교육ㆍ훈련 및 사후관리)로 이어지는 종합 패키지 형태 지원 ※ 자세한 지원내용 공고문 참조",
+      "posted_at": "2026-09-15",
+      "site_closed": false,
+      "matched_keywords": [
+        "운영기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-08T09:44:33+09:00"
+    },
+    {
+      "source": "BIZINFO",
+      "source_name": "기업마당",
+      "title": "[전남광주] 2026년 4차 사회연대경제 청년 일경험사업 시범사업 참여기업 모집 공고",
+      "org": "전남광주통합특별시",
+      "period_text": "모집 마감시",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126473",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "BIZINFO-PBLN_000000000126473",
+      "content": "전남사회적경제통합지원센터는 행정안전부와 전라남도가 공동 추진하는「사회연대경제 청년 일경험 시범사업」의 운영기관으로서, 미취업 청년에게 사회연대경제 분야의 양질의 일경험 기회를 제공하고자 참여기업을 모집합니다. ☞ 마을기업, 협동조합 및 고용 10인미만의 사회연대 경제 관련 비영리 법인ㆍ단체 - 3차 선정 이후 잔여 사업량이 발생한 지자체 소재 기업 ※ 참여가능 지역 : 담양군, 화순군, 무안군 ※ 자세한 지원대상 공고문 참조 ☞ 참여청년 인건비, 운영비, 멘토수당, 4대 보험료 기업 부담분(11.47%) 지원 ※ 자세한 지원내용 공고문 참조",
+      "posted_at": "2026-09-15",
+      "site_closed": false,
+      "matched_keywords": [
+        "운영기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-08T09:44:33+09:00"
+    },
+    {
+      "source": "BIZINFO",
+      "source_name": "기업마당",
+      "title": "[충남ㆍ충북ㆍ대전ㆍ세종] 2026년 중소기업 AI훈련확산센터 참여기업 모집 공고",
+      "org": "고용노동부",
+      "period_text": "모집 완료시",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125707",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "BIZINFO-PBLN_000000000125707",
+      "content": "한국생산성본부는 고용노동부와 한국산업인력공단이 주관하는 2026년 중소기업 AI훈련확산센터의 수행기관으로, 중소기업의 AI 도입 및 실무 역량 강화를 지원하고 있습니다. 맞춤형 AI 훈련과정 개발 및 무료훈련 지원 프로그램에 참여할 기업을 모집합니다. ☞ (충청권) 충남, 충북, 대전, 세종 + 상시근로자 20인 이상인 중소기업 ※ 단, AI 활용 의지가 강하거나 데이터 기반 업무가 있는 경우 20인 미만인 기업도 가능 (예: AI 기반 스타트업 등) ☞ AI 훈련과정 개발, AI 교육 지원 - AI 훈련과정 개발 : AI 훈련 로드맵 수립, AI PBL 과정 개발 지원 - AI 교육 : 외부 무료교육 연계, 자체훈련 비용(기업당 최대 783만원) 지원 ※ 자세한 지원내용 공고문 참조",
+      "posted_at": "2026-08-24",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-08T09:44:36+09:00"
+    },
+    {
+      "source": "BIZINFO",
+      "source_name": "기업마당",
+      "title": "[전남광주] 2026년 전남형 신중년 사회연대경제 노동통합 모델 구축사업 참여기업 상시 모집 공고",
+      "org": "고용노동부",
+      "period_text": "상시 접수",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125345",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "BIZINFO-PBLN_000000000125345",
+      "content": "전남사회적경제통합지원센터에서는 고용노동부와 전라남도가 함께 추진하는「전략사업별 지역생태계 활성화 사업」의 운영기관으로서, 사회연대경제기업의 성장과 현장 혁신을 지원하고, 신중년의 경력과 전문성을 지역사회에 환원할 수 있는 지속가능한 노동통합 모델 구축을 위해 다음과 같이 참여기업을 모집하오니, 관련 기업의 적극적인 관심과 참여를 바랍니다. ☞ 근로자 5인 미만 기업(70%), 5인 이상 기업(30%) -「사회적기업 육성법」에 따른 (예비)사회적기업 -「마을기업 육성 및 지원에 관한 법률」에 따른 (예비)마을기업 -「협동조합 기본법」에 따른 사회적협동조합 ☞ 기업 운영비 월 23만원 지원 - 기업교육 운영, 현장배치 인턴십, 문제해결 프로젝트 수행 ※ 자세한 지원내용 공고문 참조",
+      "posted_at": "2026-08-11",
+      "site_closed": false,
+      "matched_keywords": [
+        "운영기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-08T09:44:36+09:00"
+    },
+    {
+      "source": "BIZINFO",
+      "source_name": "기업마당",
+      "title": "[경북] 청도군 2026년 스마트산업ㆍ문화관광 융합 신성장 지원사업 공고(시군구연고산업육성사업ㆍ스마트 기술 컨설팅)",
+      "org": "중소벤처기업부",
+      "period_text": "예산 소진시까지",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124442",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "BIZINFO-PBLN_000000000124442",
+      "content": "2026년도 중소벤처기업부와 경상북도 및 청도군이 지원하는 시군구 연고산업 육성사업 수행자로 선정된 수행기관별 지원 프로그램을 안내하오니, 해당 프로그램 참여를 희망하는 청도군 지역 중소기업의 많은 신청 바랍니다. ☞ 청도군에 소재(본사, 공장 기준)한 중소기업 - 농업(소규모 스마트팜), 제조가공(농식품 제조기업), 문화관광(콘텐츠 스타트업) 관련 분야 중 하나에 해당하는 기업 ☞ 스마트 기술 컨설팅 지원 - ICTㆍIoTㆍAX 등 스마트기술 적용 맞춤 컨설팅 - 스마트 기술 인프라 운영을 위한 기술지도",
+      "posted_at": "2026-07-16",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-08T09:44:36+09:00"
+    },
+    {
+      "source": "BIZINFO",
+      "source_name": "기업마당",
+      "title": "AIoT융합부품 성능검증시스템 고도화사업 수혜기업모집 수시 공고",
+      "org": "산업통상부",
+      "period_text": "상시 접수",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124300",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "BIZINFO-PBLN_000000000124300",
+      "content": "2026년도 산업통상자원부와 충청북도, 청주시가 지원하는「AIoT융합부품 성능검증시스템 고도화사업」해당 프로그램 참여를 희망하는 기업의 많은 신청 바랍니다. ☞ AIoT융합부품 성능검증시스템 고도화사업 전ㆍ후방 연관 제품(기술) 분야 기업 ☞ 시제품 제작, 시험평가인증, 기술지도, 네트워크, 기타 등 ※ 수행기관 內 장비를 활용하여 기술지원 (직접지원, 각 수행기관별 연계기원 가능) ※ 자세한 지원내용 공고문 참조",
+      "posted_at": "2026-07-13",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-08T09:44:40+09:00"
+    },
+    {
+      "source": "BIZINFO",
+      "source_name": "기업마당",
+      "title": "2026년 중소ㆍ중견기업 수입규제 대응 컨설팅 신청 공고",
+      "org": "산업통상부",
+      "period_text": "2026-03-01 ~ 2026-12-31",
+      "period_start": "2026-03-01",
+      "period_end": "2026-12-31",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123922",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "BIZINFO-PBLN_000000000123922",
+      "content": "대한상공회의소는 전문 수행기관을 통해 국제무역에 참여하는 중소ㆍ중견기업 및 협ㆍ단체를 대상으로 수입규제 대응, 미국 무역확장법 제 232조 등 주요 통상 이슈 대응, 산업피해 대응을 위한 맞춤형 컨설팅을 제공합니다. ☞ 국제무역 종사기업 중 중소ㆍ중견기업, 협ㆍ단체 등 비영리법인 ☞ 수입규제 기본ㆍ심화 컨설팅, 산업피해 컨설팅, 철강ㆍ알루미늄 등 美무역확장법 232조 등 대응 컨설팅 지원",
+      "posted_at": "2026-07-03",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-08T09:44:40+09:00"
+    },
+    {
+      "source": "BIZINFO",
+      "source_name": "기업마당",
+      "title": "[충남] 2026년 사용후 배터리 재사용 산업활성화 지원사업 수혜기업 상시 모집 공고",
+      "org": "충청남도",
+      "period_text": "예산 소진시까지",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123820",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "BIZINFO-PBLN_000000000123820",
+      "content": "2026년도 충남테크노파크 첨단산업본부 배터리화학센터에서 지원하는「사용후 배터리 재사용 산업 활성화 지원」사업의 기업지원 프로그램을 안내하오니, 해당 프로그램 참여를 희망하는 충남지역 중소ㆍ중견기업의 많은 신청 바랍니다. ☞ 충남지역 내에 소재한 중소ㆍ중견기업으로 재사용 배터리를 활용하는 이차전지산업 관련 기업 ☞ 성능 검증 및 시험 평가 지원 - 외부기관(KTL 외)을 활용하여 재사용 배터리를 활용하는이차전지기업의시험ㆍ평가ㆍ인증지원 - 수행기관에구축된이차전지장비와전문인력 활용하여 재사용배터리를활용하는이차전지 기업의 시험ㆍ평가ㆍ인증지원 - (선택사항) 재사용 배터리제품개발및시험에 필요한 장비 활용 지원",
+      "posted_at": "2026-07-01",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-08T09:44:40+09:00"
+    },
+    {
+      "source": "BIZINFO",
+      "source_name": "기업마당",
+      "title": "2026년 상생형 AX선도모델 주관기관(대기업 등) 모집 공고",
+      "org": "중소벤처기업부",
+      "period_text": "예산 소진시 까지",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121226",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "BIZINFO-PBLN_000000000121226",
+      "content": "중소기업 제조 현장의 경쟁력 제고를 위하여 상생형 AX선도모델 스마트공장 구축지원 주관기관 모집계획을 다음과 같이 공고합니다. ☞ 대기업(계열사 포함), 중견기업 등 ☞ 선도모델 구축지원, 상생협력 지원 - (선도모델 구축지원) 주관기관은 제조혁신 역량을 기반으로 중소ㆍ중견기업의 전사적 AX전환 및 선도모델 구축지원 - (상생협력 지원) 주관기관은 중소기업의 전사적 AX전환을 지원하기 위해 기술지도, 데이터 및 AI인프라 제공",
+      "posted_at": "2026-04-24",
+      "site_closed": false,
+      "matched_keywords": [
+        "주관기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-08T09:44:42+09:00"
+    },
+    {
+      "source": "BIZINFO",
+      "source_name": "기업마당",
+      "title": "[서울] 중구ㆍ종로구ㆍ동대문구 2026년 청년일자리도약장려금 사업 참여기업 모집 공고",
+      "org": "고용노동부",
+      "period_text": "상시 접수",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119850",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "BIZINFO-PBLN_000000000119850",
+      "content": "서울시 중구, 종로구, 동대문구 관할 운영기관 종로여성인력개발센터입니다. 기업과 청년의 동반 도약을 위해 정부가 지원하는 「26년 청년일자리도약장려금」 사업을 안내하오니, 많은 참여를 부탁드립니다. ☞ 서울시 종로구, 중구, 동대문구 소재 5인 이상 우선지원대상 기업 - 지식서비스산업, 문화콘텐츠산업, 벤처기업, 청년창업기업 등 1인 이상 ~ 5인 미만 가능 ☞ 청년 1인당 월 60만원, 연간 720만원 지원",
+      "posted_at": "2026-03-24",
+      "site_closed": false,
+      "matched_keywords": [
+        "운영기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-08T09:44:45+09:00"
+    },
+    {
+      "source": "BIZINFO",
+      "source_name": "기업마당",
+      "title": "2026년 일터혁신상생컨설팅 참여기업 모집 공고",
+      "org": "고용노동부",
+      "period_text": "상시 접수",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119677",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "BIZINFO-PBLN_000000000119677",
+      "content": "본 수행기관은 인사노무 및 일터혁신 분야의 탁월한 전문성은 물론, 산업전반에 대한 깊은 이해도와 현장 노하우를 보유하고 있습니다. 산업 맞춤형 진단을 통해 귀사의 실정에 최적화된 실행 가능한 솔루션을 제공해 드립니다. 하단 네이버폼을 작성하여 제출해 주시면, 수행기관 담당자가 유선 연락 드리겠습니다. ☞ 일터혁신이 필요성과 의지가 있는 회원사 ※ 피보험자 20인 이상, 참여제한조건 확인 必 ☞ 기업 진단, 자문 컨설팅, 전문 컨설팅, 심화컨설팅 지원",
+      "posted_at": "2026-03-18",
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-08T09:44:51+09:00"
+    },
+    {
+      "source": "BIZINFO",
+      "source_name": "기업마당",
+      "title": "2026년 미래내일 일경험 지원사업(인턴형) 참여기업 모집 공고",
+      "org": "고용노동부",
+      "period_text": "예산 소진시까지",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119571",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "BIZINFO-PBLN_000000000119571",
+      "content": "주식회사 에스테이트(운영기관)는 고용노동부, 대한상공회의소와 협력하여 인재를 필요로 하는 기업을 대상으로 인턴십 프로그램을 운영하고 있습니다. 이에 따라 「2026년 미래내일 일경험 지원사업(인턴형)」 참여기업 모집을 아래와 같이 안내드리오니 많은 관심과 참여 바랍니다. ☞ 고용보험 피보험자 10인 이상 기업, 공공기관, 지방공기업, 비영리단체, 비영리 법인 등 ※ 일경험 사업 참여 신청 직전 월말 기준. 다만, 고용보험 피보험자수 10인 미만의 기업이라도 다음의 기업은 참여 가능 ☞ 8주/10주 인턴형 프로그램 전액 지원 (주 25시간) - 참여기업 지원금 지원 : 참여청년 1인당 최대 50만원 (주당 5만원) 지원 - 멘토 지원금 : 멘토 1인당 최대 37.5만원 (주당 3.75만원) 지원 - 참여청년 인건비 지원: 최대 375만원 (주당 37.5만원) 전액 지원",
+      "posted_at": "2026-03-17",
+      "site_closed": false,
+      "matched_keywords": [
+        "운영기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-08T09:44:51+09:00"
+    },
+    {
+      "source": "BIZINFO",
+      "source_name": "기업마당",
+      "title": "2026년 미래내일일경험사업(인턴형) 참여기업 모집 공고",
+      "org": "고용노동부",
+      "period_text": "상시 접수",
+      "period_start": null,
+      "period_end": null,
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119489",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "BIZINFO-PBLN_000000000119489",
+      "content": "청년이 필요로 하는 다양한 일경험을 제공하며 직무탐색, 직무역량 강화 등을 지원함으로써 청년의 원활한 노동시장 진입과 성장기반을 마련하기 위한 제도입니다. ☞ 고용보험 피보험자 10인 이상 기업, 공공기관, 지방공기업, 비영리단체, 비영리법인 등 ※ 워크넷 가입(기업회원) 필수 ☞ 기업 지원금 청년 1인당 월 20만원 지원 - 기업 및 청년 지원금은 매월 단위로 정산하여 운영기관에서 직접 지급",
+      "posted_at": "2026-03-13",
+      "site_closed": false,
+      "matched_keywords": [
+        "운영기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-08T09:44:51+09:00"
+    },
+    {
+      "source": "BIZINFO",
+      "source_name": "기업마당",
+      "title": "2026년 농산업 수출활성화사업 맞춤형 컨설팅 참가기업 모집 공고",
+      "org": "농림축산식품부",
+      "period_text": "2026-03-03 ~ 2026-12-31",
+      "period_start": "2026-03-03",
+      "period_end": "2026-12-31",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119324",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "BIZINFO-PBLN_000000000119324",
+      "content": "농기자재 관련 기업을 대상으로 기업별 수출 역량진단을 통해 수출에 필요한 맞춤형 컨설팅 지원해드리는 사업입니다. ☞ (개별)농기자재 8개 품목 수출(예정)업체 / (단체)농기자재 8개 품목 관련 운영기관 - 농기자재 8개 품목 : 농기계, 비료, 농약, 종자, 시설자재, 친환경농자재, 사료, 동물용의약품 ☞ 맞춤형 컨설팅(시장수요 분석, 경쟁력 진단, 진입장벽 대응, 잠재고객 조사) 지원 - 컨설팅 전문업체의 기업별 전담 컨설턴트를 통해 진행",
+      "posted_at": "2026-03-10",
+      "site_closed": false,
+      "matched_keywords": [
+        "운영기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-08T09:44:51+09:00"
     },
     {
       "source": "MOTIE",
