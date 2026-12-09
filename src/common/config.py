@@ -33,3 +33,10 @@ def load_keywords(path: Path) -> list[str]:
     env = load_env_file(path)
     raw = get_setting("KEYWORDS", env) or ""
     return [kw.strip() for kw in raw.split(",") if kw.strip()]
+
+
+def load_g2b_exclude(path: Path) -> list[str]:
+    """keywords.env의 G2B_EXCLUDE=a,b,c 값(나라장터 제목 제외어)을 리스트로 반환."""
+    env = load_env_file(path)
+    raw = get_setting("G2B_EXCLUDE", env) or ""
+    return [kw.strip() for kw in raw.split(",") if kw.strip()]

@@ -25,7 +25,7 @@ from adapters.bizinfo import BizinfoAdapter  # noqa: E402
 from adapters.g2b import G2BAdapter  # noqa: E402
 from adapters.kstartup import KStartupAdapter  # noqa: E402
 from adapters.mss import MSSAdapter  # noqa: E402
-from common.config import get_setting, load_env_file, load_keywords  # noqa: E402
+from common.config import get_setting, load_env_file, load_g2b_exclude, load_keywords  # noqa: E402
 from common.schema import now_kst_iso  # noqa: E402
 from pipeline import (  # noqa: E402
     API_RUN_SUMMARY_PATH,
@@ -38,7 +38,7 @@ from pipeline import (  # noqa: E402
 )
 
 
-def build_adapters(api_keys: dict[str, str], keywords: list[str]):
+def build_adapters(api_keys: dict[str, str], keywords: list[str], g2b_exclude: list[str]):
     adapters = []
     if key := get_setting("MSS_API_KEY", api_keys):
         adapters.append(MSSAdapter(service_key=key))
@@ -47,7 +47,7 @@ def build_adapters(api_keys: dict[str, str], keywords: list[str]):
     if key := get_setting("BIZINFO_API_KEY", api_keys):
         adapters.append(BizinfoAdapter(crtfc_key=key))
     if key := get_setting("G2B_API_KEY", api_keys):
-        adapters.append(G2BAdapter(service_key=key, keywords=keywords))
+        adapters.append(G2BAdapter(service_key=key, keywords=keywords, exclude_keywords=g2b_exclude))
     return adapters
 
 
@@ -55,7 +55,8 @@ def main() -> int:
     api_keys = load_env_file(ROOT / "api_keys.env")
     keywords = load_keywords(ROOT / "keywords.env")
 
-    adapters = build_adapters(api_keys, keywords)
+    g2b_exclude = load_g2b_exclude(ROOT / "keywords.env")
+    adapters = build_adapters(api_keys, keywords, g2b_exclude)
 
     all_results = []
     summary = []

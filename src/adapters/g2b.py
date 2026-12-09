@@ -24,6 +24,7 @@ import requests
 
 from adapters.base import Adapter
 from common.schema import Announcement
+from dedup import normalize_title
 
 BASE_URL = "https://apis.data.go.kr/1230000/ad/BidPublicInfoService"
 
@@ -51,6 +52,7 @@ class G2BAdapter(Adapter):
         self,
         service_key: str,
         keywords: list[str],
+        exclude_keywords: list[str] | None = None,
         lookback_days: int = 21,
         num_of_rows: int = 100,
         max_pages_per_call: int = 10,
@@ -58,6 +60,7 @@ class G2BAdapter(Adapter):
     ):
         self.service_key = service_key
         self.keywords = keywords
+        self.exclude_keywords = exclude_keywords or []
         self.lookback_days = lookback_days
         self.num_of_rows = num_of_rows
         self.max_pages_per_call = max_pages_per_call
@@ -70,7 +73,8 @@ class G2BAdapter(Adapter):
         windows = self._date_windows(datetime.now())
 
         seen_ids: set[str] = set()
-        results: list[Announcement] = []
+        by_title_org: dict[tuple[str, str], Announcement] = {}
+        excluded = 0
 
         for op_key, operation in OPERATIONS.items():
             for keyword in self.keywords:
@@ -86,6 +90,9 @@ class G2BAdapter(Adapter):
                     seen_ids.add(uid)
 
                     title = (row.get("bidNtceNm") or "").strip()
+                    if any(ex in title for ex in self.exclude_keywords):
+                        excluded += 1
+                        continue
                     org = (row.get("ntceInsttNm") or row.get("dminsttNm") or "").strip()
                     start = (row.get("bidBeginDt") or "").strip() or None
                     end_dt = (row.get("bidClseDt") or "").strip() or None
@@ -94,7 +101,7 @@ class G2BAdapter(Adapter):
                         url = DETAIL_URL_TMPL.format(no=bid_no, ord=bid_ord)
 
                     period_text = "~".join(p for p in (start, end_dt) if p)
-                    results.append(
+                    item = (
                         Announcement(
                             source=self.source,
                             source_name=self.source_name,
@@ -109,8 +116,15 @@ class G2BAdapter(Adapter):
                             external_id=f"G2B-{uid}",
                         )
                     )
+                    # 정정공고·재공고로 같은 제목/기관이 여러 번 올라오므로 하나만 남긴다.
+                    # 대표는 external_id가 가장 작은 것으로 고정(실행마다 바뀌면 메일 중복 발송 위험).
+                    dedup_key = (normalize_title(title), org)
+                    prior = by_title_org.get(dedup_key)
+                    if prior is None or item.external_id < prior.external_id:
+                        by_title_org[dedup_key] = item
 
-        return results
+        print(f"[G2B] 제외어로 {excluded}건 제외, 제목+기관 중복 병합 후 {len(by_title_org)}건")
+        return list(by_title_org.values())
 
     def _date_windows(self, now: datetime) -> list[tuple[str, str]]:
         """오늘부터 lookback_days 전까지를 MAX_WINDOW_DAYS일 단위 (시작, 종료) 구간으로 쪼갠다."""
