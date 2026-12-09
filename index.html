@@ -331,6 +331,18 @@
     text-decoration: none;
     color: var(--text);
   }
+  .mark-btns { flex: none; display: inline-flex; gap: 4px; margin-top: -1px; }
+  .mark-btn {
+    width: 28px; height: 28px; padding: 0;
+    border-radius: 8px; border: 1px solid var(--border);
+    background: var(--surface); color: var(--text-faint);
+    font-size: 15px; line-height: 1; cursor: pointer;
+  }
+  .mark-btn:hover { color: var(--text); border-color: var(--text-faint); }
+  .mark-btn.on-star { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+  .mark-btn.on-x { background: var(--danger-soft); border-color: var(--danger); color: var(--danger); }
+  .card.marked-star { border-color: var(--accent); }
+  .card.marked-x .card-title { color: var(--text-faint); text-decoration: line-through; }
   .card-title:hover { color: var(--link); text-decoration: underline; }
   .card-title .ext { font-size: 12px; color: var(--text-faint); font-weight: 400; margin-left: 4px; }
 
@@ -459,6 +471,12 @@
       <option value="deadline">마감임박순</option>
       <option value="collected">최신수집순</option>
     </select>
+    <select id="markSelect" title="내가 표시한 공고 기준으로 보기">
+      <option value="">내 표시: 전체</option>
+      <option value="star">★ 관심만</option>
+      <option value="none">미확인만</option>
+      <option value="x">✗ 제외한 공고만</option>
+    </select>
     <label class="toggle-chip" id="hideDupChip">
       <input type="checkbox" id="hideDupToggle" checked />
       중복 숨기기
@@ -501,6 +519,9 @@
         숨깁니다. 실제 마감 여부는 원문에서 확인해 주세요.</li>
       <li>상단 <b>산업부/중기부</b> 배지·필터와 기관별 버튼으로 소관 부처·기관을 골라볼 수
         있습니다.</li>
+      <li>카드 오른쪽의 <b>★</b>는 눈여겨볼 공고, <b>✗</b>는 관심 없는 공고 표시입니다. ✗ 공고는
+        목록에서 숨겨지고, "내 표시" 필터로 관심만/미확인만/제외한 공고만 골라볼 수 있습니다.
+        표시는 <b>이 브라우저에만</b> 저장되어 다른 팀원에게는 보이지 않습니다.</li>
       <li>키워드 동그라미 버튼을 누르면 그 키워드가 들어간 공고만 볼 수 있습니다.</li>
       <li>상단 <b>메일 알림</b> 버튼에서 이메일과 키워드를 등록하면, 해당 키워드의 새 공고가
         수집될 때 메일로 받아볼 수 있습니다.</li>
@@ -545,6 +566,7 @@
     sort: "deadline",
     hideDup: true,
     showClosed: false, // false면 마감된(D-day 지난) 공고는 목록에서 제외
+    markFilter: "", // "" | "star" | "none" | "x" — ""(전체)에서는 ✗ 표시한 공고를 숨김
     ministryFilter: "", // "" | "산업부" | "중기부" | 산하기관 개별 키(예: "KIAT")
   };
 
@@ -689,6 +711,36 @@
     return s.replace("T", " ").slice(0, 16);
   }
 
+  // ── 내 표시(관심/제외): 브라우저 로컬스토리지에만 저장 (사용자별·기기별) ──
+  var MARKS_KEY = "pw_marks_v1";
+  var marks = {};
+  try { marks = JSON.parse(localStorage.getItem(MARKS_KEY) || "{}") || {}; } catch (e) { marks = {}; }
+
+  function itemKey(it) { return it.source + "|" + it.external_id; }
+
+  function saveMarks() {
+    try { localStorage.setItem(MARKS_KEY, JSON.stringify(marks)); } catch (e) { /* 무시 */ }
+  }
+
+  // 수집 목록에서 사라진 공고의 표시는 지운다.
+  function pruneMarks() {
+    if (!state.items.length) return;
+    var alive = {};
+    state.items.forEach(function (it) { alive[itemKey(it)] = true; });
+    var changed = false;
+    Object.keys(marks).forEach(function (k) {
+      if (!alive[k]) { delete marks[k]; changed = true; }
+    });
+    if (changed) saveMarks();
+  }
+
+  function setMark(it, value) {
+    var k = itemKey(it);
+    if (marks[k] === value) delete marks[k]; else marks[k] = value;
+    saveMarks();
+    render();
+  }
+
   function sortItems(arr) {
     if (state.sort === "deadline") {
       arr.sort(function (a, b) { return a._dday.sortWeight - b._dday.sortWeight; });
@@ -701,6 +753,10 @@
     var q = state.query.trim().toLowerCase();
     var filtered = state.items.filter(function (it) {
       if (state.hideDup && it.is_duplicate) return false;
+      var mk = marks[itemKey(it)] || "";
+      if (state.markFilter === "") { if (mk === "x") return false; }
+      else if (state.markFilter === "none") { if (mk) return false; }
+      else if (mk !== state.markFilter) return false;
       if (!state.showClosed && it._dday.cls === "over") return false;
       if (state.source && it.source_name !== state.source) return false;
       if (state.activeKeyword && (it.matched_keywords || []).indexOf(state.activeKeyword) === -1) return false;
@@ -727,14 +783,15 @@
     var b = el("b", null, String(filtered.length));
     countEl.appendChild(document.createTextNode("총 "));
     countEl.appendChild(b);
-    countEl.appendChild(document.createTextNode("건" + (state.hideDup ? " (중복 숨김)" : "") + (state.showClosed ? "" : " (마감 제외)")));
+    countEl.appendChild(document.createTextNode("건" + (state.hideDup ? " (중복 숨김)" : "") + (state.showClosed ? "" : " (마감 제외)") + (state.markFilter === "" ? " (✗ 제외 숨김)" : "")));
 
     var cardsEl = document.getElementById("cards");
     cardsEl.innerHTML = "";
     document.getElementById("emptyState").hidden = filtered.length > 0;
 
     filtered.forEach(function (it) {
-      var card = el("div", "card");
+      var mark = marks[itemKey(it)] || "";
+      var card = el("div", "card" + (mark === "star" ? " marked-star" : mark === "x" ? " marked-x" : ""));
 
       var top = el("div", "card-top");
       if (it._ministry.ministry === "산업부") {
@@ -749,6 +806,19 @@
       a.rel = "noopener";
       a.textContent = it.title || "(제목 없음)";
       top.appendChild(a);
+
+      var btns = el("span", "mark-btns");
+      var starBtn = el("button", "mark-btn" + (mark === "star" ? " on-star" : ""), "★");
+      starBtn.type = "button";
+      starBtn.title = "눈여겨볼 공고";
+      starBtn.addEventListener("click", function () { setMark(it, "star"); });
+      var xBtn = el("button", "mark-btn" + (mark === "x" ? " on-x" : ""), "✗");
+      xBtn.type = "button";
+      xBtn.title = "관심 없음 (목록에서 숨김)";
+      xBtn.addEventListener("click", function () { setMark(it, "x"); });
+      btns.appendChild(starBtn);
+      btns.appendChild(xBtn);
+      top.appendChild(btns);
 
       var dd = it._dday;
       var ddayEl = el("span", "dday " + dd.cls, dd.label);
@@ -871,6 +941,10 @@
     });
     document.getElementById("sourceSelect").addEventListener("change", function (e) {
       state.source = e.target.value;
+      render();
+    });
+    document.getElementById("markSelect").addEventListener("change", function (e) {
+      state.markFilter = e.target.value;
       render();
     });
     document.getElementById("sortSelect").addEventListener("change", function (e) {
@@ -1070,6 +1144,7 @@
           it._ministry = classifyMinistry(it);
           it._dday = ddayInfo(it);
         });
+        pruneMarks();
         var sub = document.getElementById("headerSub");
         sub.innerHTML = "";
         var b1 = el("b", null, String(data.count));
