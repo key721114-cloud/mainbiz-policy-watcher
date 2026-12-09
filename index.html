@@ -331,18 +331,25 @@
     text-decoration: none;
     color: var(--text);
   }
-  .mark-btns { flex: none; display: inline-flex; gap: 4px; margin-top: -1px; }
+  .mark-btns { flex: none; display: inline-flex; gap: 6px; margin-top: -4px; }
   .mark-btn {
-    width: 28px; height: 28px; padding: 0;
-    border-radius: 8px; border: 1px solid var(--border);
-    background: var(--surface); color: var(--text-faint);
-    font-size: 15px; line-height: 1; cursor: pointer;
+    width: 42px; height: 42px; padding: 0;
+    border-radius: 10px; border: 2px solid var(--border);
+    background: var(--surface);
+    font-size: 24px; font-weight: 800; line-height: 1; cursor: pointer;
   }
-  .mark-btn:hover { color: var(--text); border-color: var(--text-faint); }
-  .mark-btn.on-star { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
-  .mark-btn.on-x { background: var(--danger-soft); border-color: var(--danger); color: var(--danger); }
-  .card.marked-star { border-color: var(--accent); }
+  .mark-btn.star { color: #f5b301; }
+  .mark-btn.x { color: #ef4444; }
+  .mark-btn:hover { background: var(--surface-2); }
+  .mark-btn.star:hover, .mark-btn.on-star { border-color: #f5b301; background: rgba(245, 179, 1, 0.18); }
+  .mark-btn.x:hover, .mark-btn.on-x { border-color: #ef4444; background: rgba(239, 68, 68, 0.18); }
+  .card.marked-star { border: 2px solid #f5b301; padding: 13px 15px; }
   .card.marked-x .card-title { color: var(--text-faint); text-decoration: line-through; }
+  .toggle-chip.mark-chip { font-weight: 700; }
+  .toggle-chip.mark-chip.star { color: #f5b301; }
+  .toggle-chip.mark-chip.x { color: #ef4444; }
+  .toggle-chip.mark-chip.star.active { border-color: #f5b301; background: rgba(245, 179, 1, 0.18); color: #f5b301; }
+  .toggle-chip.mark-chip.x.active { border-color: #ef4444; background: rgba(239, 68, 68, 0.18); color: #ef4444; }
   .card-title:hover { color: var(--link); text-decoration: underline; }
   .card-title .ext { font-size: 12px; color: var(--text-faint); font-weight: 400; margin-left: 4px; }
 
@@ -360,9 +367,9 @@
 
   .dday {
     flex: none;
-    font-size: 12px;
+    font-size: 18px;
     font-weight: 700;
-    padding: 3px 9px;
+    padding: 5px 14px;
     border-radius: 999px;
     white-space: nowrap;
   }
@@ -471,12 +478,6 @@
       <option value="deadline">마감임박순</option>
       <option value="collected">최신수집순</option>
     </select>
-    <select id="markSelect" title="내가 표시한 공고 기준으로 보기">
-      <option value="">내 표시: 전체</option>
-      <option value="star">★ 관심만</option>
-      <option value="none">미확인만</option>
-      <option value="x">✗ 제외한 공고만</option>
-    </select>
     <label class="toggle-chip" id="hideDupChip">
       <input type="checkbox" id="hideDupToggle" checked />
       중복 숨기기
@@ -485,6 +486,8 @@
       <input type="checkbox" id="showClosedToggle" />
       마감공고 포함
     </label>
+    <span class="toggle-chip mark-chip star" id="starChip" role="button" tabindex="0">★ 관심공고</span>
+    <span class="toggle-chip mark-chip x" id="trashChip" role="button" tabindex="0">🗑 관심없음</span>
   </div>
 
   <div class="mn-row" id="mnRow"></div>
@@ -519,8 +522,9 @@
         숨깁니다. 실제 마감 여부는 원문에서 확인해 주세요.</li>
       <li>상단 <b>산업부/중기부</b> 배지·필터와 기관별 버튼으로 소관 부처·기관을 골라볼 수
         있습니다.</li>
-      <li>카드 오른쪽의 <b>★</b>는 눈여겨볼 공고, <b>✗</b>는 관심 없는 공고 표시입니다. ✗ 공고는
-        목록에서 숨겨지고, "내 표시" 필터로 관심만/미확인만/제외한 공고만 골라볼 수 있습니다.
+      <li>카드 오른쪽의 <b>★</b>는 눈여겨볼 공고, <b>X</b>는 관심 없는 공고 표시입니다. X를 누른 공고는
+        전체·부서 필터에서 사라지고 "🗑 관심없음" 버튼에서만 볼 수 있으며, "★ 관심공고" 버튼으로
+        관심 표시한 공고만 모아볼 수 있습니다.
         표시는 <b>이 브라우저에만</b> 저장되어 다른 팀원에게는 보이지 않습니다.</li>
       <li>키워드 동그라미 버튼을 누르면 그 키워드가 들어간 공고만 볼 수 있습니다.</li>
       <li>상단 <b>메일 알림</b> 버튼에서 이메일과 키워드를 등록하면, 해당 키워드의 새 공고가
@@ -566,7 +570,7 @@
     sort: "deadline",
     hideDup: true,
     showClosed: false, // false면 마감된(D-day 지난) 공고는 목록에서 제외
-    markFilter: "", // "" | "star" | "none" | "x" — ""(전체)에서는 ✗ 표시한 공고를 숨김
+    markFilter: "", // "" | "star" | "x" — ""(전체)에서는 X(관심없음) 공고를 숨김
     ministryFilter: "", // "" | "산업부" | "중기부" | 산하기관 개별 키(예: "KIAT")
   };
 
@@ -755,7 +759,6 @@
       if (state.hideDup && it.is_duplicate) return false;
       var mk = marks[itemKey(it)] || "";
       if (state.markFilter === "") { if (mk === "x") return false; }
-      else if (state.markFilter === "none") { if (mk) return false; }
       else if (mk !== state.markFilter) return false;
       if (!state.showClosed && it._dday.cls === "over") return false;
       if (state.source && it.source_name !== state.source) return false;
@@ -778,12 +781,15 @@
       sortItems(filtered);
     }
 
+    document.getElementById("starChip").classList.toggle("active", state.markFilter === "star");
+    document.getElementById("trashChip").classList.toggle("active", state.markFilter === "x");
+
     var countEl = document.getElementById("resultCount");
     countEl.innerHTML = "";
     var b = el("b", null, String(filtered.length));
     countEl.appendChild(document.createTextNode("총 "));
     countEl.appendChild(b);
-    countEl.appendChild(document.createTextNode("건" + (state.hideDup ? " (중복 숨김)" : "") + (state.showClosed ? "" : " (마감 제외)") + (state.markFilter === "" ? " (✗ 제외 숨김)" : "")));
+    countEl.appendChild(document.createTextNode("건" + (state.hideDup ? " (중복 숨김)" : "") + (state.showClosed ? "" : " (마감 제외)") + (state.markFilter === "" ? " (관심없음 숨김)" : "")));
 
     var cardsEl = document.getElementById("cards");
     cardsEl.innerHTML = "";
@@ -808,13 +814,13 @@
       top.appendChild(a);
 
       var btns = el("span", "mark-btns");
-      var starBtn = el("button", "mark-btn" + (mark === "star" ? " on-star" : ""), "★");
+      var starBtn = el("button", "mark-btn star" + (mark === "star" ? " on-star" : ""), "★");
       starBtn.type = "button";
       starBtn.title = "눈여겨볼 공고";
       starBtn.addEventListener("click", function () { setMark(it, "star"); });
-      var xBtn = el("button", "mark-btn" + (mark === "x" ? " on-x" : ""), "✗");
+      var xBtn = el("button", "mark-btn x" + (mark === "x" ? " on-x" : ""), "X");
       xBtn.type = "button";
-      xBtn.title = "관심 없음 (목록에서 숨김)";
+      xBtn.title = "관심 없음 (전체 목록에서 숨기고 🗑 관심없음으로 이동)";
       xBtn.addEventListener("click", function () { setMark(it, "x"); });
       btns.appendChild(starBtn);
       btns.appendChild(xBtn);
@@ -943,9 +949,16 @@
       state.source = e.target.value;
       render();
     });
-    document.getElementById("markSelect").addEventListener("change", function (e) {
-      state.markFilter = e.target.value;
-      render();
+    ["star", "x"].forEach(function (kind) {
+      var chip = document.getElementById(kind === "star" ? "starChip" : "trashChip");
+      function toggle() {
+        state.markFilter = state.markFilter === kind ? "" : kind;
+        render();
+      }
+      chip.addEventListener("click", toggle);
+      chip.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); }
+      });
     });
     document.getElementById("sortSelect").addEventListener("change", function (e) {
       state.sort = e.target.value;
