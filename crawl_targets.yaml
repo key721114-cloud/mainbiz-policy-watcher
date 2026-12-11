@@ -305,6 +305,8 @@
     # activatedTab=01을 안 보내면 rowMax=0(빈 결과)이 돌아오니 반드시 포함해야 함.
     url: "https://www.kosmes.or.kr/sh/nts/notice_list.json"
     warmup_url: "https://www.kosmes.or.kr/nsh/SH/NTS/SHNTS001M0.do"
+    # 직접 접속이 실패하면(GitHub Actions 해외 리전에서 ConnectTimeout 빈발) 서울 리전 중계로 재시도
+    relay_url: "https://policy-watcher-key721114-6031s-projects.vercel.app/api/kosmes"
     method: POST
     request_format: form
     body:

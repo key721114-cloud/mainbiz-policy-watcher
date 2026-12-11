@@ -18,6 +18,8 @@ list 설정 예시:
         param: pageIndex            # body 안에 페이지 번호를 넣을 키 (선택)
         max_pages: 3
 
+relay_url이 있으면 url 접속에 실패했을 때만 그 주소로 같은 요청을 다시 보낸다.
+
 keyword_search 설정이 있으면 "최신 N건"을 훑는 대신 keywords.env의 각
 키워드로 사이트 자체 검색을 돌려서 가져온다 (static_html.py와 동일한 설계
 의도 - 상단 docstring 참고).
@@ -27,6 +29,8 @@ keyword_search 설정이 있으면 "최신 N건"을 훑는 대신 keywords.env�
       max_pages: 3
 """
 from __future__ import annotations
+
+import requests
 
 from adapters.base import Adapter
 from common.crawl_config import CrawlTarget
@@ -47,6 +51,18 @@ class JsonApiCrawler(Adapter):
         self.timeout = timeout
 
     def fetch(self) -> list[Announcement]:
+        try:
+            return self._collect()
+        except (requests.ConnectionError, requests.Timeout) as exc:
+            relay_url = self.cfg.get("relay_url")
+            if not relay_url:
+                raise
+            print(f"[RELAY] {self.source}: 직접 접속 실패, 중계로 재시도 ({type(exc).__name__})")
+            # 중계가 세션 없이 목록을 바로 돌려주므로 warmup은 생략
+            self.cfg = {**self.cfg, "url": relay_url, "warmup_url": None}
+            return self._collect()
+
+    def _collect(self) -> list[Announcement]:
         session = get_session()
         if warmup_url := self.cfg.get("warmup_url"):
             session.get(warmup_url, headers={"User-Agent": USER_AGENT}, timeout=self.timeout)
