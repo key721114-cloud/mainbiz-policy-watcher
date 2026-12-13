@@ -4,27 +4,27 @@
     "status": "OK",
     "count": 2238,
     "error": "",
-    "run_at": "2026-12-12T23:56:09+09:00"
+    "run_at": "2026-12-13T22:41:03+09:00"
   },
   {
     "label": "KSTARTUP(창업진흥원(K-Startup))",
-    "status": "OK",
-    "count": 400,
-    "error": "",
-    "run_at": "2026-12-12T23:56:09+09:00"
+    "status": "FAIL",
+    "count": 0,
+    "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552735/kisedKstartupService01/getAnnouncementInformation01?serviceKey=36f4024305801c9332bd3737579ec2a34612454559048cb7110324fb36431ffe&page=2&perPage=100&returnType=json (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))",
+    "run_at": "2026-12-13T22:41:03+09:00"
   },
   {
     "label": "BIZINFO(기업마당)",
     "status": "OK",
-    "count": 1057,
+    "count": 1056,
     "error": "",
-    "run_at": "2026-12-12T23:56:09+09:00"
+    "run_at": "2026-12-13T22:41:03+09:00"
   },
   {
     "label": "G2B(나라장터(조달청))",
     "status": "OK",
     "count": 3,
     "error": "",
-    "run_at": "2026-12-12T23:56:09+09:00"
+    "run_at": "2026-12-13T22:41:03+09:00"
   }
 ]
