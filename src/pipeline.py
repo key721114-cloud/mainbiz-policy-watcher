@@ -16,6 +16,7 @@ git이 자동으로 합칠 수 없는 충돌을 일으키기 때문이다(실제
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 from common.schema import Announcement, now_kst_iso
@@ -56,13 +57,19 @@ def carry_over_failed(path: Path, failed_sources: set[str]) -> list[Announcement
     return [item for item in load_raw(path) if item.source in failed_sources]
 
 
+def mask_keys(text: str) -> str:
+    """오류 메시지에 섞인 요청 URL의 인증키를 가린다.
+    status 파일은 공개 레포와 대시보드에 그대로 노출된다."""
+    return re.sub(r"(serviceKey|crtfcKey)=[^&\s'\")]+", r"\1=***", text)
+
+
 def save_run_summary(path: Path, summary: Summary) -> None:
     """이번 실행의 소스별 결과를 자기 트랙 전용 파일에 통째로 덮어쓴다.
     이 파일은 이 트랙만 쓰므로 git rebase 충돌이 사실상 발생하지 않는다."""
     path.parent.mkdir(parents=True, exist_ok=True)
     now = now_kst_iso()
     rows = [
-        {"label": label, "status": status, "count": count, "error": error, "run_at": now}
+        {"label": label, "status": status, "count": count, "error": mask_keys(error), "run_at": now}
         for label, status, count, error in summary
     ]
     path.write_text(json.dumps(rows, ensure_ascii=False, indent=2), encoding="utf-8")
