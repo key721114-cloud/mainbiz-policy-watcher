@@ -19,6 +19,7 @@ list 설정 예시:
         max_pages: 3
 
 relay_url이 있으면 url 접속에 실패했을 때만 그 주소로 같은 요청을 다시 보낸다.
+중계 요청은 접속 오류·타임아웃·5xx가 나면 간격을 두고 최대 3번 시도한다.
 
 keyword_search 설정이 있으면 "최신 N건"을 훑는 대신 keywords.env의 각
 키워드로 사이트 자체 검색을 돌려서 가져온다 (static_html.py와 동일한 설계
@@ -30,6 +31,8 @@ keyword_search 설정이 있으면 "최신 N건"을 훑는 대신 keywords.env�
 """
 from __future__ import annotations
 
+import time
+
 import requests
 
 from adapters.base import Adapter
@@ -39,6 +42,8 @@ from common.schema import Announcement
 from crawlers.json_extract import get_items, items_to_announcements
 
 USER_AGENT = "Mozilla/5.0 (compatible; MainbizPolicyWatcher/1.0)"
+RELAY_ATTEMPTS = 3
+RELAY_RETRY_WAIT = 10  # 초
 
 
 class JsonApiCrawler(Adapter):
@@ -49,6 +54,7 @@ class JsonApiCrawler(Adapter):
         self.cfg = target.raw["list"]
         self.keywords = keywords or []
         self.timeout = timeout
+        self.relaying = False
 
     def fetch(self) -> list[Announcement]:
         try:
@@ -60,6 +66,7 @@ class JsonApiCrawler(Adapter):
             print(f"[RELAY] {self.source}: 직접 접속 실패, 중계로 재시도 ({type(exc).__name__})")
             # 중계가 세션 없이 목록을 바로 돌려주므로 warmup은 생략
             self.cfg = {**self.cfg, "url": relay_url, "warmup_url": None}
+            self.relaying = True
             return self._collect()
 
     def _collect(self) -> list[Announcement]:
@@ -82,6 +89,23 @@ class JsonApiCrawler(Adapter):
             self._fetch_pages(session, {}, max_pages, seen_titles, results)
 
         return results
+
+    def _request(self, session, method: str, **kwargs):
+        send = session.get if method == "GET" else session.post
+        attempts = RELAY_ATTEMPTS if self.relaying else 1
+        for attempt in range(1, attempts + 1):
+            try:
+                resp = send(self.cfg["url"], timeout=self.timeout, **kwargs)
+                if self.relaying and resp.status_code >= 500:
+                    # 중계 응답 본문에 실패 원인 코드가 담겨 온다 (api/kosmes.js)
+                    raise requests.HTTPError(f"중계 {resp.status_code}: {resp.text[:200]}", response=resp)
+                resp.raise_for_status()
+                return resp
+            except (requests.ConnectionError, requests.Timeout, requests.HTTPError) as exc:
+                if attempt == attempts:
+                    raise
+                print(f"[RELAY] {self.source}: {attempt}차 시도 실패({exc}) - {RELAY_RETRY_WAIT}초 후 재시도")
+                time.sleep(RELAY_RETRY_WAIT)
 
     def _fetch_pages(
         self,
@@ -107,12 +131,12 @@ class JsonApiCrawler(Adapter):
                 body[page_param] = page
 
             if method == "GET":
-                resp = session.get(self.cfg["url"], params=body, headers=headers, timeout=self.timeout)
+                kwargs = {"params": body}
             elif is_json_body:
-                resp = session.post(self.cfg["url"], json=body, headers=headers, timeout=self.timeout)
+                kwargs = {"json": body}
             else:
-                resp = session.post(self.cfg["url"], data=body, headers=headers, timeout=self.timeout)
-            resp.raise_for_status()
+                kwargs = {"data": body}
+            resp = self._request(session, method, headers=headers, **kwargs)
             payload = resp.json()
 
             items = get_items(payload, self.cfg.get("items_path", ""))
