@@ -1,30 +1,30 @@
 [
   {
     "label": "MSS(중소벤처기업부)",
-    "status": "FAIL",
-    "count": 0,
-    "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1421000/mssBizService_v2/getbizList_v2?serviceKey=***&pageNo=1&numOfRows=100&type=xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x75b820be8080>, 'Connection to apis.data.go.kr timed out. (connect timeout=60)'))",
-    "run_at": "2026-12-17T06:14:42+09:00"
+    "status": "OK",
+    "count": 2241,
+    "error": "",
+    "run_at": "2026-12-17T15:07:16+09:00"
   },
   {
     "label": "KSTARTUP(창업진흥원(K-Startup))",
     "status": "FAIL",
     "count": 0,
-    "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552735/kisedKstartupService01/getAnnouncementInformation01?serviceKey=***&page=1&perPage=100&returnType=json (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x75b820a68080>, 'Connection to apis.data.go.kr timed out. (connect timeout=30)'))",
-    "run_at": "2026-12-17T06:14:42+09:00"
+    "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "run_at": "2026-12-17T15:07:16+09:00"
   },
   {
     "label": "BIZINFO(기업마당)",
-    "status": "FAIL",
-    "count": 0,
-    "error": "HTTPSConnectionPool(host='www.bizinfo.go.kr', port=443): Max retries exceeded with url: /uss/rss/bizinfoApi.do?crtfcKey=***&dataType=json&pageUnit=100&pageIndex=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bizinfo.go.kr', port=443) at 0x75b820a69130>, 'Connection to www.bizinfo.go.kr timed out. (connect timeout=30)'))",
-    "run_at": "2026-12-17T06:14:42+09:00"
+    "status": "OK",
+    "count": 1090,
+    "error": "",
+    "run_at": "2026-12-17T15:07:16+09:00"
   },
   {
     "label": "G2B(나라장터(조달청))",
-    "status": "FAIL",
-    "count": 0,
-    "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1230000/ad/BidPublicInfoService/getBidPblancListInfoThngPPSSrch?serviceKey=***&pageNo=1&numOfRows=100&inqryDiv=1&inqryBgnDt=202612100000&inqryEndDt=202612162359&bidNtceNm=%EC%A3%BC%EA%B4%80%EA%B8%B0%EA%B4%80&type=json (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x75b820a6b110>, 'Connection to apis.data.go.kr timed out. (connect timeout=60)'))",
-    "run_at": "2026-12-17T06:14:42+09:00"
+    "status": "OK",
+    "count": 4,
+    "error": "",
+    "run_at": "2026-12-17T15:07:16+09:00"
   }
 ]
