@@ -4,27 +4,27 @@
     "status": "OK",
     "count": 2242,
     "error": "",
-    "run_at": "2026-12-18T09:23:58+09:00"
+    "run_at": "2026-12-18T14:33:25+09:00"
   },
   {
     "label": "KSTARTUP(창업진흥원(K-Startup))",
-    "status": "OK",
+    "status": "FAIL",
     "count": 0,
-    "error": "",
-    "run_at": "2026-12-18T09:23:58+09:00"
+    "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "run_at": "2026-12-18T14:33:25+09:00"
   },
   {
     "label": "BIZINFO(기업마당)",
     "status": "OK",
-    "count": 1083,
+    "count": 1095,
     "error": "",
-    "run_at": "2026-12-18T09:23:58+09:00"
+    "run_at": "2026-12-18T14:33:25+09:00"
   },
   {
     "label": "G2B(나라장터(조달청))",
-    "status": "FAIL",
-    "count": 0,
-    "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-    "run_at": "2026-12-18T09:23:58+09:00"
+    "status": "OK",
+    "count": 5,
+    "error": "",
+    "run_at": "2026-12-18T14:33:25+09:00"
   }
 ]
