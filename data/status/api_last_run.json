@@ -3,28 +3,28 @@
     "label": "MSS(중소벤처기업부)",
     "status": "FAIL",
     "count": 0,
-    "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1421000/mssBizService_v2/getbizList_v2?serviceKey=***&pageNo=1&numOfRows=100&type=xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f9b62952450>, 'Connection to apis.data.go.kr timed out. (connect timeout=60)'))",
-    "run_at": "2026-12-21T14:52:02+09:00"
+    "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1421000/mssBizService_v2/getbizList_v2?serviceKey=***&pageNo=1&numOfRows=100&type=xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f52fa0ff440>, 'Connection to apis.data.go.kr timed out. (connect timeout=60)'))",
+    "run_at": "2026-12-22T00:36:28+09:00"
   },
   {
     "label": "KSTARTUP(창업진흥원(K-Startup))",
     "status": "FAIL",
     "count": 0,
-    "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552735/kisedKstartupService01/getAnnouncementInformation01?serviceKey=***&page=1&perPage=100&returnType=json (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f9b621585f0>, 'Connection to apis.data.go.kr timed out. (connect timeout=30)'))",
-    "run_at": "2026-12-21T14:52:02+09:00"
+    "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552735/kisedKstartupService01/getAnnouncementInformation01?serviceKey=***&page=1&perPage=100&returnType=json (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f52f8c08800>, 'Connection to apis.data.go.kr timed out. (connect timeout=30)'))",
+    "run_at": "2026-12-22T00:36:28+09:00"
   },
   {
     "label": "BIZINFO(기업마당)",
     "status": "FAIL",
     "count": 0,
-    "error": "HTTPSConnectionPool(host='www.bizinfo.go.kr', port=443): Max retries exceeded with url: /uss/rss/bizinfoApi.do?crtfcKey=***&dataType=json&pageUnit=100&pageIndex=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bizinfo.go.kr', port=443) at 0x7f9b62158dd0>, 'Connection to www.bizinfo.go.kr timed out. (connect timeout=30)'))",
-    "run_at": "2026-12-21T14:52:02+09:00"
+    "error": "HTTPSConnectionPool(host='www.bizinfo.go.kr', port=443): Max retries exceeded with url: /uss/rss/bizinfoApi.do?crtfcKey=***&dataType=json&pageUnit=100&pageIndex=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bizinfo.go.kr', port=443) at 0x7f52f8c09130>, 'Connection to www.bizinfo.go.kr timed out. (connect timeout=30)'))",
+    "run_at": "2026-12-22T00:36:28+09:00"
   },
   {
     "label": "G2B(나라장터(조달청))",
     "status": "FAIL",
     "count": 0,
-    "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1230000/ad/BidPublicInfoService/getBidPblancListInfoThngPPSSrch?serviceKey=***&pageNo=1&numOfRows=100&inqryDiv=1&inqryBgnDt=202612150000&inqryEndDt=202612212359&bidNtceNm=%EC%A3%BC%EA%B4%80%EA%B8%B0%EA%B4%80&type=json (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f9b6215ae40>, 'Connection to apis.data.go.kr timed out. (connect timeout=60)'))",
-    "run_at": "2026-12-21T14:52:02+09:00"
+    "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1230000/ad/BidPublicInfoService/getBidPblancListInfoThngPPSSrch?serviceKey=***&pageNo=1&numOfRows=100&inqryDiv=1&inqryBgnDt=202612150000&inqryEndDt=202612212359&bidNtceNm=%EC%A3%BC%EA%B4%80%EA%B8%B0%EA%B4%80&type=json (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f52f8c0b0b0>, 'Connection to apis.data.go.kr timed out. (connect timeout=60)'))",
+    "run_at": "2026-12-22T00:36:28+09:00"
   }
 ]
