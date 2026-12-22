@@ -1,7 +1,28 @@
 {
-  "generated_at": "2026-12-22T11:47:32+09:00",
-  "count": 558,
+  "generated_at": "2026-12-22T12:01:21+09:00",
+  "count": 568,
   "items": [
+    {
+      "source": "MSS",
+      "source_name": "중소벤처기업부",
+      "title": "2027년도 제조 창업 활성화 지원사업 주관기관 모집 공고",
+      "org": "창업생태계과",
+      "period_text": "2026-12-29~2027-01-13",
+      "period_start": "2026-12-29",
+      "period_end": "2027-01-13",
+      "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073480",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "MSS-1073480",
+      "content": "2027년 제조창업 화성화 지원사업 주관기관 모집 공고 제조 창업기업 발굴 및 육성을 위해 우수한 창업지원 역량을 갖춘 제조 창업 활성화 사업의 주관기관을 아래와 같이 모집하오니 많은 참여 바랍니다. 2026년 12월 21일 중소벤처기업부장관 ※ 자세한 내용은 첨부파일 확인 바랍니다",
+      "posted_at": null,
+      "site_closed": false,
+      "matched_keywords": [
+        "주관기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-22T11:58:17+09:00"
+    },
     {
       "source": "MSS",
       "source_name": "중소벤처기업부",
@@ -21,7 +42,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:54+09:00"
+      "collected_at": "2026-12-22T11:58:17+09:00"
     },
     {
       "source": "MSS",
@@ -42,7 +63,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:54+09:00"
+      "collected_at": "2026-12-22T11:58:17+09:00"
     },
     {
       "source": "MSS",
@@ -63,7 +84,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:54+09:00"
+      "collected_at": "2026-12-22T11:58:17+09:00"
     },
     {
       "source": "MSS",
@@ -84,7 +105,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:54+09:00"
+      "collected_at": "2026-12-22T11:58:17+09:00"
     },
     {
       "source": "MSS",
@@ -105,7 +126,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:54+09:00"
+      "collected_at": "2026-12-22T11:58:17+09:00"
     },
     {
       "source": "MSS",
@@ -126,7 +147,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:54+09:00"
+      "collected_at": "2026-12-22T11:58:17+09:00"
     },
     {
       "source": "MSS",
@@ -147,7 +168,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:54+09:00"
+      "collected_at": "2026-12-22T11:58:17+09:00"
     },
     {
       "source": "MSS",
@@ -168,7 +189,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:54+09:00"
+      "collected_at": "2026-12-22T11:58:17+09:00"
     },
     {
       "source": "MSS",
@@ -189,7 +210,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:54+09:00"
+      "collected_at": "2026-12-22T11:58:17+09:00"
     },
     {
       "source": "MSS",
@@ -210,7 +231,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:54+09:00"
+      "collected_at": "2026-12-22T11:58:17+09:00"
     },
     {
       "source": "MSS",
@@ -231,7 +252,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:54+09:00"
+      "collected_at": "2026-12-22T11:58:17+09:00"
     },
     {
       "source": "MSS",
@@ -252,7 +273,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:54+09:00"
+      "collected_at": "2026-12-22T11:58:17+09:00"
     },
     {
       "source": "MSS",
@@ -273,7 +294,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:57+09:00"
+      "collected_at": "2026-12-22T11:58:21+09:00"
     },
     {
       "source": "MSS",
@@ -294,7 +315,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:57+09:00"
+      "collected_at": "2026-12-22T11:58:21+09:00"
     },
     {
       "source": "MSS",
@@ -315,7 +336,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:57+09:00"
+      "collected_at": "2026-12-22T11:58:21+09:00"
     },
     {
       "source": "MSS",
@@ -336,7 +357,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:57+09:00"
+      "collected_at": "2026-12-22T11:58:21+09:00"
     },
     {
       "source": "MSS",
@@ -357,7 +378,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:57+09:00"
+      "collected_at": "2026-12-22T11:58:21+09:00"
     },
     {
       "source": "MSS",
@@ -378,7 +399,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:57+09:00"
+      "collected_at": "2026-12-22T11:58:21+09:00"
     },
     {
       "source": "MSS",
@@ -399,7 +420,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:57+09:00"
+      "collected_at": "2026-12-22T11:58:21+09:00"
     },
     {
       "source": "MSS",
@@ -420,7 +441,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:57+09:00"
+      "collected_at": "2026-12-22T11:58:21+09:00"
     },
     {
       "source": "MSS",
@@ -441,7 +462,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:57+09:00"
+      "collected_at": "2026-12-22T11:58:21+09:00"
     },
     {
       "source": "MSS",
@@ -462,7 +483,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:57+09:00"
+      "collected_at": "2026-12-22T11:58:23+09:00"
     },
     {
       "source": "MSS",
@@ -483,7 +504,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:59+09:00"
+      "collected_at": "2026-12-22T11:58:23+09:00"
     },
     {
       "source": "MSS",
@@ -504,7 +525,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:59+09:00"
+      "collected_at": "2026-12-22T11:58:23+09:00"
     },
     {
       "source": "MSS",
@@ -525,7 +546,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:59+09:00"
+      "collected_at": "2026-12-22T11:58:23+09:00"
     },
     {
       "source": "MSS",
@@ -546,7 +567,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:59+09:00"
+      "collected_at": "2026-12-22T11:58:23+09:00"
     },
     {
       "source": "MSS",
@@ -567,7 +588,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:59+09:00"
+      "collected_at": "2026-12-22T11:58:23+09:00"
     },
     {
       "source": "MSS",
@@ -588,7 +609,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:59+09:00"
+      "collected_at": "2026-12-22T11:58:23+09:00"
     },
     {
       "source": "MSS",
@@ -609,7 +630,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:59+09:00"
+      "collected_at": "2026-12-22T11:58:23+09:00"
     },
     {
       "source": "MSS",
@@ -630,7 +651,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:22:59+09:00"
+      "collected_at": "2026-12-22T11:58:26+09:00"
     },
     {
       "source": "MSS",
@@ -651,7 +672,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:01+09:00"
+      "collected_at": "2026-12-22T11:58:26+09:00"
     },
     {
       "source": "MSS",
@@ -672,7 +693,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:01+09:00"
+      "collected_at": "2026-12-22T11:58:26+09:00"
     },
     {
       "source": "MSS",
@@ -693,7 +714,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:01+09:00"
+      "collected_at": "2026-12-22T11:58:26+09:00"
     },
     {
       "source": "MSS",
@@ -714,7 +735,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:01+09:00"
+      "collected_at": "2026-12-22T11:58:26+09:00"
     },
     {
       "source": "MSS",
@@ -735,7 +756,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:01+09:00"
+      "collected_at": "2026-12-22T11:58:26+09:00"
     },
     {
       "source": "MSS",
@@ -756,7 +777,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:01+09:00"
+      "collected_at": "2026-12-22T11:58:26+09:00"
     },
     {
       "source": "MSS",
@@ -777,7 +798,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:01+09:00"
+      "collected_at": "2026-12-22T11:58:26+09:00"
     },
     {
       "source": "MSS",
@@ -798,7 +819,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:01+09:00"
+      "collected_at": "2026-12-22T11:58:26+09:00"
     },
     {
       "source": "MSS",
@@ -819,7 +840,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:01+09:00"
+      "collected_at": "2026-12-22T11:58:26+09:00"
     },
     {
       "source": "MSS",
@@ -840,7 +861,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:01+09:00"
+      "collected_at": "2026-12-22T11:58:26+09:00"
     },
     {
       "source": "MSS",
@@ -861,7 +882,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:01+09:00"
+      "collected_at": "2026-12-22T11:58:26+09:00"
     },
     {
       "source": "MSS",
@@ -882,7 +903,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:01+09:00"
+      "collected_at": "2026-12-22T11:58:26+09:00"
     },
     {
       "source": "MSS",
@@ -903,7 +924,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:01+09:00"
+      "collected_at": "2026-12-22T11:58:26+09:00"
     },
     {
       "source": "MSS",
@@ -924,7 +945,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:01+09:00"
+      "collected_at": "2026-12-22T11:58:26+09:00"
     },
     {
       "source": "MSS",
@@ -945,7 +966,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:01+09:00"
+      "collected_at": "2026-12-22T11:58:26+09:00"
     },
     {
       "source": "MSS",
@@ -966,7 +987,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:01+09:00"
+      "collected_at": "2026-12-22T11:58:26+09:00"
     },
     {
       "source": "MSS",
@@ -987,7 +1008,7 @@
         "관리기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:01+09:00"
+      "collected_at": "2026-12-22T11:58:29+09:00"
     },
     {
       "source": "MSS",
@@ -1008,7 +1029,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:04+09:00"
+      "collected_at": "2026-12-22T11:58:29+09:00"
     },
     {
       "source": "MSS",
@@ -1030,7 +1051,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:04+09:00"
+      "collected_at": "2026-12-22T11:58:29+09:00"
     },
     {
       "source": "MSS",
@@ -1051,7 +1072,7 @@
         "관리기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:04+09:00"
+      "collected_at": "2026-12-22T11:58:29+09:00"
     },
     {
       "source": "MSS",
@@ -1072,7 +1093,7 @@
         "전담기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:04+09:00"
+      "collected_at": "2026-12-22T11:58:29+09:00"
     },
     {
       "source": "MSS",
@@ -1093,7 +1114,7 @@
         "관리기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:04+09:00"
+      "collected_at": "2026-12-22T11:58:29+09:00"
     },
     {
       "source": "MSS",
@@ -1114,7 +1135,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:26+09:00"
+      "collected_at": "2026-12-22T11:58:40+09:00"
     },
     {
       "source": "MSS",
@@ -1136,7 +1157,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:26+09:00"
+      "collected_at": "2026-12-22T11:58:40+09:00"
     },
     {
       "source": "MSS",
@@ -1157,7 +1178,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:26+09:00"
+      "collected_at": "2026-12-22T11:58:40+09:00"
     },
     {
       "source": "MSS",
@@ -1178,7 +1199,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:26+09:00"
+      "collected_at": "2026-12-22T11:58:40+09:00"
     },
     {
       "source": "MSS",
@@ -1199,7 +1220,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:26+09:00"
+      "collected_at": "2026-12-22T11:58:40+09:00"
     },
     {
       "source": "MSS",
@@ -1220,7 +1241,7 @@
         "관리기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:26+09:00"
+      "collected_at": "2026-12-22T11:58:40+09:00"
     },
     {
       "source": "MSS",
@@ -1241,7 +1262,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:26+09:00"
+      "collected_at": "2026-12-22T11:58:40+09:00"
     },
     {
       "source": "MSS",
@@ -1262,7 +1283,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:26+09:00"
+      "collected_at": "2026-12-22T11:58:40+09:00"
     },
     {
       "source": "MSS",
@@ -1283,7 +1304,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:26+09:00"
+      "collected_at": "2026-12-22T11:58:40+09:00"
     },
     {
       "source": "MSS",
@@ -1304,7 +1325,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:26+09:00"
+      "collected_at": "2026-12-22T11:58:40+09:00"
     },
     {
       "source": "MSS",
@@ -1325,7 +1346,7 @@
         "관리기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:26+09:00"
+      "collected_at": "2026-12-22T11:58:40+09:00"
     },
     {
       "source": "MSS",
@@ -1346,7 +1367,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:26+09:00"
+      "collected_at": "2026-12-22T11:58:40+09:00"
     },
     {
       "source": "MSS",
@@ -1367,7 +1388,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:26+09:00"
+      "collected_at": "2026-12-22T11:58:40+09:00"
     },
     {
       "source": "MSS",
@@ -1389,7 +1410,7 @@
         "관리기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:26+09:00"
+      "collected_at": "2026-12-22T11:58:40+09:00"
     },
     {
       "source": "MSS",
@@ -1410,7 +1431,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:26+09:00"
+      "collected_at": "2026-12-22T11:58:40+09:00"
     },
     {
       "source": "MSS",
@@ -1431,7 +1452,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:26+09:00"
+      "collected_at": "2026-12-22T11:58:40+09:00"
     },
     {
       "source": "MSS",
@@ -1452,7 +1473,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:28+09:00"
+      "collected_at": "2026-12-22T11:58:41+09:00"
     },
     {
       "source": "MSS",
@@ -1473,7 +1494,7 @@
         "관리기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:28+09:00"
+      "collected_at": "2026-12-22T11:58:41+09:00"
     },
     {
       "source": "MSS",
@@ -1494,7 +1515,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:28+09:00"
+      "collected_at": "2026-12-22T11:58:41+09:00"
     },
     {
       "source": "MSS",
@@ -1515,7 +1536,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:28+09:00"
+      "collected_at": "2026-12-22T11:58:41+09:00"
     },
     {
       "source": "MSS",
@@ -1536,7 +1557,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:28+09:00"
+      "collected_at": "2026-12-22T11:58:41+09:00"
     },
     {
       "source": "MSS",
@@ -1557,7 +1578,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:28+09:00"
+      "collected_at": "2026-12-22T11:58:41+09:00"
     },
     {
       "source": "MSS",
@@ -1578,7 +1599,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:28+09:00"
+      "collected_at": "2026-12-22T11:58:41+09:00"
     },
     {
       "source": "MSS",
@@ -1599,7 +1620,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:28+09:00"
+      "collected_at": "2026-12-22T11:58:41+09:00"
     },
     {
       "source": "MSS",
@@ -1620,7 +1641,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:28+09:00"
+      "collected_at": "2026-12-22T11:58:41+09:00"
     },
     {
       "source": "MSS",
@@ -1641,7 +1662,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:28+09:00"
+      "collected_at": "2026-12-22T11:58:41+09:00"
     },
     {
       "source": "MSS",
@@ -1662,7 +1683,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:28+09:00"
+      "collected_at": "2026-12-22T11:58:41+09:00"
     },
     {
       "source": "MSS",
@@ -1683,7 +1704,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:28+09:00"
+      "collected_at": "2026-12-22T11:58:41+09:00"
     },
     {
       "source": "MSS",
@@ -1704,7 +1725,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:28+09:00"
+      "collected_at": "2026-12-22T11:58:41+09:00"
     },
     {
       "source": "MSS",
@@ -1725,7 +1746,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:28+09:00"
+      "collected_at": "2026-12-22T11:58:41+09:00"
     },
     {
       "source": "MSS",
@@ -1746,7 +1767,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:28+09:00"
+      "collected_at": "2026-12-22T11:58:41+09:00"
     },
     {
       "source": "MSS",
@@ -1767,7 +1788,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:28+09:00"
+      "collected_at": "2026-12-22T11:58:41+09:00"
     },
     {
       "source": "MSS",
@@ -1788,7 +1809,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:30+09:00"
+      "collected_at": "2026-12-22T11:58:41+09:00"
     },
     {
       "source": "MSS",
@@ -1809,7 +1830,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:30+09:00"
+      "collected_at": "2026-12-22T11:58:41+09:00"
     },
     {
       "source": "MSS",
@@ -1830,7 +1851,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:30+09:00"
+      "collected_at": "2026-12-22T11:58:41+09:00"
     },
     {
       "source": "MSS",
@@ -1851,7 +1872,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:30+09:00"
+      "collected_at": "2026-12-22T11:58:41+09:00"
     },
     {
       "source": "MSS",
@@ -1872,7 +1893,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:30+09:00"
+      "collected_at": "2026-12-22T11:58:41+09:00"
     },
     {
       "source": "MSS",
@@ -1893,7 +1914,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:30+09:00"
+      "collected_at": "2026-12-22T11:58:41+09:00"
     },
     {
       "source": "MSS",
@@ -1914,7 +1935,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:30+09:00"
+      "collected_at": "2026-12-22T11:58:41+09:00"
     },
     {
       "source": "MSS",
@@ -1935,7 +1956,7 @@
         "관리기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:33+09:00"
+      "collected_at": "2026-12-22T11:58:42+09:00"
     },
     {
       "source": "MSS",
@@ -1957,7 +1978,7 @@
         "관리기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:33+09:00"
+      "collected_at": "2026-12-22T11:58:42+09:00"
     },
     {
       "source": "MSS",
@@ -1979,7 +2000,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:33+09:00"
+      "collected_at": "2026-12-22T11:58:42+09:00"
     },
     {
       "source": "MSS",
@@ -2000,7 +2021,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:33+09:00"
+      "collected_at": "2026-12-22T11:58:42+09:00"
     },
     {
       "source": "MSS",
@@ -2021,7 +2042,7 @@
         "관리기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:33+09:00"
+      "collected_at": "2026-12-22T11:58:42+09:00"
     },
     {
       "source": "MSS",
@@ -2042,7 +2063,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:33+09:00"
+      "collected_at": "2026-12-22T11:58:42+09:00"
     },
     {
       "source": "MSS",
@@ -2063,7 +2084,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:33+09:00"
+      "collected_at": "2026-12-22T11:58:42+09:00"
     },
     {
       "source": "MSS",
@@ -2084,7 +2105,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:55+09:00"
+      "collected_at": "2026-12-22T11:58:43+09:00"
     },
     {
       "source": "MSS",
@@ -2105,7 +2126,7 @@
         "관리기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:55+09:00"
+      "collected_at": "2026-12-22T11:58:43+09:00"
     },
     {
       "source": "MSS",
@@ -2126,7 +2147,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:55+09:00"
+      "collected_at": "2026-12-22T11:58:43+09:00"
     },
     {
       "source": "MSS",
@@ -2147,7 +2168,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:55+09:00"
+      "collected_at": "2026-12-22T11:58:43+09:00"
     },
     {
       "source": "MSS",
@@ -2168,7 +2189,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:55+09:00"
+      "collected_at": "2026-12-22T11:58:43+09:00"
     },
     {
       "source": "MSS",
@@ -2189,7 +2210,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:55+09:00"
+      "collected_at": "2026-12-22T11:58:43+09:00"
     },
     {
       "source": "MSS",
@@ -2210,7 +2231,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:55+09:00"
+      "collected_at": "2026-12-22T11:58:43+09:00"
     },
     {
       "source": "MSS",
@@ -2231,7 +2252,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:55+09:00"
+      "collected_at": "2026-12-22T11:58:43+09:00"
     },
     {
       "source": "MSS",
@@ -2252,7 +2273,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:55+09:00"
+      "collected_at": "2026-12-22T11:58:43+09:00"
     },
     {
       "source": "MSS",
@@ -2273,7 +2294,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:55+09:00"
+      "collected_at": "2026-12-22T11:58:43+09:00"
     },
     {
       "source": "MSS",
@@ -2294,7 +2315,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:57+09:00"
+      "collected_at": "2026-12-22T11:58:43+09:00"
     },
     {
       "source": "MSS",
@@ -2315,7 +2336,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:57+09:00"
+      "collected_at": "2026-12-22T11:58:43+09:00"
     },
     {
       "source": "MSS",
@@ -2336,7 +2357,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:57+09:00"
+      "collected_at": "2026-12-22T11:58:43+09:00"
     },
     {
       "source": "MSS",
@@ -2357,7 +2378,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:57+09:00"
+      "collected_at": "2026-12-22T11:58:43+09:00"
     },
     {
       "source": "MSS",
@@ -2378,7 +2399,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:57+09:00"
+      "collected_at": "2026-12-22T11:58:43+09:00"
     },
     {
       "source": "MSS",
@@ -2399,7 +2420,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:57+09:00"
+      "collected_at": "2026-12-22T11:58:43+09:00"
     },
     {
       "source": "MSS",
@@ -2420,7 +2441,7 @@
         "전담기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:57+09:00"
+      "collected_at": "2026-12-22T11:58:43+09:00"
     },
     {
       "source": "MSS",
@@ -2441,7 +2462,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:57+09:00"
+      "collected_at": "2026-12-22T11:58:43+09:00"
     },
     {
       "source": "MSS",
@@ -2462,7 +2483,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:57+09:00"
+      "collected_at": "2026-12-22T11:58:43+09:00"
     },
     {
       "source": "MSS",
@@ -2483,7 +2504,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:23:59+09:00"
+      "collected_at": "2026-12-22T11:58:44+09:00"
     },
     {
       "source": "MSS",
@@ -2504,7 +2525,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:02+09:00"
+      "collected_at": "2026-12-22T11:58:45+09:00"
     },
     {
       "source": "MSS",
@@ -2525,7 +2546,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:02+09:00"
+      "collected_at": "2026-12-22T11:58:45+09:00"
     },
     {
       "source": "MSS",
@@ -2546,7 +2567,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:02+09:00"
+      "collected_at": "2026-12-22T11:58:45+09:00"
     },
     {
       "source": "MSS",
@@ -2567,7 +2588,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:02+09:00"
+      "collected_at": "2026-12-22T11:58:45+09:00"
     },
     {
       "source": "MSS",
@@ -2588,7 +2609,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:02+09:00"
+      "collected_at": "2026-12-22T11:58:45+09:00"
     },
     {
       "source": "MSS",
@@ -2609,7 +2630,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:02+09:00"
+      "collected_at": "2026-12-22T11:58:45+09:00"
     },
     {
       "source": "MSS",
@@ -2630,7 +2651,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:02+09:00"
+      "collected_at": "2026-12-22T11:58:45+09:00"
     },
     {
       "source": "MSS",
@@ -2651,7 +2672,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:02+09:00"
+      "collected_at": "2026-12-22T11:58:45+09:00"
     },
     {
       "source": "MSS",
@@ -2672,7 +2693,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:02+09:00"
+      "collected_at": "2026-12-22T11:58:45+09:00"
     },
     {
       "source": "MSS",
@@ -2693,7 +2714,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:02+09:00"
+      "collected_at": "2026-12-22T11:58:45+09:00"
     },
     {
       "source": "MSS",
@@ -2714,7 +2735,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:02+09:00"
+      "collected_at": "2026-12-22T11:58:45+09:00"
     },
     {
       "source": "MSS",
@@ -2735,7 +2756,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:02+09:00"
+      "collected_at": "2026-12-22T11:58:45+09:00"
     },
     {
       "source": "MSS",
@@ -2756,7 +2777,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:02+09:00"
+      "collected_at": "2026-12-22T11:58:45+09:00"
     },
     {
       "source": "MSS",
@@ -2777,7 +2798,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:02+09:00"
+      "collected_at": "2026-12-22T11:58:45+09:00"
     },
     {
       "source": "MSS",
@@ -2799,7 +2820,7 @@
         "전담기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:02+09:00"
+      "collected_at": "2026-12-22T11:58:45+09:00"
     },
     {
       "source": "MSS",
@@ -2820,7 +2841,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:02+09:00"
+      "collected_at": "2026-12-22T11:58:45+09:00"
     },
     {
       "source": "MSS",
@@ -2841,7 +2862,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:02+09:00"
+      "collected_at": "2026-12-22T11:58:45+09:00"
     },
     {
       "source": "MSS",
@@ -2862,7 +2883,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:02+09:00"
+      "collected_at": "2026-12-22T11:58:45+09:00"
     },
     {
       "source": "MSS",
@@ -2883,7 +2904,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:02+09:00"
+      "collected_at": "2026-12-22T11:58:45+09:00"
     },
     {
       "source": "MSS",
@@ -2904,7 +2925,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:02+09:00"
+      "collected_at": "2026-12-22T11:58:45+09:00"
     },
     {
       "source": "MSS",
@@ -2926,7 +2947,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:02+09:00"
+      "collected_at": "2026-12-22T11:58:45+09:00"
     },
     {
       "source": "MSS",
@@ -2947,7 +2968,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:02+09:00"
+      "collected_at": "2026-12-22T11:58:45+09:00"
     },
     {
       "source": "MSS",
@@ -2968,7 +2989,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:25+09:00"
+      "collected_at": "2026-12-22T11:58:46+09:00"
     },
     {
       "source": "MSS",
@@ -2989,7 +3010,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:25+09:00"
+      "collected_at": "2026-12-22T11:58:46+09:00"
     },
     {
       "source": "MSS",
@@ -3010,7 +3031,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:25+09:00"
+      "collected_at": "2026-12-22T11:58:46+09:00"
     },
     {
       "source": "MSS",
@@ -3031,7 +3052,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:25+09:00"
+      "collected_at": "2026-12-22T11:58:46+09:00"
     },
     {
       "source": "MSS",
@@ -3052,7 +3073,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:25+09:00"
+      "collected_at": "2026-12-22T11:58:46+09:00"
     },
     {
       "source": "MSS",
@@ -3073,7 +3094,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:25+09:00"
+      "collected_at": "2026-12-22T11:58:46+09:00"
     },
     {
       "source": "MSS",
@@ -3094,7 +3115,7 @@
         "관리기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:25+09:00"
+      "collected_at": "2026-12-22T11:58:46+09:00"
     },
     {
       "source": "MSS",
@@ -3115,7 +3136,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:25+09:00"
+      "collected_at": "2026-12-22T11:58:46+09:00"
     },
     {
       "source": "MSS",
@@ -3136,7 +3157,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:25+09:00"
+      "collected_at": "2026-12-22T11:58:46+09:00"
     },
     {
       "source": "MSS",
@@ -3157,7 +3178,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:25+09:00"
+      "collected_at": "2026-12-22T11:58:46+09:00"
     },
     {
       "source": "MSS",
@@ -3178,7 +3199,7 @@
         "전담기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:25+09:00"
+      "collected_at": "2026-12-22T11:58:46+09:00"
     },
     {
       "source": "MSS",
@@ -3199,7 +3220,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:25+09:00"
+      "collected_at": "2026-12-22T11:58:46+09:00"
     },
     {
       "source": "MSS",
@@ -3220,7 +3241,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:25+09:00"
+      "collected_at": "2026-12-22T11:58:46+09:00"
     },
     {
       "source": "MSS",
@@ -3241,7 +3262,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:25+09:00"
+      "collected_at": "2026-12-22T11:58:46+09:00"
     },
     {
       "source": "MSS",
@@ -3262,7 +3283,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:27+09:00"
+      "collected_at": "2026-12-22T11:58:47+09:00"
     },
     {
       "source": "MSS",
@@ -3283,7 +3304,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:27+09:00"
+      "collected_at": "2026-12-22T11:58:47+09:00"
     },
     {
       "source": "MSS",
@@ -3304,7 +3325,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:27+09:00"
+      "collected_at": "2026-12-22T11:58:47+09:00"
     },
     {
       "source": "MSS",
@@ -3325,7 +3346,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:27+09:00"
+      "collected_at": "2026-12-22T11:58:47+09:00"
     },
     {
       "source": "MSS",
@@ -3346,7 +3367,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:27+09:00"
+      "collected_at": "2026-12-22T11:58:47+09:00"
     },
     {
       "source": "MSS",
@@ -3367,7 +3388,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:27+09:00"
+      "collected_at": "2026-12-22T11:58:47+09:00"
     },
     {
       "source": "MSS",
@@ -3388,7 +3409,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:27+09:00"
+      "collected_at": "2026-12-22T11:58:47+09:00"
     },
     {
       "source": "MSS",
@@ -3409,7 +3430,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:27+09:00"
+      "collected_at": "2026-12-22T11:58:47+09:00"
     },
     {
       "source": "MSS",
@@ -3430,7 +3451,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:27+09:00"
+      "collected_at": "2026-12-22T11:58:47+09:00"
     },
     {
       "source": "MSS",
@@ -3451,7 +3472,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:29+09:00"
+      "collected_at": "2026-12-22T11:58:48+09:00"
     },
     {
       "source": "MSS",
@@ -3472,7 +3493,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:29+09:00"
+      "collected_at": "2026-12-22T11:58:48+09:00"
     },
     {
       "source": "MSS",
@@ -3493,7 +3514,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:29+09:00"
+      "collected_at": "2026-12-22T11:58:48+09:00"
     },
     {
       "source": "MSS",
@@ -3514,7 +3535,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:29+09:00"
+      "collected_at": "2026-12-22T11:58:48+09:00"
     },
     {
       "source": "MSS",
@@ -3535,7 +3556,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:29+09:00"
+      "collected_at": "2026-12-22T11:58:48+09:00"
     },
     {
       "source": "MSS",
@@ -3556,7 +3577,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:29+09:00"
+      "collected_at": "2026-12-22T11:58:48+09:00"
     },
     {
       "source": "MSS",
@@ -3577,7 +3598,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:29+09:00"
+      "collected_at": "2026-12-22T11:58:48+09:00"
     },
     {
       "source": "MSS",
@@ -3598,7 +3619,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:29+09:00"
+      "collected_at": "2026-12-22T11:58:48+09:00"
     },
     {
       "source": "MSS",
@@ -3619,7 +3640,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:29+09:00"
+      "collected_at": "2026-12-22T11:58:48+09:00"
     },
     {
       "source": "MSS",
@@ -3640,7 +3661,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:29+09:00"
+      "collected_at": "2026-12-22T11:58:48+09:00"
     },
     {
       "source": "MSS",
@@ -3661,7 +3682,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:29+09:00"
+      "collected_at": "2026-12-22T11:58:48+09:00"
     },
     {
       "source": "MSS",
@@ -3682,7 +3703,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:29+09:00"
+      "collected_at": "2026-12-22T11:58:48+09:00"
     },
     {
       "source": "MSS",
@@ -3703,7 +3724,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:29+09:00"
+      "collected_at": "2026-12-22T11:58:48+09:00"
     },
     {
       "source": "MSS",
@@ -3724,7 +3745,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:29+09:00"
+      "collected_at": "2026-12-22T11:58:48+09:00"
     },
     {
       "source": "MSS",
@@ -3745,7 +3766,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:32+09:00"
+      "collected_at": "2026-12-22T11:58:48+09:00"
     },
     {
       "source": "MSS",
@@ -3766,7 +3787,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:32+09:00"
+      "collected_at": "2026-12-22T11:58:48+09:00"
     },
     {
       "source": "MSS",
@@ -3787,7 +3808,7 @@
         "전담기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:32+09:00"
+      "collected_at": "2026-12-22T11:58:48+09:00"
     },
     {
       "source": "MSS",
@@ -3808,7 +3829,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:54+09:00"
+      "collected_at": "2026-12-22T11:58:49+09:00"
     },
     {
       "source": "MSS",
@@ -3829,7 +3850,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:54+09:00"
+      "collected_at": "2026-12-22T11:58:49+09:00"
     },
     {
       "source": "MSS",
@@ -3850,7 +3871,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:54+09:00"
+      "collected_at": "2026-12-22T11:58:49+09:00"
     },
     {
       "source": "MSS",
@@ -3871,7 +3892,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:54+09:00"
+      "collected_at": "2026-12-22T11:58:49+09:00"
     },
     {
       "source": "MSS",
@@ -3892,7 +3913,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:54+09:00"
+      "collected_at": "2026-12-22T11:58:49+09:00"
     },
     {
       "source": "MSS",
@@ -3913,7 +3934,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:54+09:00"
+      "collected_at": "2026-12-22T11:58:49+09:00"
     },
     {
       "source": "MSS",
@@ -3935,7 +3956,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:54+09:00"
+      "collected_at": "2026-12-22T11:58:49+09:00"
     },
     {
       "source": "MSS",
@@ -3956,7 +3977,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:57+09:00"
+      "collected_at": "2026-12-22T11:58:50+09:00"
     },
     {
       "source": "MSS",
@@ -3977,7 +3998,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:57+09:00"
+      "collected_at": "2026-12-22T11:58:50+09:00"
     },
     {
       "source": "MSS",
@@ -3998,7 +4019,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:57+09:00"
+      "collected_at": "2026-12-22T11:58:50+09:00"
     },
     {
       "source": "MSS",
@@ -4019,7 +4040,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:57+09:00"
+      "collected_at": "2026-12-22T11:58:50+09:00"
     },
     {
       "source": "MSS",
@@ -4040,7 +4061,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:57+09:00"
+      "collected_at": "2026-12-22T11:58:50+09:00"
     },
     {
       "source": "MSS",
@@ -4061,7 +4082,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:57+09:00"
+      "collected_at": "2026-12-22T11:58:50+09:00"
     },
     {
       "source": "MSS",
@@ -4082,7 +4103,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:57+09:00"
+      "collected_at": "2026-12-22T11:58:50+09:00"
     },
     {
       "source": "MSS",
@@ -4103,7 +4124,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:57+09:00"
+      "collected_at": "2026-12-22T11:58:50+09:00"
     },
     {
       "source": "MSS",
@@ -4124,7 +4145,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:57+09:00"
+      "collected_at": "2026-12-22T11:58:50+09:00"
     },
     {
       "source": "MSS",
@@ -4145,7 +4166,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:57+09:00"
+      "collected_at": "2026-12-22T11:58:50+09:00"
     },
     {
       "source": "MSS",
@@ -4166,7 +4187,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:57+09:00"
+      "collected_at": "2026-12-22T11:58:50+09:00"
     },
     {
       "source": "MSS",
@@ -4187,7 +4208,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:57+09:00"
+      "collected_at": "2026-12-22T11:58:50+09:00"
     },
     {
       "source": "MSS",
@@ -4208,7 +4229,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:57+09:00"
+      "collected_at": "2026-12-22T11:58:50+09:00"
     },
     {
       "source": "MSS",
@@ -4229,7 +4250,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:57+09:00"
+      "collected_at": "2026-12-22T11:58:50+09:00"
     },
     {
       "source": "MSS",
@@ -4250,7 +4271,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:57+09:00"
+      "collected_at": "2026-12-22T11:58:50+09:00"
     },
     {
       "source": "MSS",
@@ -4271,7 +4292,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:57+09:00"
+      "collected_at": "2026-12-22T11:58:50+09:00"
     },
     {
       "source": "MSS",
@@ -4292,7 +4313,7 @@
         "관리기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:57+09:00"
+      "collected_at": "2026-12-22T11:58:50+09:00"
     },
     {
       "source": "MSS",
@@ -4313,7 +4334,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:59+09:00"
+      "collected_at": "2026-12-22T11:58:50+09:00"
     },
     {
       "source": "MSS",
@@ -4334,7 +4355,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:24:59+09:00"
+      "collected_at": "2026-12-22T11:58:50+09:00"
     },
     {
       "source": "MSS",
@@ -4355,7 +4376,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:02+09:00"
+      "collected_at": "2026-12-22T11:58:51+09:00"
     },
     {
       "source": "MSS",
@@ -4376,7 +4397,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:02+09:00"
+      "collected_at": "2026-12-22T11:58:51+09:00"
     },
     {
       "source": "MSS",
@@ -4397,7 +4418,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:02+09:00"
+      "collected_at": "2026-12-22T11:58:51+09:00"
     },
     {
       "source": "MSS",
@@ -4418,7 +4439,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:02+09:00"
+      "collected_at": "2026-12-22T11:58:51+09:00"
     },
     {
       "source": "MSS",
@@ -4439,7 +4460,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:02+09:00"
+      "collected_at": "2026-12-22T11:58:51+09:00"
     },
     {
       "source": "MSS",
@@ -4460,7 +4481,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:02+09:00"
+      "collected_at": "2026-12-22T11:58:51+09:00"
     },
     {
       "source": "MSS",
@@ -4481,7 +4502,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:25+09:00"
+      "collected_at": "2026-12-22T11:58:52+09:00"
     },
     {
       "source": "MSS",
@@ -4502,7 +4523,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:25+09:00"
+      "collected_at": "2026-12-22T11:58:52+09:00"
     },
     {
       "source": "MSS",
@@ -4523,7 +4544,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:25+09:00"
+      "collected_at": "2026-12-22T11:58:52+09:00"
     },
     {
       "source": "MSS",
@@ -4544,7 +4565,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:25+09:00"
+      "collected_at": "2026-12-22T11:58:52+09:00"
     },
     {
       "source": "MSS",
@@ -4565,7 +4586,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:25+09:00"
+      "collected_at": "2026-12-22T11:58:52+09:00"
     },
     {
       "source": "MSS",
@@ -4586,7 +4607,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:25+09:00"
+      "collected_at": "2026-12-22T11:58:52+09:00"
     },
     {
       "source": "MSS",
@@ -4607,7 +4628,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:25+09:00"
+      "collected_at": "2026-12-22T11:58:52+09:00"
     },
     {
       "source": "MSS",
@@ -4628,7 +4649,7 @@
         "전담기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:25+09:00"
+      "collected_at": "2026-12-22T11:58:52+09:00"
     },
     {
       "source": "MSS",
@@ -4649,7 +4670,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:25+09:00"
+      "collected_at": "2026-12-22T11:58:52+09:00"
     },
     {
       "source": "MSS",
@@ -4670,7 +4691,7 @@
         "전담기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:25+09:00"
+      "collected_at": "2026-12-22T11:58:52+09:00"
     },
     {
       "source": "MSS",
@@ -4691,7 +4712,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:25+09:00"
+      "collected_at": "2026-12-22T11:58:52+09:00"
     },
     {
       "source": "MSS",
@@ -4712,7 +4733,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:25+09:00"
+      "collected_at": "2026-12-22T11:58:52+09:00"
     },
     {
       "source": "MSS",
@@ -4733,7 +4754,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:25+09:00"
+      "collected_at": "2026-12-22T11:58:52+09:00"
     },
     {
       "source": "MSS",
@@ -4754,7 +4775,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:25+09:00"
+      "collected_at": "2026-12-22T11:58:52+09:00"
     },
     {
       "source": "MSS",
@@ -4775,7 +4796,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:25+09:00"
+      "collected_at": "2026-12-22T11:58:52+09:00"
     },
     {
       "source": "MSS",
@@ -4796,7 +4817,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:25+09:00"
+      "collected_at": "2026-12-22T11:58:52+09:00"
     },
     {
       "source": "MSS",
@@ -4817,7 +4838,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:25+09:00"
+      "collected_at": "2026-12-22T11:58:52+09:00"
     },
     {
       "source": "MSS",
@@ -4838,7 +4859,7 @@
         "전담기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:25+09:00"
+      "collected_at": "2026-12-22T11:58:52+09:00"
     },
     {
       "source": "MSS",
@@ -4859,7 +4880,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:26+09:00"
+      "collected_at": "2026-12-22T11:58:52+09:00"
     },
     {
       "source": "MSS",
@@ -4880,7 +4901,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:26+09:00"
+      "collected_at": "2026-12-22T11:58:52+09:00"
     },
     {
       "source": "MSS",
@@ -4901,7 +4922,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:26+09:00"
+      "collected_at": "2026-12-22T11:58:52+09:00"
     },
     {
       "source": "MSS",
@@ -4922,7 +4943,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:26+09:00"
+      "collected_at": "2026-12-22T11:58:52+09:00"
     },
     {
       "source": "MSS",
@@ -4943,7 +4964,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:26+09:00"
+      "collected_at": "2026-12-22T11:58:52+09:00"
     },
     {
       "source": "MSS",
@@ -4964,7 +4985,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:26+09:00"
+      "collected_at": "2026-12-22T11:58:52+09:00"
     },
     {
       "source": "MSS",
@@ -4985,7 +5006,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:26+09:00"
+      "collected_at": "2026-12-22T11:58:52+09:00"
     },
     {
       "source": "MSS",
@@ -5006,7 +5027,196 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:26+09:00"
+      "collected_at": "2026-12-22T11:58:52+09:00"
+    },
+    {
+      "source": "KSTARTUP",
+      "source_name": "창업진흥원(K-Startup)",
+      "title": "2027년 제조 창업 활성화 지원사업 주관기관 모집 공고",
+      "org": "중소벤처기업부",
+      "period_text": "2026-12-21~2027-01-13",
+      "period_start": "2026-12-21",
+      "period_end": "2027-01-13",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180018",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "KSTARTUP-180018",
+      "content": "제조 창업기업 발굴 및 육성을 위해 우수한 창업지원 역량을 갖춘 제조 창업 활성화 사업의 주관기관을 다음과 같이 모집 공고합니다.",
+      "posted_at": null,
+      "site_closed": false,
+      "matched_keywords": [
+        "주관기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-22T11:58:53+09:00"
+    },
+    {
+      "source": "KSTARTUP",
+      "source_name": "창업진흥원(K-Startup)",
+      "title": "2027년 글로벌스타트업페스티벌(컴업) 주관기관 모집 공고",
+      "org": "중소벤처기업부",
+      "period_text": "2026-12-15~2027-01-07",
+      "period_start": "2026-12-15",
+      "period_end": "2027-01-07",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179999",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "KSTARTUP-179999",
+      "content": "국내 스타트업 생태계의 글로벌 연계 강화를 위해 운영되는 글로벌 스타트업 페스티벌 행사의 주관기관 모집을 다음과 같이 공고합니다.",
+      "posted_at": null,
+      "site_closed": false,
+      "matched_keywords": [
+        "주관기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-22T11:58:53+09:00"
+    },
+    {
+      "source": "KSTARTUP",
+      "source_name": "창업진흥원(K-Startup)",
+      "title": "2027년도 초격차 스타트업 프로젝트 기술 사업화 주관기관 모집 공고",
+      "org": "중소벤처기업부 장관",
+      "period_text": "2026-12-04~2026-12-23",
+      "period_start": "2026-12-04",
+      "period_end": "2026-12-23",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179953",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "KSTARTUP-179953",
+      "content": "초격차 스타트업 기술 완성·고도화를 통해 글로벌 진출과 국내·외 스케일업 지원을 위한「초격차 스타트업 프로젝트」주관기관을 다음과 같이 모집 공고합니다.",
+      "posted_at": null,
+      "site_closed": false,
+      "matched_keywords": [
+        "주관기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-22T11:58:53+09:00"
+    },
+    {
+      "source": "KSTARTUP",
+      "source_name": "창업진흥원(K-Startup)",
+      "title": "2027년 창업중심대학 신규 주관기관 모집공고",
+      "org": "중소벤처기업부",
+      "period_text": "2026-12-02~2026-12-23",
+      "period_start": "2026-12-02",
+      "period_end": "2026-12-23",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179941",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "KSTARTUP-179941",
+      "content": "대학·청년·지역 창업 활성화를 위해 우수한 창업지원 역량을 보유한 창업중심대학 신규 주관기관을 다음과 같이 모집합니다.",
+      "posted_at": null,
+      "site_closed": false,
+      "matched_keywords": [
+        "주관기관"
+      ],
+      "is_duplicate": true,
+      "collected_at": "2026-12-22T11:58:53+09:00"
+    },
+    {
+      "source": "KSTARTUP",
+      "source_name": "창업진흥원(K-Startup)",
+      "title": "2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고",
+      "org": "중소벤처기업부 장관",
+      "period_text": "2026-11-25~2026-12-28",
+      "period_start": "2026-11-25",
+      "period_end": "2026-12-28",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179887",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "KSTARTUP-179887",
+      "content": "국내 창업기업의 해외 진출 가능성 탐색 및 글로벌 시장 안착지원을 수행할 범부처 협업 글로벌 액셀러레이팅(GMEP) 주관기관을 다음과 같이 모집 공고합니다.",
+      "posted_at": null,
+      "site_closed": false,
+      "matched_keywords": [
+        "주관기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-22T11:58:54+09:00"
+    },
+    {
+      "source": "KSTARTUP",
+      "source_name": "창업진흥원(K-Startup)",
+      "title": "2026년 중동 상황 대응 규격 컨설팅 지원사업「수혜기업 모집」",
+      "org": "서울경제진흥원",
+      "period_text": "2026-10-28~2026-11-09",
+      "period_start": "2026-10-28",
+      "period_end": "2026-11-09",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179723",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "KSTARTUP-179723",
+      "content": "서울경제진흥원(SBA)에서는 미·이란 분쟁 등 중동 상황 장기화로 인해 수출 통관·인증 장벽 및 물류·계약 애로를 겪고 있거나, 중동(GCC) 및 이슬람권 대체시장으로 진출하려는 서울 소재 중소기업을 위해 SBA가 엄선한 전문 수행기관을 1:1 매칭하여 현지 규격·인허가 취득 전 과정을 실무 대행하는 「2026년 중동 상황 대응 규격 컨설팅 지원사업」 참여기업(수혜기업)을 다음과 같이 모집합니다.",
+      "posted_at": null,
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-22T11:58:54+09:00"
+    },
+    {
+      "source": "KSTARTUP",
+      "source_name": "창업진흥원(K-Startup)",
+      "title": "2027년도 '맞춤형 해외 저작권 바우처 지원' 사업 수행기관 모집 공고",
+      "org": "한국저작권보호원장",
+      "period_text": "2026-11-04~2026-11-30",
+      "period_start": "2026-11-04",
+      "period_end": "2026-11-30",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179722",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "KSTARTUP-179722",
+      "content": "해외로 진출하는 K-콘텐츠 기업 및 개인의 경쟁력 강화와 저작권 보호를 위한 ‘맞춤형 해외 저작권 바우처 지원’ 사업의 수행기관을 아래와 같이 모집합니다.",
+      "posted_at": null,
+      "site_closed": false,
+      "matched_keywords": [
+        "수행기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-22T11:58:54+09:00"
+    },
+    {
+      "source": "KSTARTUP",
+      "source_name": "창업진흥원(K-Startup)",
+      "title": "2027년도 초기창업·창업도약 패키지 사업 신규 주관기관 모집  수정공고",
+      "org": "중소벤처기업부 장관",
+      "period_text": "2026-10-30~2026-11-23",
+      "period_start": "2026-10-30",
+      "period_end": "2026-11-23",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179705",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "KSTARTUP-179705",
+      "content": "성장단계별(초기·도약기) 창업기업 발굴 및 육성을 위해 우수한 창업지원 역량을 갖춘 초기창업·창업도약 패키지 사업의 주관기관을 다음과 같이 모집 공고합니다.",
+      "posted_at": null,
+      "site_closed": false,
+      "matched_keywords": [
+        "주관기관"
+      ],
+      "is_duplicate": true,
+      "collected_at": "2026-12-22T11:58:54+09:00"
+    },
+    {
+      "source": "BIZINFO",
+      "source_name": "기업마당",
+      "title": "[부산] 동남권 양자센싱 클러스터 조성사업 기술사업화 연구개발과제 모집 공고",
+      "org": "부산광역시",
+      "period_text": "2026-12-16 ~ 2027-01-07",
+      "period_start": "2026-12-16",
+      "period_end": "2027-01-07",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128486",
+      "collect_method": "API",
+      "stage": "모집공고",
+      "external_id": "BIZINFO-PBLN_000000000128486",
+      "content": "「동남권 양자센싱 클러스터 조성사업」의 기술사업화 분야 사업계획 수립을 위해 산업현장 수요에 기반한 기술사업화 과제를 발굴하고, 관련 기업ㆍ기관 간 컨소시엄을 구성하고자 다음과 같이 기술사업화 연구개발과제 신청을 받습니다. ☞ 양자센싱, 양자센싱 관련 소재ㆍ부품ㆍ장비 및 알고리즘 분야의 기술ㆍ제품을 보유하고 기술사업화를 추진하고자 하는 기업ㆍ기관(단독 또는 컨소시엄) - (신청기관) 부산광역시 소재 기업ㆍ기관 - (참여기관) 소재지역에 제한이 없으며, 기술공급기업, 산업수요기업 등 참여 가능 - 모집분야 : 해양ㆍ항만ㆍ조선, 자동차ㆍ에너지, 우주항공ㆍ방산, 첨단제조ㆍ소부장, 기타 ☞ 사업화 검증, 제품화, 신뢰성 확보, 시장진입 지원(과제당 260백만원) ※ 자세한 지원내용 공고문 참조",
+      "posted_at": "2026-12-21",
+      "site_closed": false,
+      "matched_keywords": [
+        "참여기관"
+      ],
+      "is_duplicate": false,
+      "collected_at": "2026-12-22T11:58:59+09:00"
     },
     {
       "source": "BIZINFO",
@@ -5029,7 +5239,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:46+09:00"
+      "collected_at": "2026-12-22T11:58:59+09:00"
     },
     {
       "source": "BIZINFO",
@@ -5051,12 +5261,12 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:46+09:00"
+      "collected_at": "2026-12-22T11:58:59+09:00"
     },
     {
       "source": "BIZINFO",
       "source_name": "기업마당",
-      "title": "[충남] 천안시 2027년 바로셀로나 MWC 참여기업 모집 공고(글로벌 액셀러레이팅 지원사업)",
+      "title": "[충남] 천안시 2027년 바로셀로나 MWC 참여기업 모집 수정 공고(글로벌 액셀러레이팅 지원사업)",
       "org": "충청남도",
       "period_text": "2026-12-15 ~ 2026-12-23",
       "period_start": "2026-12-15",
@@ -5065,14 +5275,14 @@
       "collect_method": "API",
       "stage": "모집공고",
       "external_id": "BIZINFO-PBLN_000000000128431",
-      "content": "천안 관내 우수 기술을 보유한 창업기업의 글로벌 진출을 지원하는 「2027년 천안 글로벌 액셀러레이팅 지원사업」바로셀로나 MWC 천안관에 참여할 기업을 다음과 같이 모집 공고하오니 많은 참여 바랍니다. ☞ 천안 C-STAR 인증기업 또는 천안 관내 소재 글로벌 진출 의지와 역량을 보유한 유망 스타트업 ☞ 전시, 항공, 숙박, 전시물류, 글로벌 액셀러레이팅, 현지 운영 지원 - 전시 : 천안관 공동 전시부스 제공 (디자인ㆍ시공, 전시시설 관리 포함) - 항공, 숙박 : 왕복 항공 및 4박 숙박 (단체 이동) / 기업당 400만원 한도 - 전시물류 : 전시물품ㆍ샘플 공동 운송 (운영기관이 정하는 범위 내) - 글로벌 액셀러레이팅 : 기업진단ㆍ인터뷰, 맞춤형 멘토링, 영문 IR Deck 및 피칭 코칭 - 현지 운영 : 기업당 10~15분 미니 피칭 1회, B2B 상담, 바이어 매칭, 현지 통역, 공식 네트워킹 행사 참석 기회",
+      "content": "천안 관내 우수 기술을 보유한 창업기업의 글로벌 진출을 지원하는 「2027년 천안 글로벌 액셀러레이팅 지원사업」바로셀로나 MWC 천안관에 참여할 기업을 다음과 같이 모집 공고하오니 많은 참여 바랍니다. ☞ 천안 C-STAR 인증기업, 충남 천안 복합형 스타트업파크(그린스타트업타운) 입주기업 또는 천안 관내 소재 글로벌 진출 의지와 역량을 보유한 유망 스타트업 ☞ 전시, 항공, 숙박, 전시물류, 글로벌 액셀러레이팅, 현지 운영 지원 - 전시 : 천안관 공동 전시부스 제공 (디자인ㆍ시공, 전시시설 관리 포함) - 항공, 숙박 : 왕복 항공 및 4박 숙박 (단체 이동) / 기업당 400만원 한도 - 전시물류 : 전시물품ㆍ샘플 공동 운송 (운영기관이 정하는 범위 내) - 글로벌 액셀러레이팅 : 기업진단ㆍ인터뷰, 맞춤형 멘토링, 영문 IR Deck 및 피칭 코칭 - 현지 운영 : 기업당 10~15분 미니 피칭 1회, B2B 상담, 바이어 매칭, 현지 통역, 공식 네트워킹 행사 참석 기회",
       "posted_at": "2026-12-16",
       "site_closed": false,
       "matched_keywords": [
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:46+09:00"
+      "collected_at": "2026-12-22T11:58:59+09:00"
     },
     {
       "source": "BIZINFO",
@@ -5093,7 +5303,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:46+09:00"
+      "collected_at": "2026-12-22T11:58:59+09:00"
     },
     {
       "source": "BIZINFO",
@@ -5115,7 +5325,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:46+09:00"
+      "collected_at": "2026-12-22T11:58:59+09:00"
     },
     {
       "source": "BIZINFO",
@@ -5136,7 +5346,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:46+09:00"
+      "collected_at": "2026-12-22T11:59:03+09:00"
     },
     {
       "source": "BIZINFO",
@@ -5157,7 +5367,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:49+09:00"
+      "collected_at": "2026-12-22T11:59:03+09:00"
     },
     {
       "source": "BIZINFO",
@@ -5178,7 +5388,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:49+09:00"
+      "collected_at": "2026-12-22T11:59:03+09:00"
     },
     {
       "source": "BIZINFO",
@@ -5199,7 +5409,7 @@
         "주관기관"
       ],
       "is_duplicate": true,
-      "collected_at": "2026-12-20T21:25:49+09:00"
+      "collected_at": "2026-12-22T11:59:03+09:00"
     },
     {
       "source": "BIZINFO",
@@ -5220,7 +5430,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:49+09:00"
+      "collected_at": "2026-12-22T11:59:07+09:00"
     },
     {
       "source": "BIZINFO",
@@ -5241,7 +5451,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:53+09:00"
+      "collected_at": "2026-12-22T11:59:07+09:00"
     },
     {
       "source": "BIZINFO",
@@ -5262,7 +5472,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:53+09:00"
+      "collected_at": "2026-12-22T11:59:07+09:00"
     },
     {
       "source": "BIZINFO",
@@ -5284,7 +5494,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:53+09:00"
+      "collected_at": "2026-12-22T11:59:11+09:00"
     },
     {
       "source": "BIZINFO",
@@ -5305,7 +5515,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:56+09:00"
+      "collected_at": "2026-12-22T11:59:11+09:00"
     },
     {
       "source": "BIZINFO",
@@ -5326,7 +5536,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:56+09:00"
+      "collected_at": "2026-12-22T11:59:11+09:00"
     },
     {
       "source": "BIZINFO",
@@ -5347,7 +5557,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:25:56+09:00"
+      "collected_at": "2026-12-22T11:59:15+09:00"
     },
     {
       "source": "BIZINFO",
@@ -5368,7 +5578,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:26:00+09:00"
+      "collected_at": "2026-12-22T11:59:15+09:00"
     },
     {
       "source": "BIZINFO",
@@ -5389,7 +5599,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:26:00+09:00"
+      "collected_at": "2026-12-22T11:59:15+09:00"
     },
     {
       "source": "BIZINFO",
@@ -5410,7 +5620,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:26:00+09:00"
+      "collected_at": "2026-12-22T11:59:15+09:00"
     },
     {
       "source": "BIZINFO",
@@ -5431,7 +5641,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:26:00+09:00"
+      "collected_at": "2026-12-22T11:59:15+09:00"
     },
     {
       "source": "BIZINFO",
@@ -5452,7 +5662,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:26:00+09:00"
+      "collected_at": "2026-12-22T11:59:20+09:00"
     },
     {
       "source": "BIZINFO",
@@ -5473,7 +5683,7 @@
         "주관기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:26:07+09:00"
+      "collected_at": "2026-12-22T11:59:23+09:00"
     },
     {
       "source": "BIZINFO",
@@ -5494,7 +5704,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:26:10+09:00"
+      "collected_at": "2026-12-22T11:59:27+09:00"
     },
     {
       "source": "BIZINFO",
@@ -5515,7 +5725,7 @@
         "수행기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:26:10+09:00"
+      "collected_at": "2026-12-22T11:59:27+09:00"
     },
     {
       "source": "BIZINFO",
@@ -5536,7 +5746,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:26:10+09:00"
+      "collected_at": "2026-12-22T11:59:27+09:00"
     },
     {
       "source": "BIZINFO",
@@ -5557,7 +5767,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:26:10+09:00"
+      "collected_at": "2026-12-22T11:59:27+09:00"
     },
     {
       "source": "BIZINFO",
@@ -5578,7 +5788,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:26:10+09:00"
+      "collected_at": "2026-12-22T11:59:27+09:00"
     },
     {
       "source": "G2B",
@@ -5599,7 +5809,7 @@
         "참여기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:27:14+09:00"
+      "collected_at": "2026-12-22T11:59:44+09:00"
     },
     {
       "source": "G2B",
@@ -5620,7 +5830,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:28:33+09:00"
+      "collected_at": "2026-12-22T11:59:54+09:00"
     },
     {
       "source": "G2B",
@@ -5641,7 +5851,7 @@
         "운영기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:28:33+09:00"
+      "collected_at": "2026-12-22T11:59:54+09:00"
     },
     {
       "source": "G2B",
@@ -5662,7 +5872,7 @@
         "지원기관"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:29:04+09:00"
+      "collected_at": "2026-12-22T11:59:59+09:00"
     },
     {
       "source": "G2B",
@@ -5683,7 +5893,7 @@
         "보조사업자"
       ],
       "is_duplicate": false,
-      "collected_at": "2026-12-20T21:29:57+09:00"
+      "collected_at": "2026-12-22T12:00:59+09:00"
     },
     {
       "source": "MOTIE",
