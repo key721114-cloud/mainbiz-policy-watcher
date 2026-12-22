@@ -9,6 +9,8 @@ from __future__ import annotations
 import time
 
 import requests
+
+from common.relay import get as relay_get
 from xml.etree import ElementTree as ET
 
 from adapters.base import Adapter
@@ -89,7 +91,7 @@ class MSSAdapter(Adapter):
     def _get_page(self, page: int) -> requests.Response:
         for attempt in range(1, RETRY_ATTEMPTS + 1):
             try:
-                resp = requests.get(
+                resp = relay_get(
                     BASE_URL,
                     params={
                         "serviceKey": self.service_key,

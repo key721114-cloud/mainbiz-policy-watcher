@@ -14,6 +14,8 @@ from datetime import date, timedelta
 
 import requests
 
+from common.relay import get as relay_get
+
 from adapters.base import Adapter
 from common.schema import Announcement
 from common.text import strip_html
@@ -45,7 +47,7 @@ class KStartupAdapter(Adapter):
         results: list[Announcement] = []
         page = 1
         while page <= self.max_pages:
-            resp = requests.get(
+            resp = relay_get(
                 BASE_URL,
                 params={
                     "serviceKey": self.service_key,

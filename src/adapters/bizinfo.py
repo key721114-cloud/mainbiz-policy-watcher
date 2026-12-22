@@ -11,6 +11,8 @@ from __future__ import annotations
 
 import requests
 
+from common.relay import get as relay_get
+
 from adapters.base import Adapter
 from common.schema import Announcement
 from common.text import strip_html
@@ -33,7 +35,7 @@ class BizinfoAdapter(Adapter):
         results: list[Announcement] = []
         page_index = 1
         while page_index <= self.max_pages:
-            resp = requests.get(
+            resp = relay_get(
                 BASE_URL,
                 params={
                     "crtfcKey": self.crtfc_key,

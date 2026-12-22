@@ -22,6 +22,8 @@ from datetime import datetime, timedelta
 
 import requests
 
+from common.relay import get as relay_get
+
 from adapters.base import Adapter
 from common.schema import Announcement
 from dedup import normalize_title
@@ -142,7 +144,7 @@ class G2BAdapter(Adapter):
         # 소스 전체 실패로 번짐(2026-12-08 실제 발생) - MSS와 같은 방식으로 재시도한다.
         for attempt in range(1, RETRY_ATTEMPTS + 1):
             try:
-                resp = requests.get(f"{BASE_URL}/{operation}", params=params, timeout=self.timeout)
+                resp = relay_get(f"{BASE_URL}/{operation}", params=params, timeout=self.timeout)
                 resp.raise_for_status()
                 return resp.json()
             except (requests.Timeout, requests.ConnectionError) as exc:
